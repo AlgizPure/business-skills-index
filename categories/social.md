@@ -5,8 +5,8 @@
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 22 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **A** | 74.1 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
-| 26 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **A** | 72.6 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
-| 39 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
+| 27 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **A** | 72.6 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
+| 40 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
 
 ## Кратко по каждому
 

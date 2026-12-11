@@ -6,7 +6,7 @@
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
 | 18 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.7 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
-| 42 | [evolsb/claude-legal-skill](../cards/evolsb__claude-legal-skill.md) | **B** | 65.2 | 7 | — | — | Кандидат | Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными станда… |
+| 43 | [evolsb/claude-legal-skill](../cards/evolsb__claude-legal-skill.md) | **B** | 65.2 | 7 | — | — | Кандидат | Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными станда… |
 | 71 | [zubair-trabzada/ai-legal-claude](../cards/zubair-trabzada__ai-legal-claude.md) | **D** | 42.2 | 5 | — | — | Наблюдаем | 14 юридических скилов и 5 параллельных агентов: ревью договоров со скором безопасности, риски, сравнение верс… |
 
 ## Кратко по каждому

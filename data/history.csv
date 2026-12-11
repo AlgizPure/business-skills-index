@@ -112,3 +112,4 @@ date,repo,old_score,new_score,old_tier,new_tier,feedback_n
 2026-12-11,openai/skills,58.3,40,C,D,0
 2026-12-11,LeoYeAI/agent-master-skills,67.7,37.7,B,D,0
 2026-12-11,gmapsscraper/google-maps-agent-skills,52.6,32.6,C,D,0
+2026-12-11,openai/plugins,49.5,72.6,C,A,0

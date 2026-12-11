@@ -107,7 +107,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 65694,
+   "stars": 65695,
    "pushed_at": "2026-12-11",
    "license": "MIT",
    "used_in": [],
@@ -209,7 +209,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.14.59",
    "feedback": []
   },
   {
@@ -453,7 +453,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 206895,
+   "stars": 206897,
    "pushed_at": "2026-12-04",
    "license": "none",
    "used_in": [],
@@ -738,7 +738,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v0.87",
    "feedback": []
   },
   {
@@ -861,7 +861,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.14.20",
    "feedback": []
   },
   {
@@ -878,7 +878,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 3315,
+   "stars": 3316,
    "pushed_at": "2026-11-30",
    "license": "MIT",
    "used_in": [],
@@ -956,7 +956,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.8.0",
    "feedback": []
   },
   {
@@ -1074,7 +1074,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v3.0.0",
    "feedback": []
   },
   {
@@ -1250,7 +1250,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.4.0",
    "feedback": []
   },
   {
@@ -1336,7 +1336,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.8.4",
    "feedback": []
   },
   {
@@ -1435,7 +1435,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.4.0",
    "feedback": []
   },
   {
@@ -1707,7 +1707,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.9.0",
    "feedback": []
   },
   {
@@ -1803,7 +1803,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.2.0",
    "feedback": []
   },
   {
@@ -1917,7 +1917,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.4.0",
    "feedback": []
   },
   {
@@ -2177,7 +2177,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.0.1",
    "feedback": []
   },
   {
@@ -2370,7 +2370,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.10.0",
    "feedback": []
   },
   {
@@ -2562,6 +2562,51 @@
    "feedback": []
   },
   {
+   "repo": "openai/plugins",
+   "id": "openai__plugins",
+   "category": "collections",
+   "status": "candidate",
+   "score": 72.6,
+   "tier": "A",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 8644,
+   "pushed_at": "2026-12-10",
+   "license": "none",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": null,
+   "purpose_ru": "Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.",
+   "rank": 26,
+   "also": [
+    "operations"
+   ],
+   "type": "official",
+   "tags": [],
+   "use_cases_ru": [],
+   "key_skills": [],
+   "install": null,
+   "agents": {},
+   "deps": [],
+   "risk_flags": [],
+   "security_ru": null,
+   "format": null,
+   "language": null,
+   "verdict_ru": "Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
+   ],
+   "reviews": {},
+   "release": null,
+   "feedback": []
+  },
+  {
    "repo": "Jakeschincariol/linkedin-agent-skill",
    "id": "Jakeschincariol__linkedin-agent-skill",
    "category": "social",
@@ -2582,7 +2627,7 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.",
-   "rank": 26,
+   "rank": 27,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2671,14 +2716,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 35421,
+   "stars": 35422,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 40,
    "purpose_ru": "Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-commerce SEO, отчёты) плюс 11 расширений для живых данных.",
-   "rank": 27,
+   "rank": 28,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2784,7 +2829,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.7.1",
    "feedback": []
   },
   {
@@ -2808,7 +2853,7 @@
    "agents_ok": [],
    "skills_count": 40,
    "purpose_ru": "40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-тесты страницы, Apple Search Ads, монетизация.",
-   "rank": 28,
+   "rank": 29,
    "also": [
     "ecommerce"
    ],
@@ -2902,7 +2947,7 @@
    "agents_ok": [],
    "skills_count": 71,
    "purpose_ru": "35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, fact-check, кризисные заявления и AI-видимость бренда.",
-   "rank": 29,
+   "rank": 30,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2977,7 +3022,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v0.1.26",
    "feedback": []
   },
   {
@@ -3001,7 +3046,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов плюс мета-скил diagnose для маршрутизации.",
-   "rank": 30,
+   "rank": 31,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3087,7 +3132,7 @@
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "21 скил для построения и ведения автоматизированного онлайн-бизнеса: поиск идеи, цена, сайт, SEO, реклама, outreach, финансы и решения через единый роутер /money.",
-   "rank": 31,
+   "rank": 32,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3150,7 +3195,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v3.1.0",
    "feedback": []
   },
   {
@@ -3174,7 +3219,7 @@
    "agents_ok": [],
    "skills_count": 49,
    "purpose_ru": "49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фиксированными входами, порогами и форматом вывода.",
-   "rank": 32,
+   "rank": 33,
    "also": [
     "marketing",
     "seo"
@@ -3269,7 +3314,7 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных, бизнес-план, финмодель, дек, data room, term sheet и outreach.",
-   "rank": 33,
+   "rank": 34,
    "also": [
     "finance"
    ],
@@ -3357,7 +3402,7 @@
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "21 скил для соло-основателя SaaS по принципу «продай до того, как строишь»: путь от валидации и первых 10 клиентов до запуска, платежей, безопасности и роста до 100.",
-   "rank": 34,
+   "rank": 35,
    "also": [
     "monetization"
    ],
@@ -3446,7 +3491,7 @@
    "agents_ok": [],
    "skills_count": 423,
    "purpose_ru": "Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM, реклама, пайплайн и RevOps; курирует Swan.",
-   "rank": 35,
+   "rank": 36,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -3538,7 +3583,7 @@
    "agents_ok": [],
    "skills_count": 2,
    "purpose_ru": "Обучающий скил, проводящий основателя от идеи до работающего Claude Managed Agent: интервью, scope v0, запуск, оценка, итерации и расписание.",
-   "rank": 36,
+   "rank": 37,
    "also": [
     "validation"
    ],
@@ -3606,7 +3651,7 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа с возражениями и кейсы.",
-   "rank": 37,
+   "rank": 38,
    "also": [
     "validation"
    ],
@@ -3700,7 +3745,7 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонков, предложения, договоры и прогноз пайплайна.",
-   "rank": 38,
+   "rank": 39,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3786,7 +3831,7 @@
    "agents_ok": [],
    "skills_count": 177,
    "purpose_ru": "Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама, запуск; связана с репо Pagina, Bricks, Open Analytics.",
-   "rank": 39,
+   "rank": 40,
    "also": [
     "seo",
     "social"
@@ -3854,7 +3899,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v1.0.0",
    "feedback": []
   },
   {
@@ -3878,7 +3923,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.",
-   "rank": 40,
+   "rank": 41,
    "also": [
     "strategy"
    ],
@@ -3987,7 +4032,7 @@
    "agents_ok": [],
    "skills_count": 233,
    "purpose_ru": "~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».",
-   "rank": 41,
+   "rank": 42,
    "also": [
     "sales",
     "marketing"
@@ -4056,7 +4101,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.1.0",
    "feedback": []
   },
   {
@@ -4080,7 +4125,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными стандартами и redline-правками для юристов.",
-   "rank": 42,
+   "rank": 43,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4140,7 +4185,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v3.0.0",
    "feedback": []
   },
   {
@@ -4164,7 +4209,7 @@
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, триажа входящих и проверяемых агентных воркфлоу с одобрением.",
-   "rank": 43,
+   "rank": 44,
    "also": [
     "operations"
    ],
@@ -4256,7 +4301,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.",
-   "rank": 44,
+   "rank": 45,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4311,7 +4356,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v2.3.1",
    "feedback": []
   },
   {
@@ -4335,7 +4380,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры, llms.txt, бренд-упоминания, schema и PDF-отчёты.",
-   "rank": 45,
+   "rank": 46,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4437,7 +4482,7 @@
    "agents_ok": [],
    "skills_count": 185,
    "purpose_ru": "Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген, SEO и сбор данных через API GooseWorks.",
-   "rank": 46,
+   "rank": 47,
    "also": [
     "marketing"
    ],
@@ -4539,7 +4584,7 @@
    "agents_ok": [],
    "skills_count": 420,
    "purpose_ru": "411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг, C-level, комплаенс, бизнес-операции, юр. и финансы.",
-   "rank": 47,
+   "rank": 48,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -4612,7 +4657,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v5.1.0",
    "feedback": []
   },
   {
@@ -4636,7 +4681,7 @@
    "agents_ok": [],
    "skills_count": 52,
    "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
-   "rank": 48,
+   "rank": 49,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -4728,7 +4773,7 @@
    "agents_ok": [],
    "skills_count": 78,
    "purpose_ru": "78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).",
-   "rank": 49,
+   "rank": 50,
    "also": [
     "seo"
    ],
@@ -4827,7 +4872,7 @@
    "agents_ok": [],
    "skills_count": 864,
    "purpose_ru": "Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.",
-   "rank": 50,
+   "rank": 51,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -4926,7 +4971,7 @@
    "agents_ok": [],
    "skills_count": 22,
    "purpose_ru": "22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike, гигиена CRM, оценка TAM.",
-   "rank": 51,
+   "rank": 52,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5016,7 +5061,7 @@
    "agents_ok": [],
    "skills_count": 55,
    "purpose_ru": "~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с замкнутым циклом оптимизации.",
-   "rank": 52,
+   "rank": 53,
    "also": [
     "marketing"
    ],
@@ -5117,7 +5162,7 @@
    "agents_ok": [],
    "skills_count": 8,
    "purpose_ru": "8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4 через Ryze MCP.",
-   "rank": 53,
+   "rank": 54,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5201,7 +5246,7 @@
    "agents_ok": [],
    "skills_count": 66,
    "purpose_ru": "~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/call, discovery, контент, инвойсы, договоры.",
-   "rank": 54,
+   "rank": 55,
    "also": [
     "strategy"
    ],
@@ -5294,7 +5339,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (issue trees, canvases).",
-   "rank": 55,
+   "rank": 56,
    "also": [],
    "type": "community",
    "tags": [],
@@ -5376,7 +5421,7 @@
    "agents_ok": [],
    "skills_count": 45,
    "purpose_ru": "Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и трендов до TAM/SAM/SOM, CAC/LTV, pivot и decision memo.",
-   "rank": 56,
+   "rank": 57,
    "also": [],
    "type": "community",
    "tags": [],
@@ -5464,7 +5509,7 @@
    "agents_ok": [],
    "skills_count": 162,
    "purpose_ru": "~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценообразование, маркетинг, цепочки поставок, защита бренда.",
-   "rank": 57,
+   "rank": 58,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5563,7 +5608,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «агент готовит — владелец одобряет — агент исполняет».",
-   "rank": 58,
+   "rank": 59,
    "also": [
     "marketing"
    ],
@@ -5651,7 +5696,7 @@
    "agents_ok": [],
    "skills_count": 98,
    "purpose_ru": "Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров, 34 шаблона писем, ICP, ABM, Clay-обогащение.",
-   "rank": 59,
+   "rank": 60,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5742,7 +5787,7 @@
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообразование, SOP, запуск на Product Hunt.",
-   "rank": 60,
+   "rank": 61,
    "also": [],
    "type": "community",
    "tags": [],
@@ -5836,7 +5881,7 @@
    "agents_ok": [],
    "skills_count": 245,
    "purpose_ru": "Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success и RevOps.",
-   "rank": 61,
+   "rank": 62,
    "also": [
     "marketing"
    ],
@@ -5939,7 +5984,7 @@
    "agents_ok": [],
    "skills_count": 50,
    "purpose_ru": "50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и рост; вдохновлён marketingskills.",
-   "rank": 62,
+   "rank": 63,
    "also": [
     "operations"
    ],
@@ -6036,7 +6081,7 @@
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контент-календарь, конкуренты и PDF-отчёты для клиентов.",
-   "rank": 63,
+   "rank": 64,
    "also": [],
    "type": "community",
    "tags": [],
@@ -6118,7 +6163,7 @@
    "agents_ok": [],
    "skills_count": 14,
    "purpose_ru": "14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка к встрече, КП и PDF-отчёт по пайплайну.",
-   "rank": 64,
+   "rank": 65,
    "also": [],
    "type": "community",
    "tags": [],
@@ -6175,51 +6220,6 @@
      }
     ]
    },
-   "release": null,
-   "feedback": []
-  },
-  {
-   "repo": "openai/plugins",
-   "id": "openai__plugins",
-   "category": "collections",
-   "status": "candidate",
-   "score": 49.5,
-   "tier": "C",
-   "curator": 7,
-   "field": 7.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 0,
-   "pushed_at": "",
-   "license": "none",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": null,
-   "purpose_ru": "Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.",
-   "rank": 65,
-   "also": [
-    "operations"
-   ],
-   "type": "official",
-   "tags": [],
-   "use_cases_ru": [],
-   "key_skills": [],
-   "install": null,
-   "agents": {},
-   "deps": [],
-   "risk_flags": [],
-   "security_ru": null,
-   "format": null,
-   "language": null,
-   "verdict_ru": "Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
-   ],
-   "reviews": {},
    "release": null,
    "feedback": []
   },
@@ -6945,7 +6945,7 @@
      }
     ]
    },
-   "release": null,
+   "release": "v0.22.15",
    "feedback": []
   },
   {

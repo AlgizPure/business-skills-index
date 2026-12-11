@@ -6,10 +6,10 @@
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
 | 21 | [bradfeld/ceos](../cards/bradfeld__ceos.md) | **A** | 75.1 | 8 | — | — | Кандидат | Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, Pe… |
-| 43 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
-| 58 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
-| 62 | [shawnpang/startup-founder-skills](../cards/shawnpang__startup-founder-skills.md) | **C** | 54.1 | 6 | — | — | Кандидат | 50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и р… |
-| 65 | [openai/plugins](../cards/openai__plugins.md) | **C** | 49.5 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
+| 26 | [openai/plugins](../cards/openai__plugins.md) | **A** | 72.6 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
+| 44 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
+| 59 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
+| 63 | [shawnpang/startup-founder-skills](../cards/shawnpang__startup-founder-skills.md) | **C** | 54.1 | 6 | — | — | Кандидат | 50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и р… |
 | 68 | [w95/awesome-claude-corporate-skills](../cards/w95__awesome-claude-corporate-skills.md) | **D** | 43.9 | 5 | — | — | Наблюдаем | Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, за… |
 | 70 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
 
@@ -36,6 +36,12 @@
 - Ведение оргструктуры Accountability Chart
 
 Вердикт куратора: Ведение бизнеса по EOS: ритмы, Rocks, L10-встречи. Подходит для управления сетью клиник.
+
+### [openai/plugins](../cards/openai__plugins.md) — A 72.6
+
+Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.
+
+Вердикт куратора: Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.
 
 ### [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) — B 64.7
 
@@ -69,12 +75,6 @@
 - Contract review и cold outreach
 
 Вердикт куратора: Широкий founder-набор, но неглубокий и заброшенный. Связи related/reads между скилами и общий startup-context; без references и тестов, не обновлялся с марта 2026.
-
-### [openai/plugins](../cards/openai__plugins.md) — C 49.5
-
-Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.
-
-Вердикт куратора: Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.
 
 ### [w95/awesome-claude-corporate-skills](../cards/w95__awesome-claude-corporate-skills.md) — D 43.9
 

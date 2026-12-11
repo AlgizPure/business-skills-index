@@ -8,7 +8,7 @@
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
 | 14 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
 | 18 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.7 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
-| 33 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
+| 34 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
 | 67 | [openaccountant/skills](../cards/openaccountant__skills.md) | **C** | 45.7 | 5 | — | — | Кандидат | 44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, run… |
 
 ## Кратко по каждому
