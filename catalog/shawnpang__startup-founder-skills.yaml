@@ -1,0 +1,66 @@
+repo: shawnpang/startup-founder-skills
+category: validation
+also:
+- operations
+status: candidate
+type: community
+used_in: []
+purpose_ru: '50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и рост; вдохновлён marketingskills.'
+use_cases_ru:
+- Заявка в акселератор (YC, Techstars)
+- Board update и data room
+- Job description и interview kit
+- Contract review и cold outreach
+key_skills:
+- accelerator-application
+- fundraising-email
+- investor-research
+- board-update
+- data-room
+- job-description
+- contract-review
+- mvp-scoping
+skills_count: 50
+format: skill-md
+language: en
+install: npx skills add shawnpang/startup-founder-skills (или --skill pitch-deck cold-outreach)
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 405
+last_update: '2026-03-16'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широкий founder-набор, но неглубокий и заброшенный. Связи related/reads между скилами и общий startup-context; без references и тестов, не обновлялся с марта 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 19 скиллов для ранних стартапов на основе SOP автора (позиционирование, pricing, prospecting, копирайтинг). Пост на r/ClaudeAI получил умеренно позитивный отклик; независимых тестов нет.
+  pros_ru:
+  - Практичные SOP из реального опыта
+  - Простые Markdown-файлы
+  cons_ru:
+  - Установка через npx не находила скиллы (#1)
+  sources:
+  - title: I build 19 skills for early stage startup founders
+    url: https://www.reddit.com/r/ClaudeAI/comments/1te9y2k/
+    date: null
+    type: reddit
+  - title: 'tessl registry: startup-founder-skills'
+    url: https://tessl.io/registry/skills/github/shawnpang/startup-founder-skills
+    date: null
+    type: catalog
+  - title: 'GitHub issue #1: npx: no skills found'
+    url: https://github.com/shawnpang/startup-founder-skills/issues/1
+    date: null
+    type: issue

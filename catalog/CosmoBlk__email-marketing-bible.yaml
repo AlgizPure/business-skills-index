@@ -1,0 +1,58 @@
+repo: CosmoBlk/email-marketing-bible
+category: marketing
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и отправка писем с жёсткими гейтами безопасности отправки.'
+use_cases_ru:
+- Welcome-серия и abandoned cart для e-commerce
+- Аудит доставляемости и сегментации
+- Работа с Klaviyo/Mailchimp/Brevo
+- Безопасная отправка кампании с подтверждением
+key_skills:
+- email-marketing-bible
+skills_count: 2
+format: claude-plugin
+language: en
+install: 'ZIP из релиза → загрузить в Claude; или /plugin marketplace add CosmoBlk/email-marketing-bible && /plugin install email-marketing-bible@email-marketing-bible; для Codex/Cursor/Gemini: npx skills add CosmoBlk/email-marketing-bible'
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cowork: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Опционально ESP (Klaviyo, Mailchimp, Brevo, Kit); раскрыт конфликт интересов с Nitrosend
+security_ru: не замечено; отправка более чем 1 адресату только после «send it»
+stars: 394
+last_update: '2026-11-12'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Экспертный и безопасный email-скил. Один глубокий скил с 16 references, версии и changelog; тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Скилл-база знаний по email-маркетингу (908 источников) от основателя SmartrMail. Авторский пост на r/ClaudeAI и HN; независимых отзывов практически нет. Цель — убрать выдуманные бенчмарки в ответах Claude.
+  pros_ru:
+  - Опора на источники, а не на догадки модели
+  - Опытный автор (SmartrMail, 28K клиентов)
+  cons_ru:
+  - Мало отзывов
+  - Это база знаний, а не автоматизация
+  sources:
+  - title: Claude Code skill for email marketing (free, open source)
+    url: https://www.reddit.com/r/ClaudeAI/comments/1ractvz/
+    date: null
+    type: reddit
+  - title: 'HN: email-marketing-bible'
+    url: https://news.ycombinator.com/item?id=47096335
+    date: null
+    type: hn

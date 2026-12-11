@@ -1,0 +1,69 @@
+repo: nexscope-ai/eCommerce-Skills
+category: ecommerce
+also: []
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценообразование, маркетинг, цепочки поставок, защита бренда.'
+use_cases_ru:
+- Поиск товаров для дропшиппинга
+- Мониторинг цен конкурентов
+- Расчёт маржи по площадкам
+- Защита бренда от контрафакта
+key_skills:
+- profit-margin-calculator
+- competitor-price-tracker
+- dropshipping-product-research
+- dynamic-pricing-ecommerce
+- brand-protection-amazon
+- supply-chain-optimization
+- customer-feedback-analysis
+- cross-border-ecommerce
+skills_count: 162
+format: skill-md
+language: en
+install: npx skills add nexscope-ai/eCommerce-Skills -g (или --skill <name> -g)
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python-скрипты, промо Nexscope MCP/API
+risk_flags:
+- нет YAML frontmatter у части скилов
+security_ru: скрипты обращаются к Reddit/соцсетям для сбора данных; иначе не замечено
+stars: 1675
+last_update: '2026-12-04'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широко, но нарушения формата и шаблонность. Часть SKILL.md без YAML-frontmatter (не соответствует стандарту), качество неоднородное; есть отдельные тесты.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 5/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: '157 скиллов для онлайн-продавцов (Amazon, Shopify, Etsy, TikTok Shop). Hysenlabs: это фреймворки без данных — цифры зависят от того, что введёт пользователь; README противоречив (157 vs 142). SkillCritic: глубина 2, есть заглушки-скрипты. Вендор продвигает свой продукт Nexscope.'
+  pros_ru:
+  - Широкий охват e-commerce задач
+  - MIT
+  cons_ru:
+  - Нет данных — только фреймворки
+  - Несогласованные числа, заглушки
+  - Нет релизов/версий
+  sources:
+  - title: 'hysenlabs: nexscope-ai/eCommerce-Skills review'
+    url: https://hysenlabs.com/projects/nexscope-ai-ecommerce-skills
+    date: null
+    type: blog
+  - title: 'SkillCritic: nexscope-ai/eCommerce-Skills — with caveats'
+    url: https://skillcritic.com/skills/nexscope-ai/eCommerce-Skills/
+    date: null
+    type: catalog
+  - title: 'Reddit r/shopify: eCommerce skills'
+    url: https://www.reddit.com/r/shopify/comments/1uw7w06/
+    date: null
+    type: reddit

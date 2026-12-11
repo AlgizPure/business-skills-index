@@ -1,0 +1,54 @@
+repo: anildash/better-documents
+category: documents
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Скил Анила Дэша, применяющий принципы деловой коммуникации к генерации и ревью документов, презентаций и писем: ask в начале, вывод до контекста, меньше «AI-вида».'
+use_cases_ru:
+- Написание меморандумов и предложений
+- Ревью презентации с отчётом CRITICAL/MAJOR/MINOR
+- Улучшение отчётов для руководства
+- Проверка писем перед отправкой
+key_skills:
+- better-documents
+skills_count: 1
+format: skill-md
+language: en
+install: npx skills add github:anildash/better-documents (или скопировать SKILL.md в ~/.claude/skills/better-documents/)
+agents:
+  claude-code: by-standard
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: GPL-3.0
+deps:
+- нет
+security_ru: не замечено
+stars: 184
+last_update: '2026-10-16'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Правила деловой коммуникации для документов, которые пишет или проверяет AI. Без рисков.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 'Один SKILL.md от Анила Даша: пять проходов ревью бизнес-документов (структура, «просьба» вначале, без AI-шаблонов и «AI-шрифтов»). Обзор Artificially Intimidating очень положительный — «бесплатный скилл, который учит Claude не выглядеть как Claude»; основан на известном посте автора.'
+  pros_ru:
+  - Известный автор, компактно и полезно
+  - Нет зависимостей и рисков
+  cons_ru:
+  - Узкая задача, один файл
+  sources:
+  - title: 'Anil Dash: Becoming Skilled at Making Documents'
+    url: https://www.anildash.com/2026/07/24/make-better-documents-skill/
+    date: '2026-07-24'
+    type: blog
+  - title: 'better-documents: The Free Claude Skill That Tells Claude to Stop Looking Like Claude'
+    url: https://artificiallyintimidating.com/p/better-documents
+    date: '2026-08-18'
+    type: blog

@@ -1,0 +1,68 @@
+repo: AIDevGTM/gtm-cofounder
+category: sales
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: '20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня пользователей, запуск, ценообразование, founder-led sales.'
+use_cases_ru:
+- Позиционирование devtool/AI-продукта
+- План получения первых 50 пользователей
+- Запуск на Product Hunt / HN
+- Ценообразование и founder-led продажи
+key_skills:
+- 00-start-here
+- 04-positioning-and-story
+- 06-value-prop-that-converts
+- 09-first-50-users
+- 10-launch-it
+- 12-pricing
+- 13-founder-led-sales
+- 18-growth-loops
+skills_count: 20
+format: claude-plugin
+language: en
+install: /plugin marketplace add AIDevGTM/gtm-cofounder && /plugin install gtm-cofounder@gtm-cofounder; или npx skills add AIDevGTM/gtm-cofounder; или cp -r gtm-cofounder/skills/* ~/.claude/skills/; ZIP из релиза для Claude apps
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: declared
+  claude-ai: declared
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 351
+last_update: '2026-12-07'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Цельная GTM-программа для технических основателей. Единый founder-brief, на который опираются все скилы, нумерованный путь; без тестов, но с релизами.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: '17–18 GTM-скиллов для технических основателей: интервью → founder-brief → приоритизированный роадмап (позиционирование, первые пользователи, запуск, pricing). Авторские посты на Reddit и HN получили мало откликов; один комментатор отметил риск слишком общих черновиков.'
+  pros_ru:
+  - Агент-агностичные Markdown-скиллы, MIT
+  - Сохраняемая «память» в файлах проекта
+  cons_ru:
+  - Мало внешних отзывов
+  - Риск генеричных результатов
+  sources:
+  - title: I built an open-source pack of Claude Skills that works like a GTM co-founder
+    url: https://www.reddit.com/r/ClaudeAI/comments/1v8sqb0/
+    date: null
+    type: reddit
+  - title: 18 GTM skills for technical founders
+    url: https://www.reddit.com/r/ClaudeCode/comments/1v9p81x/
+    date: null
+    type: reddit
+  - title: 'HN: open-source GTM skills for solo dev-tool/AI founders'
+    url: https://news.ycombinator.com/item?id=49075954
+    date: null
+    type: hn

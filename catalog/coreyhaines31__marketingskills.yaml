@@ -1,0 +1,82 @@
+repo: coreyhaines31/marketingskills
+category: marketing
+also:
+- seo
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, запуски.'
+use_cases_ru:
+- Аудит и оптимизация конверсии лендинга
+- Написание копирайта и email-цепочек
+- Программатик SEO и AI-SEO
+- Планирование запуска продукта и ценообразования
+key_skills:
+- cro
+- copywriting
+- programmatic-seo
+- ai-seo
+- pricing
+- launch
+- cold-email
+- analytics
+skills_count: 53
+format: marketplace
+language: en
+install: npx skills add coreyhaines31/marketingskills (опц. --skill cro copywriting, -a claude-code) или /plugin marketplace add coreyhaines31/marketingskills
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+  opencode: by-standard
+license: MIT
+deps:
+- Опционально CLI/API маркетинговых инструментов; промо агентства Conversion Factory, Swipe Files, Magister
+security_ru: не замечено; есть собственный сканер скрытого контента (check-hidden-content.mjs)
+stars: 65694
+last_update: '2026-12-11'
+curator:
+  score: 9
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Эталон маркетинговых скилов: 53 скила, частые релизы, регрессионные evals. Для Heard & Booked и Deep & Bold подходят cro, copywriting, pricing, launch и cold-email. В README есть партнёрские ссылки; уязвимость SSRF в teardown.mjs закрыта (#1094).'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 'Самый популярный маркетинговый набор (≈66K звёзд): CRO, копирайтинг, SEO, email, paid, pricing и т.д. Независимый обзор aiparabellum после теста называет скиллы конкретными, короткими и честными о пробелах; на Reddit его рекомендуют маркетологам как первый выбор. SkillCritic — recommended с оговоркой прочитать раскрытие партнёрств.'
+  pros_ru:
+  - Конкретные, хорошо структурированные скиллы под маркетинг SaaS
+  - Активное сопровождение, CI с проверкой скрытого контента
+  - Широкое признание сообщества
+  cons_ru:
+  - Есть партнёрские/реферальные упоминания сервисов
+  - Отдельные скрипты имели уязвимости (SSRF в teardown.mjs, исправлено)
+  - Ориентирован на SaaS/B2B
+  sources:
+  - title: Corey Haines Marketing Skills for Claude Code (review)
+    url: https://aiparabellum.com/corey-haines-marketing-skills-for-claude-code/
+    date: '2026-12-09'
+    type: blog
+  - title: What are the Must-Have Claude Skills for marketers in 2026?
+    url: https://www.reddit.com/r/ClaudeAI/comments/1qi080n/what_are_the_musthave_claude_skills_for_marketers/
+    date: null
+    type: reddit
+  - title: 'X: PaulKlayVC about marketingskills'
+    url: https://x.com/PaulKlayVC/status/2128853595013492774
+    date: null
+    type: x
+  - title: 'SkillCritic: coreyhaines31/marketingskills — recommended'
+    url: https://skillcritic.com/skills/coreyhaines31/marketingskills/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #1094: teardown.mjs SSRF'
+    url: https://github.com/coreyhaines31/marketingskills/issues/1094
+    date: null
+    type: issue
+  - title: 'GitHub issue #931: CI: fail on hidden content in skill files'
+    url: https://github.com/coreyhaines31/marketingskills/issues/931
+    date: null
+    type: issue

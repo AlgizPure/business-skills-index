@@ -1,0 +1,64 @@
+repo: nexscope-ai/Amazon-Skills
+category: ecommerce
+also: []
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.'
+use_cases_ru:
+- Аудит и оптимизация листинга
+- Подбор ключевых слов и backend-keywords
+- Расчёт FBA-юнит-экономики
+- Стратегия рекламы Amazon PPC
+key_skills:
+- amazon-keyword-research
+- amazon-listing-optimization
+- amazon-a-plus-content
+- amazon-fba-calculator
+- amazon-advertising-strategy
+- amazon-buy-box
+- amazon-competitor-analysis
+- amazon-inventory-management
+skills_count: 52
+format: skill-md
+language: en
+install: npx skills add nexscope-ai/Amazon-Skills -g (или --skill <name> -g)
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Промо Nexscope MCP/API для данных
+risk_flags:
+- 'парсинг Amazon: риск нарушения ToS'
+security_ru: не замечено
+stars: 948
+last_update: '2026-11-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Полезный нишевый справочник без данных. Аккуратные однотипные скилы, без тестов; ценность ограничена без живых данных.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: '53 скилла для продавцов Amazon (ключевые слова, конкуренты, аудит листингов, FBA-калькуляторы). Hysenlabs: самые конкретные — калькуляторы, но таблицы комиссий и пошлин не версионируются и устаревают. SkillCritic: промпты без данных, парсит страницы Amazon, продвигает платный продукт вендора.'
+  pros_ru:
+  - Полезные калькуляторы FBA/пошлин
+  cons_ru:
+  - Тарифы без даты актуальности
+  - Парсинг страниц Amazon
+  - Промо платного Nexscope
+  sources:
+  - title: 'hysenlabs: Amazon Skills Review'
+    url: https://hysenlabs.com/projects/nexscope-ai-amazon-skills
+    date: null
+    type: blog
+  - title: 'SkillCritic: nexscope-ai/Amazon-Skills — with caveats'
+    url: https://skillcritic.com/skills/nexscope-ai/Amazon-Skills/
+    date: null
+    type: catalog

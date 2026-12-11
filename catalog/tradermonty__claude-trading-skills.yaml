@@ -1,0 +1,64 @@
+repo: tradermonty/claude-trading-skills
+category: investing
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скринеры (CANSLIM, дивиденды), бэктест, риск-менеджмент и журнал сделок.'
+use_cases_ru:
+- Ежедневный обзор рынка и дашборд
+- Скрининг акций по CANSLIM/дивидендному росту
+- Планирование сделки с риск-лимитами
+- Бэктест и разработка стратегий
+key_skills:
+- breadth-chart-analyst
+- canslim-screener
+- dividend-growth-ranker
+- backtest-expert
+- breakout-trade-planner
+- drawdown-circuit-breaker
+- earnings-calendar
+- economic-calendar-fetcher
+skills_count: 177
+format: marketplace
+language: en, ja
+install: 'claude plugin marketplace add tradermonty/claude-trading-skills && claude plugin install trading-skills-analysis@claude-trading-skills; Codex: codex plugin marketplace add tradermonty/claude-trading-skills; или скопировать папку скила в ~/.claude/skills/'
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Опционально платные API рыночных данных (FMP, FINVIZ и др.), есть режим без платных API; ~1700 Python-скриптов
+security_ru: есть SECURITY.md и privacy policy; большой объём скриптов с сетевыми запросами к дата-провайдерам — проверять ключи
+stars: 10574
+last_update: '2026-12-11'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Лучший набор для частного инвестора, но для бизнес-задач вторичен. Нужны платные FMP и FINVIZ.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: positive
+  summary_ru: '74–77 трейдинговых скиллов (режим рынка, скринеры VCP/CANSLIM, position sizing, журнал сделок). Подробный честный обзор MoneyFlock: «мастерская, а не робот», активно поддерживается (1500 коммитов, 41 контрибьютор), индекс честно показывает непроверенные скиллы. SkillCritic: требует платных FMP/FINVIZ, Alpaca.'
+  pros_ru:
+  - Активное сопровождение, процессный подход
+  - Честный индекс статусов проверки
+  - Журнал и пост-трейд ревью
+  cons_ru:
+  - Нужны платные данные (FMP, FINVIZ Elite)
+  - Не для автотрейдинга и скальпинга
+  - Часть скиллов beta
+  sources:
+  - title: 'Tradermonty Claude Trading Skills: An Honest Review'
+    url: https://www.moneyflock.com/contents/articles/tradermonty-claude-trading-skills-review
+    date: '2026-11-29'
+    type: blog
+  - title: 'SkillCritic: tradermonty/claude-trading-skills — with caveats'
+    url: https://skillcritic.com/skills/tradermonty/claude-trading-skills/
+    date: null
+    type: catalog

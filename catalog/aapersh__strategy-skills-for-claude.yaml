@@ -1,0 +1,58 @@
+repo: aapersh/strategy-skills-for-claude
+category: strategy
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная модель, риски, коммуникация) в стиле MBB.
+use_cases_ru:
+- Аудит допущений бизнес-плана
+- Сегментация клиентов и profit pool анализ
+- Построение business case и стратегических опций
+- Подготовка decision memo для правления
+key_skills:
+- assumption-audit
+- market-mapping
+- profit-pool-analysis
+- business-case-builder
+- pricing-strategy
+- transformation-roadmap
+- war-gaming
+- decision-memo
+skills_count: 0
+format: mixed
+language: en
+install: 'Нет установщика: вручную загрузить нужный .md из skills/ в Claude (Skills/Project) или скопировать как SKILL.md в ~/.claude/skills/<name>/'
+agents:
+  claude-ai: declared
+  claude-code: by-standard
+license: none
+deps:
+- Нет зависимостей; README в основном промо платного сервиса Oria (PowerPoint add-in)
+security_ru: не замечено (только markdown)
+stars: 388
+last_update: '2026-09-08'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Полезные консалтинговые воркфлоу, но нестандартный формат и тяжёлое промо. Файлы не в формате SKILL.md (просто .md без папок), README на 50% реклама Oria; методически содержательно, но без references и примеров.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 5/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 21 автономный скилл для стратегического консалтинга в 6 доменах. Обзор на vc.ru («полезная репа») положительный, но это скорее анонс; отзывов о реальном применении мало.
+  pros_ru:
+  - Компактные, независимые скиллы
+  - Покрывает классические консалтинговые фреймворки
+  cons_ru:
+  - Мало независимой проверки качества
+  sources:
+  - title: 21 консалтинговый навык для Claude — vc.ru
+    url: https://vc.ru/id6035795/3262654-navyki-strategicheskogo-konsultirovaniya-dlya-claude
+    date: null
+    type: blog
+  - title: Building a Claude skill for consulting and strategy work
+    url: https://www.reddit.com/r/ClaudeAI/comments/1sex1ku/
+    date: null
+    type: reddit

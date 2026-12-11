@@ -1,0 +1,64 @@
+repo: w95/awesome-claude-corporate-skills
+category: collections
+also:
+- operations
+status: watch
+type: collection
+used_in: []
+purpose_ru: Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, закупки, документы), в основном переупакованных из официальных и комьюнити-репозиториев.
+use_cases_ru:
+- DCF и 3-statement модели
+- Подготовка к заседанию правления
+- Подготовка к звонку и research аккаунта
+- Бенчмаркинг компенсаций
+key_skills:
+- 3-statements
+- dcf-model
+- board-meeting-prep
+- business-case-builder
+- account-research
+- call-prep
+- compensation-benchmarking
+- churn-analysis
+skills_count: 166
+format: skill-md
+language: en
+install: git clone https://github.com/w95/awesome-claude-corporate-skills.git && cp -r awesome-claude-corporate-skills/02-finance-accounting/. ~/.claude/skills/ (или отдельный скил)
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cowork: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+risk_flags:
+- копии чужих скилов одним коммитом, лицензия неясна
+security_ru: не замечено; копии чужих скилов без обновлений — проверять лицензии
+stars: 364
+last_update: '2026-02-26'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Удобная навигация, но устаревшие копии чужих скилов. Один коммит (февраль 2026), копии скилов Anthropic и других без синхронизации; удобная навигация по ролям.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 5/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 166 скиллов по корпоративным ролям (C-level, финансы, HR, маркетинг, продажи). Есть русскоязычный разбор на raytsystem.ru («как собрать AI-команду по отделам»); иначе — только каталоги, отзывов о применении нет.
+  pros_ru:
+  - Структура по отделам удобна для корпоративного внедрения
+  cons_ru:
+  - Нет отзывов о реальном использовании
+  sources:
+  - title: '166 Claude Skills: как собрать AI-команду по отделам'
+    url: https://raytsystem.ru/m/166-claude-skills-kak-sobrat-ai-komandu-po-otdelam
+    date: null
+    type: blog
+  - title: 'awesomeskills.dev: w95/awesome-claude-corporate-skills'
+    url: https://www.awesomeskills.dev/en/skill/w95-awesome-claude-corporate-skills
+    date: null
+    type: catalog

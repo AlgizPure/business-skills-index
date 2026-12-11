@@ -1,0 +1,56 @@
+repo: evolsb/claude-legal-skill
+category: legal
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными стандартами и redline-правками для юристов.
+use_cases_ru:
+- Ревью NDA с позиции получающей стороны
+- Анализ SaaS- и merchant-договоров
+- Due diligence договоров при M&A
+- Подготовка redlines к переговорам
+key_skills:
+- contract-review
+skills_count: 1
+format: skill-md
+language: en
+install: 'git clone https://github.com/evolsb/claude-legal-skill ~/.claude/skills/contract-review (Codex: ~/.codex/skills/contract-review); опционально pip install git+https://github.com/evolsb/legal-redline-tools.git для redline-документов'
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Опционально Python-пакет legal-redline-tools автора
+security_ru: не замечено
+stars: 533
+last_update: '2026-07-23'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Методически сильный юридический скил. Хорошо обоснованная методика (CUAD, бенчмарки), файл назван skill.md в нижнем регистре; тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Скилл ревью договоров (NDA, SaaS/MSA, merchant) с учётом позиции стороны, рыночными бенчмарками и конкретными редлайнами на базе CUAD. Авторский пост на r/ClaudeAI подробен; независимых отзывов мало. Баг: файл skill.md в нижнем регистре не определяется на Linux.'
+  pros_ru:
+  - Учёт позиции стороны, конкретные редлайны
+  - Основан на датасете CUAD
+  cons_ru:
+  - Не юридическая консультация
+  - Баг регистра имени файла (#13)
+  sources:
+  - title: I built a free contract review skill for Claude Code
+    url: https://www.reddit.com/r/ClaudeAI/comments/1r6tse1/i_built_a_free_contract_review_skill_for_claude/
+    date: null
+    type: reddit
+  - title: 'GitHub issue #13: skill.md lowercase not detected on Linux'
+    url: https://github.com/evolsb/claude-legal-skill/issues/13
+    date: null
+    type: issue

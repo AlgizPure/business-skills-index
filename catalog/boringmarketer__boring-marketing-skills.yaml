@@ -1,0 +1,50 @@
+repo: boringmarketer/boring-marketing-skills
+category: marketing
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-поиск, реклама, email и глубокий пакет для локального бизнеса.'
+use_cases_ru:
+- Маркетинг локального бизнеса (GBP, отзывы, service-area pages)
+- Проверка инкрементальности рекламы по журналу звонков
+- Позиционирование и direct-response копирайтинг
+- Поиск клиентов для агентства
+key_skills:
+- start-here
+- positioning-angles
+- direct-response-copy
+- local-seo-plan
+- google-business-profile
+- ads-incrementality-check
+- landing-page
+- ai-search
+skills_count: 32
+format: claude-plugin
+language: en
+install: npx skills add boringmarketer/boring-marketing-skills; или /plugin marketplace add boringmarketer/boring-marketing-skills && /plugin install boring-marketing@boring-marketing-skills; затем /start-here
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Работает без платных инструментов; опционально ключи Kit/Beehiiv/Resend/Replicate; промо boringfunnels.com
+security_ru: не замечено
+stars: 1034
+last_update: '2026-11-17'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Практичный, протестированный маркетинговый набор. 116 references, Python-тесты с фикстурами, версии; очень практичный контент.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: none
+  summary_ru: 32 бесплатных маркетинговых скилла (research, позиционирование, копирайтинг, SEO, AI-поиск, реклама, email). Репозиторий создан в ноябре 2026; найдены только листинги в каталогах, отзывов нет.
+  cons_ru:
+  - Очень новый
+  - Нет внешних отзывов

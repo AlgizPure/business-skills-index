@@ -1,0 +1,85 @@
+repo: anthropics/knowledge-work-plugins
+category: operations
+also:
+- sales
+- finance
+- marketing
+- legal
+status: candidate
+type: official
+used_in: []
+purpose_ru: Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс партнёрские (Slack, Zoom, Carta и др.) для Cowork.
+use_cases_ru:
+- Подготовка к звонку и research аккаунта для продаж
+- Close management и SOX-тестирование в финансах
+- Compliance check договоров для юристов
+- Построение дашбордов и анализ данных
+key_skills:
+- account-research
+- call-prep
+- close-management
+- compliance-check
+- competitive-intelligence
+- build-dashboard
+- campaign-plan
+- create-cowork-plugin
+skills_count: 256
+format: marketplace
+language: en
+install: 'Из Cowork (claude.com/plugins) или в Claude Code: claude plugin marketplace add anthropics/knowledge-work-plugins и claude plugin install sales@knowledge-work-plugins'
+agents:
+  cowork: declared
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: Apache-2.0
+deps:
+- Коннекторы MCP к CRM/Slack/Zoom/Carta и др. (часть — платные SaaS); bio-research требует Nextflow/Docker
+security_ru: в bio-research подсказка установки curl -s https://get.nextflow.io | bash; остальное не замечено
+stars: 37868
+last_update: '2026-12-10'
+curator:
+  score: 9
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Официальные плагины Anthropic для Claude Cowork/Code по функциям (sales, finance, legal, marketing, PM, data и др.). В обзорах и на Reddit Data Analysis, Productivity и Sales называют самыми полезными «из коробки», остальным нужна настройка под компанию; ценность сильно зависит от подключённых коннекторов (CRM, хранилища данных).
+  pros_ru:
+  - Официальный источник, активное сопровождение
+  - Структура skills+commands+connectors+subagents
+  - Sales/Data/Productivity работают почти без настройки (по отзывам)
+  cons_ru:
+  - Вертикальные плагины (HR, Ops, финуслуги) — каркасы, требуют контекста компании
+  - Без платных коннекторов (CRM, Snowflake и т.п.) ценность падает
+  - Есть сообщения о излишне уверенных выводах и рискованных действиях
+  sources:
+  - title: Rating Claude Cowork Plugins. Full Tier List of 21 plugins
+    url: https://www.reddit.com/r/ClaudeCowork/comments/1rz4jft/rating_claude_cowork_plugins_full_tier_list_of_21/
+    date: null
+    type: reddit
+  - title: 'SkillCritic: anthropics/knowledge-work-plugins — with caveats'
+    url: https://skillcritic.com/skills/anthropics/knowledge-work-plugins/
+    date: null
+    type: catalog
+  - title: 'mrkeyoor: knowledge-work-plugins'
+    url: https://mrkeyoor.com/repos/knowledge-work-plugins/
+    date: null
+    type: blog
+  - title: 'Claude World: Anthropic Knowledge Work Plugins overview'
+    url: https://claude-world.com/articles/anthropic-knowledge-work-plugins-overview/
+    date: null
+    type: blog
+  - title: 'HN: Anthropic – Legal Productivity Plugin'
+    url: https://news.ycombinator.com/item?id=46883133
+    date: null
+    type: hn
+  - title: 'GitHub issue #1470: invoice-chase sends reminders on disputed invoices'
+    url: https://github.com/anthropics/knowledge-work-plugins/issues/1470
+    date: null
+    type: issue

@@ -1,0 +1,62 @@
+repo: Jakeschincariol/instagram-agent-skill
+category: social
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.'
+use_cases_ru:
+- Сценарии Reels и карусели для бренда
+- Недельный контент-план
+- Аудит профиля и прошлых постов
+- Ответы на комментарии и DM
+key_skills:
+- ig-reel
+- ig-viral
+- ig-caption
+- ig-carousel
+- ig-plan
+- ig-profile
+- ig-human
+- ig-audit
+skills_count: 13
+format: claude-plugin
+language: en
+install: git clone https://github.com/Jakeschincariol/instagram-agent-skill.git && cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/; или /plugin marketplace add Jakeschincariol/instagram-agent-skill && /plugin install instagram-agent
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 12950
+last_update: '2026-09-13'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 13 скиллов для ведения Instagram (Reels по хук-формулам, вирусный ресёрч, календарь). На Substack есть два обзора, включая эксперимент «дал Claude вести мой Instagram»; тон в целом позитивный. Issues заполнены случайным спамом.
+  pros_ru:
+  - Конкретные хук-формулы и шаблоны
+  - Популярен (≈13K звёзд)
+  cons_ru:
+  - Трекер issues засорён спамом
+  - Нет подтверждённых метрик роста
+  sources:
+  - title: 'The Instagram Agent Skill: 13 free skills'
+    url: https://mehdiagentai.substack.com/p/the-instagram-agent-skill-13-free
+    date: null
+    type: blog
+  - title: I let Claude run my Instagram account
+    url: https://shikshita.substack.com/p/i-let-claude-run-my-instagram-account
+    date: null
+    type: blog

@@ -1,0 +1,63 @@
+repo: openaccountant/skills
+category: finance
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, runway, долги, чистая стоимость активов.'
+use_cases_ru:
+- P&L и закрытие месяца для малого бизнеса
+- Прогноз cash flow и runway
+- Квартальные налоги и sales-tax nexus (США)
+- Анализ прибыльности клиентов и концентрации выручки
+key_skills:
+- profit-loss
+- month-end-close
+- cash-flow-forecast
+- runway-calculator
+- break-even-calc
+- invoice-aging
+- quarterly-taxes
+- client-profitability
+skills_count: 44
+format: skill-md
+language: en
+install: 'npx skills add openaccountant/skills (или --skill tax-prep); Pi: pi install git:github.com/openaccountant/skills; Wilson CLI: git clone ... ~/.openaccountant/skills'
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: declared
+  gemini-cli: declared
+  opencode: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Опционально Wilson CLI (свой продукт автора), импорт банковских выписок
+security_ru: не замечено
+stars: 154
+last_update: '2026-04-09'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Базовые финскилы без глубины и тестов. Короткие понятные скилы, но довольно поверхностные; не обновлялся с апреля 2026, тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 5/10. '
+reviews:
+  sentiment: none
+  summary_ru: 44 финансовых скилла (P&L, бюджет, налоги, погашение долгов) от Open Accountant (не путать с openaccountants). Найдены только собственная документация и каталог skills.sh; отзывов нет.
+  pros_ru:
+  - Простые личные/малобизнесовые финансы
+  cons_ru:
+  - Нет внешних отзывов
+  - Легко спутать с openaccountants/openaccountants
+  sources:
+  - title: 'Open Accountant: Free Skills Plugin'
+    url: https://openaccountant.ai/skills/
+    date: null
+    type: blog
+  - title: 'skills.sh: openaccountant/skills'
+    url: https://www.skills.sh/openaccountant/skills
+    date: null
+    type: catalog

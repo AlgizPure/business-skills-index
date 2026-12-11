@@ -1,0 +1,64 @@
+repo: OneWave-AI/claude-skills
+category: collections
+also:
+- sales
+- marketing
+status: watch
+type: collection
+used_in: []
+purpose_ru: '~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».'
+use_cases_ru:
+- Board deck и прогноз cash flow
+- Разбор оттока (churn autopsy) и бюджетная оптимизация
+- Аудит доступности сайта и бренд-консистентности
+- Параллельный запуск множества агентов для больших задач
+key_skills:
+- board-deck-generator
+- cash-flow-forecaster
+- bookkeeping-close
+- churn-autopsy
+- brand-voice-analyzer
+- champion-identifier
+- ai-readiness-assessment
+- agent-army
+skills_count: 233
+format: marketplace
+language: en
+install: 'git clone https://github.com/OneWave-AI/claude-skills.git ~/.claude/skills (или ~/.codex/skills); отдельный скил: claude skill install OneWave-AI/claude-skills/<skill-name>; есть .claude-plugin/marketplace.json с плагинами agent-army, scout-pro'
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  cowork: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Скилы в основном zero-dependency; agent-army потребляет много токенов; промо OneWave AI
+security_ru: не замечено
+stars: 470
+last_update: '2026-12-04'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Большой, но разношёрстный каталог. Много references, но качество неоднородно и разброс тем (вплоть до bracket-predictor); мало тестов.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: none
+  summary_ru: 200+ скиллов для продаж, маркетинга, дизайна и инженерии от консалтинга OneWave AI. Найдены листинги (followagents) и собственные страницы компании; независимых отзывов нет. Библиотека служит витриной услуг OneWave по кастомным скиллам (вывод).
+  pros_ru:
+  - Большой охват
+  cons_ru:
+  - Нет независимых отзывов
+  sources:
+  - title: 'FollowAgents: OneWave Claude Skills Library'
+    url: https://followagents.com/en/agents/onewave-ai-claude-skills
+    date: null
+    type: catalog
+  - title: 'OneWave AI: Custom Claude Skills'
+    url: https://www.onewave-ai.com/custom-claude-skills
+    date: null
+    type: blog

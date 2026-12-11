@@ -1,0 +1,63 @@
+repo: gmapsscraper/google-maps-agent-skills
+category: sales
+also: []
+status: rejected
+type: vendor
+used_in: []
+purpose_ru: '8 скилов для лидогенерации по Google Maps: выгрузка компаний, извлечение email, анализ отзывов и конкурентов, холодные письма — через платный API gmapsscraper.io.'
+use_cases_ru:
+- Сбор базы локальных бизнесов по категории и городу
+- Поиск контактных email для холодного outreach
+- Анализ конкурентов по отзывам
+- Экспорт лидов в HubSpot/Pipedrive
+key_skills:
+- google-maps-scraper
+- google-maps-leads
+- business-email-extractor
+- local-business-finder
+- google-maps-export
+- cold-email-local-business
+- competitor-analysis-local
+- google-maps-reviews-scraper
+skills_count: 8
+format: skill-md
+language: en (+README на 8 языках)
+install: npx clawhub@latest install gmapsscraper/google-maps-scraper или npx skills add gmapsscraper/google-maps-agent-skills/google-maps-scraper (или cp -r google-maps-scraper/ ~/.claude/skills/)
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Платный API gmapsscraper.io (GMAPS_SCRAPER_API_KEY, кредиты), curl
+risk_flags:
+- требует платный API gmapsscraper.io
+- 'сбор email с Google Maps: риски ToS Google и GDPR'
+security_ru: запросы к API автора через curl с ключом; юридические риски сбора персональных данных/email (GDPR, ToS Google)
+stars: 134
+last_update: '2026-05-31'
+curator:
+  score: 4
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Не рекомендую для Heard & Booked: правовые риски сбора контактов. Лиды лучше брать из легальных B2B-баз.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус rejected, оценка 4/10. Отклонён по правовым рискам.'
+reviews:
+  sentiment: mixed
+  summary_ru: 8 скиллов для сбора данных о компаниях из Google Maps (лидогенерация). Есть страница на Product Hunt; скиллы работают через платный API gmapsscraper.io. Независимых отзывов нет.
+  pros_ru:
+  - Простая лидогенерация по локальному бизнесу
+  cons_ru:
+  - Зависимость от платного API
+  - Нет отзывов
+  sources:
+  - title: 'Product Hunt: Google Maps Agent Skills'
+    url: https://www.producthunt.com/products/google-maps-agent-skills
+    date: null
+    type: ph
+  - title: gmapsscraper.io
+    url: https://gmapsscraper.io/
+    date: null
+    type: blog

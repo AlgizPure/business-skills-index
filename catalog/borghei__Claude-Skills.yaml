@@ -1,0 +1,69 @@
+repo: borghei/Claude-Skills
+category: collections
+also: []
+status: watch
+type: collection
+used_in: []
+purpose_ru: '411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг, C-level, комплаенс, бизнес-операции, юр. и финансы.'
+use_cases_ru:
+- Подготовка board deck и board meeting
+- Экономика каналов и партнёрских программ
+- Комплаенс-аудиты
+- Бизнес-аналитика и инвест-советник
+key_skills:
+- board-deck-builder
+- ceo-advisor
+- cfo-advisor
+- channel-economics
+- business-investment-advisor
+- change-management
+- business-intelligence
+- capacity-planner
+skills_count: 420
+format: marketplace
+language: en
+install: '/plugin marketplace add borghei/Claude-Skills, затем /plugin install c-level-skills@claude-code-skills (или другой бандл); для Cursor/Codex/Gemini/Copilot: npx @borghei/claude-skills add <skill>; в Claude desktop — Browse plugins → borghei/Claude-Skills'
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: by-standard
+  kimi: by-standard
+  opencode: by-standard
+license: NOASSERTION
+deps:
+- Node 18+ для npx-установщика, Python stdlib; есть MCP-сервер
+risk_flags:
+- 'Commons Clause: ограничение коммерческого использования'
+- почти дублирует alirezarezvani/claude-skills
+security_ru: большой объём скриптов (1300+) — рекомендуется выборочная проверка; явных угроз не замечено
+stars: 1328
+last_update: '2026-12-03'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Огромный охват с инструментами, но пересекается с другим репо и неоднороден. Похож по структуре на alirezarezvani/claude-skills (вероятно форк/параллельная ветка); много references и релизов, но объём ведёт к неоднородности.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Огромная мультидоменная библиотека (368–411 скиллов, 1000+ stdlib Python-инструментов). Hysenlabs описывает как широкую библиотеку промптов и тулинга; SkillCritic предупреждает, что Commons Clause ограничивает коммерческое использование. В issues — ошибки в скоринговых скриптах.
+  pros_ru:
+  - Огромный охват команд
+  - Python-инструменты без внешних зависимостей
+  cons_ru:
+  - Commons Clause — коммерческие ограничения
+  - Ошибки в расчётах скриптов (#68/#70)
+  - Устаревшие данные о ценах (#33)
+  sources:
+  - title: 'hysenlabs: Claude-Skills review'
+    url: https://hysenlabs.com/projects/borghei-claude-skills
+    date: null
+    type: blog
+  - title: 'SkillCritic: borghei/Claude-Skills — with caveats'
+    url: https://skillcritic.com/skills/borghei/Claude-Skills/
+    date: null
+    type: catalog

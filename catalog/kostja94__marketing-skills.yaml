@@ -1,0 +1,63 @@
+repo: kostja94/marketing-skills
+category: marketing
+also:
+- seo
+- social
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама, запуск; связана с репо Pagina, Bricks, Open Analytics.'
+use_cases_ru:
+- SEO-стратегия и подбор ключей
+- Проектирование типовых страниц (pricing, alternatives, comparison)
+- Контент-стратегия и брендинг
+- Планирование рекламных каналов
+key_skills:
+- seo-strategy
+- keyword-research
+- content-strategy
+- alternatives
+- comparison-table
+- core-web-vitals
+- competitor-research
+- copywriting
+skills_count: 177
+format: skill-md
+language: en
+install: 'npx skills add kostja94/marketing-skills --skill seo-strategy keyword-research content-strategy (или всё: npx skills add kostja94/marketing-skills)'
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+  opencode: by-standard
+license: MIT
+deps:
+- нет; часть скилов перенесена в другие репозитории автора
+security_ru: не замечено
+stars: 1183
+last_update: '2026-12-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широкий, методичный, но фрагментирован по репозиториям. Явное разделение фактов и допущений, но часть скилов — заглушки-указатели «moved»; много мелких скилов.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: none
+  summary_ru: 160+ маркетинговых скиллов (SEO, соцсети, инфлюенсеры, 40+ шаблонов страниц). Найдены только каталоги (skills.sh, claudeskills.info, seoskills.sh); содержательных отзывов нет.
+  pros_ru:
+  - Большой охват SEO/контента
+  cons_ru:
+  - Нет внешних отзывов
+  sources:
+  - title: 'skills.sh: kostja94/marketing-skills'
+    url: https://www.skills.sh/kostja94/marketing-skills
+    date: null
+    type: catalog
+  - title: 'claudeskills.info: kostja94/marketing-skills'
+    url: https://claudeskills.info/skills/kostja94/marketing-skills/
+    date: null
+    type: catalog

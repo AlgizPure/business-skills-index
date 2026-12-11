@@ -1,0 +1,63 @@
+repo: zapier/gtm-cheat-codes
+category: sales
+also:
+- operations
+status: candidate
+type: official
+used_in: []
+purpose_ru: 'Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, триажа входящих и проверяемых агентных воркфлоу с одобрением.'
+use_cases_ru:
+- Пакет материалов кампании из брифа
+- Постмортем кампании по данным
+- Ежедневная обработка лидов и маршрутизация владельцу аккаунта
+- Поиск social proof и написание customer stories
+key_skills:
+- mega-campaign-generator
+- campaign-postmortem
+- daily-lead-steward
+- find-lead-account-owner
+- customer-story-writer
+- named-account-trigger-radar
+- cross-crm-opportunity-sync
+- install-zapier
+skills_count: 21
+format: claude-plugin
+language: en
+install: git clone и использовать как Claude Code-плагин (.claude-plugin/plugin.json) или скопировать нужные папки skills/<категория>/<skill> в ~/.claude/skills; для действий подключить Zapier MCP (скил install-zapier)
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Zapier MCP / Zapier SDK (платная подписка Zapier), CRM, Google Sheets
+security_ru: не замечено; акцент на approval gates и audit trail
+stars: 369
+last_update: '2026-07-13'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Зрелые enterprise-паттерны от Zapier, но привязка к Zapier. Ориентирован на governance и реальные бизнес-процессы; тестов нет, обновлялся в июне 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 'Полевое руководство Zapier для GTM-команд: 14 воспроизводимых workflow как agent skills (планирование кампаний, CRM-контекст, customer proof). Hysenlabs: стоит внедрять командам, у которых уже есть CRM/хелпдеск и Codex/Claude Code; слабость — контроль процессов остаётся на команде, нет релизов. Блог Zapier популяризирует подход.'
+  pros_ru:
+  - Ревьюируемые workflow, MIT
+  - Реальный опыт GTM-команды Zapier
+  cons_ru:
+  - Нужны свои CRM/хелпдеск и интеграции
+  - Это инструкции, а не runtime; нет релизов
+  sources:
+  - title: 'hysenlabs: gtm-cheat-codes review'
+    url: https://hysenlabs.com/projects/zapier-gtm-cheat-codes
+    date: null
+    type: blog
+  - title: 'Zapier blog: Agent skills for GTM'
+    url: https://zapier.com/blog/agent-skills-for-gtm/
+    date: null
+    type: blog

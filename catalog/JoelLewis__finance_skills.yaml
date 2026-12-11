@@ -1,0 +1,65 @@
+repo: JoelLewis/finance_skills
+category: finance
+also:
+- investing
+status: candidate
+type: community
+used_in: []
+purpose_ru: '91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML, реклама, records), advisory-практика, трейдинг и операции.'
+use_cases_ru:
+- Расчёт TWR/IRR и аналитика портфеля
+- Проверка рекламы и раскрытий на соответствие FINRA/SEC
+- Онбординг клиентов и KYC/AML
+- Дашборды RIA-практики
+key_skills:
+- return-calculations
+- asset-allocation
+- anti-money-laundering
+- advertising-compliance
+- client-onboarding
+- conflicts-of-interest
+- advisor-dashboards
+- equity-compensation
+skills_count: 91
+format: marketplace
+language: en
+install: /plugin marketplace add JoelLewis/finance_skills и установка нужного плагина; или npx skills add JoelLewis/finance_skills --plugin wealth-management; или ./install.sh --plugin all --target <проект>
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python-скрипты для расчётов
+security_ru: не замечено
+stars: 292
+last_update: '2026-11-26'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Глубокий финпакет с trigger-evals. Хорошая доменная структура, trigger-evals и evals.json; ориентирован на регулирование США.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: none
+  summary_ru: 81 скилл в 7 плагинах для финансовых услуг (инвест-менеджмент, wealth, compliance). Найдены листинги (claudemarketplaces, skills.sh) и инструкция в каталоге CorpusIQ; независимых отзывов нет.
+  pros_ru:
+  - Широкий охват финансовых доменов
+  cons_ru:
+  - Нет внешних отзывов
+  - Часть скиллов US-only без пометки (#10)
+  sources:
+  - title: 'claudemarketplaces: joellewis/finance_skills'
+    url: https://claudemarketplaces.com/skills/joellewis/finance_skills
+    date: null
+    type: catalog
+  - title: 'CorpusIQ: Finance Skills setup'
+    url: https://docs.corpusiq.io/docs/hermes/skills/catalog/joellewis-finance-skills-setup
+    date: null
+    type: catalog
+  - title: 'GitHub issue #10: tax-efficiency is US-only'
+    url: https://github.com/JoelLewis/finance_skills/issues/10
+    date: null
+    type: issue

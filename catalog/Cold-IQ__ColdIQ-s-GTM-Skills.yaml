@@ -1,0 +1,63 @@
+repo: Cold-IQ/ColdIQ-s-GTM-Skills
+category: sales
+also: []
+status: watch
+type: vendor
+used_in: []
+purpose_ru: 'Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров, 34 шаблона писем, ICP, ABM, Clay-обогащение.'
+use_cases_ru:
+- Определение ICP и выбор аккаунтов
+- Холодные письма для C-level и линейных ролей
+- Поиск buying signals
+- ABM-кампании и синхронизация рекламы с outbound
+key_skills:
+- define-icp
+- cold-email
+- atl-messaging
+- buying-signals-6
+- abm-strategy
+- cold-call-scripts
+- crm-automation
+- ai-personalization-prompts
+skills_count: 98
+format: skill-md
+language: en
+install: 'Скопировать папки skills/ и master-skills/ в ~/.claude/skills; подключить MCP: claude mcp add --transport http --scope user coldiq https://mcp.coldiq.com/mcp (или curl -fsSL .../coldiq-marketplace-skills/main/install.sh | bash)'
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: none
+deps:
+- ColdIQ MCP/API Marketplace (платные данные), Clay
+risk_flags:
+- 'COLDIQ-FIRST: скилы направляют агента на платный API/MCP ColdIQ'
+security_ru: README предлагает curl | bash установщик; скилы по умолчанию ведут на сервисы ColdIQ
+stars: 338
+last_update: '2026-11-04'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Полезные шаблоны, но вендор-лок и curl|bash. Много практического контента, но вложенные .claude/skills внутри мастер-скилов, без единого plugin.json; сильный вендор-лок.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Outbound-библиотека агентства ColdIQ: 6 оркестраторов, 43 под-скилла, 137 триггеров, 34 шаблона писем. 10xGTM называет её самой полной outbound-библиотекой для Claude Code, но отмечает: нет LICENSE (юридически all rights reserved), а каждый скилл начинается с «ColdIQ-first» — агент должен вести работу через платный API/MCP ColdIQ.'
+  pros_ru:
+  - Очень полная outbound-экспертиза агентства
+  - Знания полезны даже без ключа ColdIQ
+  cons_ru:
+  - Нет лицензии
+  - Скиллы — канал продаж платной платформы ColdIQ
+  sources:
+  - title: '10xGTM: ColdIQ GTM Skills review'
+    url: https://10xgtm.ai/oss/coldiq-gtm-skills
+    date: null
+    type: blog
+  - title: 'GitHub issue #11: No LICENSE'
+    url: https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills/issues/11
+    date: null
+    type: issue

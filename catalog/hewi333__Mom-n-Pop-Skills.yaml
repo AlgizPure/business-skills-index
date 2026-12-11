@@ -1,0 +1,59 @@
+repo: hewi333/Mom-n-Pop-Skills
+category: operations
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «агент готовит — владелец одобряет — агент исполняет».'
+use_cases_ru:
+- Сметы и коммерческие предложения
+- Выставление счетов и приём оплат через Stripe
+- Синхронизация с QuickBooks и Outlook
+- Лёгкая CRM и маркетинговые кампании Mailchimp
+key_skills:
+- lead-to-payment
+- estimator-engine
+- crm-lite
+- quickbooks-online
+- stripe-payments
+- outlook-graph
+- mailchimp-integration
+- marketing-campaign-builder
+skills_count: 16
+format: skill-md
+language: en
+install: git clone https://github.com/hewi333/Mom-n-Pop-Skills.git && cp -r skills/* ~/.hermes/skills/ (формат Hermes Agent; для Claude — копировать в ~/.claude/skills)
+agents:
+  claude-code: by-standard
+  codex: by-standard
+  cursor: declared
+license: MIT
+deps:
+- Stripe, QuickBooks Online, Microsoft Graph, Mailchimp, Grasshopper API-ключи; Hermes Agent
+security_ru: скрипты работают с платёжными и бухгалтерскими API — требуется аккуратная настройка ключей; явных угроз не замечено
+stars: 129
+last_update: '2026-09-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Практичный паттерн для SMB, но сырой и платформо-зависимый. Хакатонные, но реалистичные референсы с references; привязаны к Hermes, тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Скиллы для малого бизнеса (сервисный бизнес от лида до оплаты). Есть кейс на hermeswatcher и упоминание в X аккаунта Nous Research (Hermes); отзывов пользователей мало.
+  pros_ru:
+  - Нацелен на малый бизнес без технической команды
+  cons_ru:
+  - Мало отзывов, небольшое сообщество
+  sources:
+  - title: 'Hermeswatcher case study: service business from lead to payment'
+    url: https://hermeswatcher.com/case-studies/github-hewi333-service-business
+    date: null
+    type: blog
+  - title: 'X: NousResearch mention'
+    url: https://x.com/NousResearch/status/2077517421150118214
+    date: null
+    type: x

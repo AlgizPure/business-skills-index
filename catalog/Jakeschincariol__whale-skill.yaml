@@ -1,0 +1,64 @@
+repo: Jakeschincariol/whale-skill
+category: sales
+also:
+- validation
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа с возражениями и кейсы.'
+use_cases_ru:
+- Найти проблему, за которую бизнес уже платит
+- Собрать демо и питч для крупного клиента
+- Получить предоплату до разработки
+- Оформить кейс после первого клиента
+key_skills:
+- market-researcher
+- whale-hunter
+- pre-sale
+- demo-builder
+- offer-builder
+- pricing
+- objection-handler
+- case-study
+skills_count: 11
+format: claude-plugin
+language: en
+install: /plugin marketplace add Jakeschincariol/whale-skill && /plugin install whale-skill@whale-skill; или git clone и cp -r <папки> ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python (stdlib); Gmail и Stripe-коннекторы
+security_ru: не замечено
+stars: 182
+last_update: '2026-11-06'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Хорошая методика pre-sale с тестами. Unit-тесты к скриптам, понятная связка через board.py; репо молодой.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: 11 скиллов для получения платящих клиентов до запуска (research, demo, pre-sale). Новый репозиторий (ноябрь 2026); найдены только листинги в каталогах, отзывов нет.
+  cons_ru:
+  - Нет внешних отзывов
+  - Очень новый, мало звёзд/истории
+  sources:
+  - title: 'Whale: paying customers before you build (setup PDF)'
+    url: https://scaleus.in/downloads/ADVANCE-Whale-Setup.pdf
+    date: null
+    type: blog
+  - title: 'skills.sh: jakeschincariol/whale-skill'
+    url: https://www.skills.sh/jakeschincariol/whale-skill
+    date: null
+    type: catalog
+  - title: 'SkillsMP: Jakeschincariol/whale-skill'
+    url: https://skillsmp.com/creators/jakeschincariol/whale-skill
+    date: null
+    type: catalog

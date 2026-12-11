@@ -1,0 +1,56 @@
+repo: zubair-trabzada/ai-marketing-claude
+category: marketing
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контент-календарь, конкуренты и PDF-отчёты для клиентов.'
+use_cases_ru:
+- Маркетинговый аудит сайта клиента
+- Email-последовательности и рекламные кампании
+- Конкурентный анализ
+- КП и отчёт для клиента агентства
+key_skills:
+- market-audit
+- market-copy
+- market-emails
+- market-ads
+- market-funnel
+- market-competitors
+- market-proposal
+- market-report-pdf
+skills_count: 15
+format: skill-md
+language: en
+install: curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-marketing-claude/main/install.sh | bash (или git clone && ./install.sh)
+agents:
+  claude-code: declared
+license: MIT
+deps:
+- Python reportlab
+risk_flags:
+- установка curl|sh
+security_ru: установка через curl | bash
+stars: 3015
+last_update: '2026-03-02'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Удобен агентствам, но без методической глубины. Понятные команды и демо-вывод, но оркестратор без frontmatter, скоры субъективны, тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: none
+  summary_ru: Маркетинговый аудит сайтов и контента для Claude Code с PDF-отчётами. Кроме каталогов независимых отзывов не найдено.
+  pros_ru:
+  - Готовые отчёты для клиентов
+  cons_ru:
+  - Нет независимых отзывов
+  - Автор продвигает платное Skool-сообщество
+  - Ошибочные выводы аудита (WIX, Cloudflare 403)
+  sources:
+  - title: 'SkillsMP: zubair-trabzada'
+    url: https://skillsmp.com/creators/zubair-trabzada
+    date: null
+    type: catalog

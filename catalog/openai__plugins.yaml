@@ -1,0 +1,16 @@
+repo: openai/plugins
+category: collections
+also:
+- operations
+status: candidate
+type: official
+used_in: []
+purpose_ru: 'Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.'
+license: none
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '

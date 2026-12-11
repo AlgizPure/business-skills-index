@@ -1,0 +1,66 @@
+repo: wondelai/skills
+category: strategy
+also:
+- marketing
+- product
+status: candidate
+type: community
+used_in: []
+purpose_ru: 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
+use_cases_ru:
+- Разработка оффера и позиционирования по книжным фреймворкам
+- CRO и маркетинговые сообщения (StoryBrand, Contagious)
+- UX-аудит по Refactoring UI и эвристикам
+- Пошаговый путь create/grow business
+key_skills:
+- create-business
+- grow-business
+- jobs-to-be-done
+- mom-test
+- storybrand
+- blue-ocean-strategy
+- cro-methodology
+- 100m-offers
+skills_count: 199
+format: marketplace
+language: en
+install: /plugin marketplace add wondelai/skills, затем /plugin install product-strategy@wondelai-skills (ux-design, marketing-cro, sales-influence, strategy-growth и др.); также .agents/.codex/.cursor-копии для других агентов
+agents:
+  claude-code: declared
+  cowork: declared
+  codex: declared
+  cursor: declared
+  claude-ai: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 3315
+last_update: '2026-11-30'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Глубокие книжные фреймворки с метаскилами. Более 1000 references, плагины по спецификации Agent Plugins, релизы; много дублей под разные агенты.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Скиллы на основе ~50 известных бизнес-книг (продукт, маркетинг, продажи). Substack-обзор восторженный («кто-то превратил 50 лучших книг в скиллы»), SkillCritic — с оговорками: в основном текст промптов, нет тестов.'
+  pros_ru:
+  - Широкая библиотека фреймворков из книг
+  - Удобно для стратегических задач
+  cons_ru:
+  - В основном пересказ книг, нет тестов
+  - Ценность поверх базовой модели не доказана
+  sources:
+  - title: Someone turned 50 of the world's best business books into skills
+    url: https://aibuilderspace.substack.com/p/someone-turned-50-of-the-worlds-best
+    date: null
+    type: blog
+  - title: 'SkillCritic: wondelai/skills — with caveats'
+    url: https://skillcritic.com/skills/wondelai/skills/
+    date: null
+    type: catalog

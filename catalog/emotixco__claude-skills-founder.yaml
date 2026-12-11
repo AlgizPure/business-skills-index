@@ -1,0 +1,71 @@
+repo: emotixco/claude-skills-founder
+category: validation
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: '14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч-дек, GTM, подготовка к раунду.'
+use_cases_ru:
+- Стресс-тест идеи по 7 измерениям
+- Сравнение конкурентов и поиск ниши
+- Подготовка питч-дека и fundraise-материалов
+- GTM-план и email-цепочки запуска
+key_skills:
+- validate-idea
+- competitor-matrix
+- pricing-strategy
+- pitch-deck
+- go-to-market
+- fundraise-prep
+- mvp-scope
+- user-interviews
+skills_count: 14
+format: claude-plugin
+language: en
+install: /plugin marketplace add emotixco/claude-skills-founder, затем /plugin install founder@emotix; или git clone https://github.com/emotixco/claude-skills-founder.git ~/.claude/skills/founder
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Нет внешних зависимостей; лёгкое промо Emotix
+security_ru: не замечено
+stars: 1015
+last_update: '2026-12-10'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Практичные скилы основателя: брифы, ценообразование, питч, GTM. Пара к startup-skill.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: '13 скиллов для основателя (валидация, pricing, pitch-deck, интервью). Примечательно, что сами авторы опубликовали eval: на Opus 5 в 8 из 10 кейсов результат такой же, как без плагина; реальная польза — в сохраняемом между сессиями facts.md. Комментаторы согласны, что ценность в управлении состоянием, а не в тексте промптов.'
+  pros_ru:
+  - Честные собственные evals
+  - Сохранение фактов между сессиями, ссылки на источники
+  - MIT
+  cons_ru:
+  - По собственным evals мало пользы поверх Opus
+  - На Haiku скиллы надо вызывать явно
+  sources:
+  - title: 13 claude code skills for the founder side… our evals say plain opus already does most of it
+    url: https://www.reddit.com/r/ClaudeCode/comments/1xcl0zp/13_claude_code_skills_for_the_founder_side_of_a/
+    date: null
+    type: reddit
+  - title: We built 12 Claude Code skills for startup founders
+    url: https://www.reddit.com/r/ClaudeAI/comments/1rq4mtg/
+    date: null
+    type: reddit
+  - title: 'dev.to: 12 Claude Code Skills for Startup Founders'
+    url: https://dev.to/emotixco/12-claude-code-skills-for-startup-founders-open-source-4lib
+    date: null
+    type: blog
+  - title: 'HN: Claude Code Skills for Startup Founders'
+    url: https://news.ycombinator.com/item?id=47326932
+    date: null
+    type: hn

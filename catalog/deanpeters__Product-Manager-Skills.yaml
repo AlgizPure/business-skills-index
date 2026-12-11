@@ -1,0 +1,77 @@
+repo: deanpeters/Product-Manager-Skills
+category: product
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery, PRD, приоритизация, ценообразование, EOL, карьера PM.'
+use_cases_ru:
+- Написание PRD и user stories
+- Подготовка и анализ discovery-интервью
+- Конкурентный анализ и battle cards
+- Ценообразование на основе финмодели и план вывода продукта из эксплуатации
+key_skills:
+- prd-development
+- discovery-interview-prep
+- problem-framing-canvas
+- positioning-statement
+- prioritization-advisor
+- finance-based-pricing-advisor
+- battle-card-builder
+- stakeholder-mapping
+skills_count: 235
+format: marketplace
+language: en
+install: /plugin marketplace add deanpeters/Product-Manager-Skills, затем /plugin install product-manager-skills@pm-skills (или отдельный lifecycle-бандл); Codex — pm-skills-codex.zip из релиза (.agents/skills); claude.ai — загрузка ZIP starter pack
+agents:
+  claude-code: declared
+  cowork: declared
+  codex: declared
+  opencode: declared
+  cursor: declared
+  claude-ai: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: NOASSERTION
+deps:
+- Нет обязательных; опциональное веб-приложение app/ с ключами Anthropic/OpenAI/Ollama
+risk_flags:
+- 'лицензия CC BY-NC-SA: только некоммерческое использование'
+security_ru: не замечено (вызовы LLM только в опциональном app/main.py)
+stars: 8331
+last_update: '2026-12-11'
+curator:
+  score: 9
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Лучший набор по продакт-менеджменту: discovery, стратегия, метрики. Лицензия некоммерческая: для внутренней работы подходит, перепродавать нельзя.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 'Набор PM-скиллов (discovery, PRD, roadmap, метрики) от практика Дина Питерса. Автор и сообщество описывают его как «операционную модель продакта на AI»; SkillCritic — с оговорками: лицензия CC BY-NC-SA ограничивает коммерческое использование, нет eval-тестов.'
+  pros_ru:
+  - Глубокая PM-экспертиза, известные фреймворки
+  - Активный автор, подробная документация
+  cons_ru:
+  - CC BY-NC-SA — неясность для коммерческого использования (#27)
+  - Нет тестов/evals
+  - 'Ошибки логики в отдельных скиллах (LTV, #29)'
+  sources:
+  - title: 'Dean Peters: Finally, an AI product operating model'
+    url: https://deanpeters.substack.com/p/finally-an-ai-product-operating-model
+    date: null
+    type: blog
+  - title: 'SkillCritic: deanpeters/Product-Manager-Skills — with caveats'
+    url: https://skillcritic.com/skills/deanpeters/Product-Manager-Skills/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #27: License clarification for commercial use'
+    url: https://github.com/deanpeters/Product-Manager-Skills/issues/27
+    date: null
+    type: issue
+  - title: 'GitHub issue #29: LTV logic'
+    url: https://github.com/deanpeters/Product-Manager-Skills/issues/29
+    date: null
+    type: issue

@@ -1,0 +1,70 @@
+repo: zubair-trabzada/geo-seo-claude
+category: seo
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры, llms.txt, бренд-упоминания, schema и PDF-отчёты.'
+use_cases_ru:
+- GEO-аудит сайта под AI-поиск
+- Генерация llms.txt и schema-разметки
+- Проверка доступа AI-краулеров в robots.txt
+- GEO-предложение клиенту агентства
+key_skills:
+- geo-audit
+- geo-citability
+- geo-crawlers
+- geo-llmstxt
+- geo-schema
+- geo-brand-mentions
+- geo-platform-optimizer
+- geo-report-pdf
+skills_count: 16
+format: skill-md
+language: en
+install: 'curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash (Windows: install-win.sh из Git Bash); ставит в ~/.claude/skills/geo с отдельным .venv'
+agents:
+  claude-code: declared
+license: MIT
+deps:
+- Python в изолированном .venv (fetch, reportlab); промо Skool-сообщества
+risk_flags:
+- открыт issue CSRF/SSRF в fetch_page.py (#97)
+- установка curl|sh
+security_ru: установка через curl | bash; скрипты загружают страницы сайтов (ожидаемо)
+stars: 12242
+last_update: '2026-12-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Полезен для GEO, то есть видимости в AI-поиске. Ждать фикса #97; веб-часть не запускать.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'GEO/SEO-аудит для AI-поиска (llms.txt, AI-краулеры, PDF-отчёты для клиентов). На Reddit — в основном репосты-анонсы без отзывов о реальном использовании; SkillCritic — с оговорками: curl|sh установка, предодобренные shell-команды, ориентир на агентские продажи. Автор продвигает свой Skool-курс.'
+  pros_ru:
+  - Готовые клиентские PDF-отчёты
+  - Проверка доступа AI-краулеров, llms.txt
+  cons_ru:
+  - Ложные находки (#81/#100)
+  - Ориентир на продажу агентских услуг
+  - Мало реальных отзывов
+  sources:
+  - title: GEO-SEO Claude Skills. OpenSource
+    url: https://www.reddit.com/r/MicroSEO/comments/1sli9cb/
+    date: null
+    type: reddit
+  - title: Someone just open-sourced a tool that optimizes your website for AI search engines
+    url: https://www.reddit.com/r/StartupMind/comments/1rq6drs/
+    date: null
+    type: reddit
+  - title: 'SkillCritic: zubair-trabzada/geo-seo-claude — with caveats'
+    url: https://skillcritic.com/skills/zubair-trabzada/geo-seo-claude/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #97: CSRF/SSRF in fetch_page.py'
+    url: https://github.com/zubair-trabzada/geo-seo-claude/issues/97
+    date: null
+    type: issue

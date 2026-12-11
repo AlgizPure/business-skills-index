@@ -1,0 +1,66 @@
+repo: Ryze-AI-Adgent/marketing-engineering-skills
+category: ads
+also:
+- marketing
+- seo
+status: watch
+type: vendor
+used_in: []
+purpose_ru: 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фиксированными входами, порогами и форматом вывода.
+use_cases_ru:
+- Аудит Google Ads / Meta Ads аккаунта
+- Диагностика CPA и креативной усталости
+- Распределение бюджета между каналами
+- Отчёты клиентам агентства
+key_skills:
+- google-ads-audit
+- ab-test-analyzer
+- cpa-diagnostics
+- creative-fatigue-detection
+- budget-scenario-planner
+- channel-mix-optimizer
+- ai-visibility-audit
+- client-report-narratives
+skills_count: 49
+format: claude-plugin
+language: en
+install: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp; затем claude plugin marketplace add Ryze-AI-Adgent/marketing-engineering-skills && claude plugin install marketing-engineering-skills@ryze; или cp -r skills/* ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cursor: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: none
+deps:
+- Hosted Ryze MCP (коммерческий сервис автора; каждый скил предлагает подключить его), рекламные аккаунты
+risk_flags:
+- ведёт к платформе Ryze AI
+security_ru: данные рекламных аккаунтов уходят через сторонний MCP get-ryze.ai; лицензия не указана в метаданных
+stars: 9287
+last_update: '2026-12-03'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Отличная методика, но воронка в платный MCP. Сильный единый стандарт скилов (SKILL-STANDARD.md: input contract, reconcile, пороги); навязчивое промо Ryze.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Маркетинговые скиллы от Ryze AI (рекламное агентство/платформа). Внешние упоминания — каталоги и русскоязычный обзор devtrends; независимых отзывов о реальном использовании нет. Нет LICENSE.
+  pros_ru:
+  - Охват performance-маркетинга
+  cons_ru:
+  - Нет LICENSE (#4)
+  - Промо-продукт вендора, мало независимых отзывов
+  sources:
+  - title: 'devtrends: Ryze AI marketing-engineering-skills'
+    url: https://devtrends.ru/unknown/ryze-ai-adgent-marketing-engineering-skills
+    date: null
+    type: blog
+  - title: 'GitHub issue #4: No LICENSE'
+    url: https://github.com/Ryze-AI-Adgent/marketing-engineering-skills/issues/4
+    date: null
+    type: issue

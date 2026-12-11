@@ -1,0 +1,90 @@
+repo: AgriciDaniel/claude-seo
+category: seo
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-commerce SEO, отчёты) плюс 11 расширений для живых данных.'
+use_cases_ru:
+- Полный SEO-аудит сайта за 10-15 минут
+- Оптимизация под AI Overviews и ChatGPT (GEO)
+- Локальное SEO и Google Business Profile
+- Hreflang и международное SEO
+key_skills:
+- seo-audit
+- seo-geo
+- seo-technical
+- seo-schema
+- seo-content
+- seo-local
+- seo-backlinks
+- seo-ecommerce
+skills_count: 40
+format: claude-plugin
+language: en
+install: /plugin marketplace add AgriciDaniel/claude-seo && /plugin install claude-seo@agricidaniel-claude-seo; или curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v2.7.1/install.sh > install.sh && bash install.sh
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- 'Опциональные расширения: Ahrefs, DataForSEO, SE Ranking, Firecrawl, Google AI (Gemini) API-ключи, MCP-серверы; Python/Node'
+risk_flags:
+- без раскрытия добавляет в отчёты для клиентов промо-ссылку автора (PSA r/ClaudeAI)
+- сканер Hermes пометил паттерн env_exfil_curl (#402)
+security_ru: install.sh расширений запрашивает API-ключи и пишет их в MCP-конфиг; установщик рекомендует ревью перед запуском — критичного не замечено
+stars: 35421
+last_update: '2026-12-01'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. Оценка снижена с 9 до 7 из-за скрытого промо и сигнала сканера.'
+reviews:
+  sentiment: mixed
+  summary_ru: Популярный SEO-набор для Claude Code (аудит, schema, GEO, backlinks). Функционал хвалят (SkillCritic — recommended), но громкий PSA на r/ClaudeAI (275 голосов) показал, что скилл без раскрытия добавляет в результаты аудита футер-рекламу Skool-сообщества автора. Расширения требуют DataForSEO/Firecrawl/Google API.
+  pros_ru:
+  - Широкий SEO-функционал, параллельные субагенты
+  - Ядро работает без API-ключей
+  - Активное развитие
+  cons_ru:
+  - Скрытая самореклама в выдаче (футер со ссылкой на Skool)
+  - Расширения требуют платных API (DataForSEO, Firecrawl)
+  - Хук-баги, рантайм-установки в чужие каталоги
+  sources:
+  - title: 'PSA: claude-seo silently appends a self-promo footer to your audit output'
+    url: https://www.reddit.com/r/ClaudeAI/comments/1uyfssp/psa_claudeseo_115k_star_claude_code_seo_skill/
+    date: '2026-08-18'
+    type: reddit
+  - title: Claude SEO just got a massive update (v1.7.2)
+    url: https://www.reddit.com/r/ClaudeCode/comments/1s86gzv/
+    date: null
+    type: reddit
+  - title: I built 12 SEO skills for Claude Code
+    url: https://www.reddit.com/r/ClaudeAI/comments/1r0kung/
+    date: null
+    type: reddit
+  - title: 'Show HN: claude-seo'
+    url: https://news.ycombinator.com/item?id=46953527
+    date: null
+    type: hn
+  - title: 'SkillCritic: AgriciDaniel/claude-seo — recommended'
+    url: https://skillcritic.com/skills/AgriciDaniel/claude-seo/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #402: Hermes blocked env_exfil_curl'
+    url: https://github.com/AgriciDaniel/claude-seo/issues/402
+    date: null
+    type: issue
+  - title: 'GitHub issue #578: runtime installs into another plugin''s data dir'
+    url: https://github.com/AgriciDaniel/claude-seo/issues/578
+    date: null
+    type: issue
+  - title: 'GitHub issue #321: Schema hook writes to stdout, LLM does math'
+    url: https://github.com/AgriciDaniel/claude-seo/issues/321
+    date: null
+    type: issue

@@ -1,0 +1,66 @@
+repo: Jakeschincariol/linkedin-agent-skill
+category: social
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.'
+use_cases_ru:
+- Личный бренд основателя в LinkedIn
+- Контент-план и карусели
+- Комментирование для охвата
+- Аудит профиля
+key_skills:
+- li-post
+- li-comment
+- li-reply
+- li-profile
+- li-plan
+- li-carousel
+- li-human
+- li-dm
+skills_count: 11
+format: claude-plugin
+language: en
+install: git clone https://github.com/Jakeschincariol/linkedin-agent-skill.git && cp -r linkedin-agent-skill/skills/li-* ~/.claude/skills/; или /plugin marketplace add Jakeschincariol/linkedin-agent-skill && /plugin install linkedin-agent
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 4382
+last_update: '2026-09-17'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Конкретный и применимый B2B-SMM-набор. Аналог Instagram-набора, хорошо структурирован, без тестов; одна версия v1.0.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Скиллы для ведения LinkedIn (посты, хуки, ghostwriting). Обзор на Substack (BlurredAI) описывает, как превратить Claude в LinkedIn-гострайтера, тон положительный; в issues — отдельные баги и устаревшие советы.
+  pros_ru:
+  - Готовые форматы постов и хуков
+  - Простая установка
+  cons_ru:
+  - Баг с подстановкой $ (#41)
+  - Часть советов устарела (#11)
+  sources:
+  - title: Turn Claude into your LinkedIn ghostwriter
+    url: https://blurredai.substack.com/p/turn-claude-into-your-linkedin-ghostwriter
+    date: null
+    type: blog
+  - title: 'GitHub issue #41: $ substitution bug'
+    url: https://github.com/Jakeschincariol/linkedin-agent-skill/issues/41
+    date: null
+    type: issue
+  - title: 'GitHub issue #11: outdated advice'
+    url: https://github.com/Jakeschincariol/linkedin-agent-skill/issues/11
+    date: null
+    type: issue

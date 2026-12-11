@@ -1,0 +1,69 @@
+repo: ComposioHQ/awesome-claude-skills
+category: collections
+also: []
+status: watch
+type: collection
+used_in: []
+purpose_ru: Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.
+use_cases_ru:
+- Автоматизация действий в SaaS (CRM, почта, Slack) через Composio
+- Поиск скилов по категориям
+- Создание документов и артефактов (копии document-skills)
+key_skills:
+- connect-apps
+- artifacts-builder
+- competitive-ads-extractor
+- changelog-generator
+- canvas-design
+- brand-guidelines
+- document-skills/pdf
+- hubspot-automation
+skills_count: 864
+format: mixed
+language: en
+install: 'Плагин: claude --plugin-dir ./connect-apps-plugin, затем /connect-apps:setup (ввести API-ключ Composio); отдельные скилы — копировать папку в ~/.claude/skills/'
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: declared
+  kimi: by-standard
+  opencode: by-standard
+license: none
+deps:
+- Composio API-ключ и MCP Gateway (freemium) — основная воронка в сервис автора
+risk_flags:
+- большинство скилов — шаблоны под Composio Rube MCP
+security_ru: данные и токены приложений проходят через облако Composio; внешних curl|bash не замечено
+stars: 81418
+last_update: '2026-09-18'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Полезный каталог, но массовые шаблонные скилы-воронки в Composio. Очень популярный каталог, но собственные скилы шаблонные (по одному на приложение) и продвигают Composio; часть — копии скилов Anthropic.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Очень популярный (≈81K звёзд) awesome-список скиллов от Composio. Hysenlabs и SkillCritic отмечают вендорский уклон: многие собственные скиллы — шаблонные обёртки, зависящие от хостингового Rube MCP Composio, нет лицензии и сигналов сопровождения; как альтернативу рекомендуют официальный anthropics/skills.'
+  pros_ru:
+  - Большой каталог, хорошая отправная точка для поиска
+  cons_ru:
+  - Вендорский уклон к Composio
+  - Шаблонные обёртки, нет лицензии
+  sources:
+  - title: 'Awesome Claude Skills Review: Curated List With Composio MCP Gateway Tie-In'
+    url: https://hysenlabs.com/projects/composiohq-awesome-claude-skills
+    date: null
+    type: blog
+  - title: 'SkillCritic: ComposioHQ/awesome-claude-skills — with caveats (depth 1)'
+    url: https://skillcritic.com/skills/ComposioHQ/awesome-claude-skills/
+    date: null
+    type: catalog
+  - title: 'aidaegis: ComposioHQ/awesome-claude-skills — review & caveats'
+    url: https://aidaegis.com/en/skill/composiohq-awesome-claude-skills/
+    date: null
+    type: catalog

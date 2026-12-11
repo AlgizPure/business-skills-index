@@ -1,0 +1,71 @@
+repo: openai/skills
+category: collections
+also:
+- documents
+status: rejected
+type: official
+used_in: []
+purpose_ru: 'Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безопасность; сейчас помечен как deprecated.'
+use_cases_ru:
+- Сбор знаний и заметок встреч в Notion
+- Перевод спеки в задачи и реализацию
+- Работа с PDF и Jupyter
+- Аудит безопасности кода
+key_skills:
+- notion-knowledge-capture
+- notion-meeting-intelligence
+- notion-spec-to-implementation
+- pdf
+- figma-implement-design
+- linear
+- security-best-practices
+- jupyter-notebook
+skills_count: 44
+format: skill-md
+language: en
+install: 'В Codex: $skill-installer <имя-скила> (curated устанавливаются по имени; .system ставятся автоматически). Репозиторий объявлен устаревшим — актуальное в github.com/openai/plugins'
+agents:
+  codex: declared
+  claude-code: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+  gemini-cli: by-standard
+  opencode: by-standard
+license: none
+deps:
+- Многие скилы требуют MCP/аккаунтов Figma, Notion, Linear, Cloudflare/Netlify/Render
+risk_flags:
+- нет LICENSE
+- 'устарел: заменён на openai/plugins'
+security_ru: не замечено; деплой-скилы работают с облачными аккаунтами
+stars: 29441
+last_update: '2026-10-28'
+curator:
+  score: 4
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Устарел: OpenAI перенесла каталог в openai/plugins. Оставлен для истории.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус rejected, оценка 4/10. Отклонён как устаревший.'
+reviews:
+  sentiment: mixed
+  summary_ru: 'Каталог скиллов для Codex от OpenAI. SkillCritic рекомендует пропустить: репозиторий устарел в пользу openai/plugins. В issues — отсутствие LICENSE и уязвимость symlink escape.'
+  pros_ru:
+  - Официальный каталог Codex
+  - Хорошие примеры структуры
+  cons_ru:
+  - Устарел (заменён openai/plugins)
+  - Нет LICENSE
+  sources:
+  - title: 'SkillCritic: openai/skills — skip (deprecated)'
+    url: https://skillcritic.com/skills/openai/skills/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #559: No LICENSE'
+    url: https://github.com/openai/skills/issues/559
+    date: null
+    type: issue
+  - title: 'GitHub issue #534: symlink escape'
+    url: https://github.com/openai/skills/issues/534
+    date: null
+    type: issue

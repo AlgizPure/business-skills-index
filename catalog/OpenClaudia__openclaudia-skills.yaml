@@ -1,0 +1,68 @@
+repo: OpenClaudia/openclaudia-skills
+category: marketing
+also:
+- seo
+status: candidate
+type: community
+used_in: []
+purpose_ru: '78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).'
+use_cases_ru:
+- SEO/GEO-аудит и поиск запросов для AI-поиска
+- Контент-календарь и репурпосинг
+- Отчёт по трафику конкурентов
+- Outreach через Apollo и HubSpot
+key_skills:
+- seo-audit
+- geo-analysis
+- content-strategy
+- competitor-traffic-report
+- gsc-portfolio-audit
+- email-sequence
+- google-ads-report
+- brand-monitor
+skills_count: 78
+format: skill-md
+language: en (есть i18n)
+install: npx openclaudia install --all (или выборочно); npx skills add OpenClaudia/openclaudia-skills; вручную cp -r skills/<name> ~/.claude/skills/
+agents:
+  claude-code: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- API-ключи Ahrefs, Brand.dev, Google (GSC/GA), Apollo, HubSpot и др. в .env
+risk_flags:
+- многие скилы требуют предоплаченный аккаунт glasser-research
+security_ru: скрипты делают сетевые вызовы к API с ключами из .env (ожидаемо); иначе не замечено
+stars: 769
+last_update: '2026-12-01'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широко, но неравномерно по глубине. Широкий охват, часть скилов — тонкие обёртки над API; без тестов и релизов.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Маркетинговые скиллы OpenClaudia (SEO, контент, email, ads, аналитика). Обзор hysenlabs указывает на путаницу с числом скиллов (34/57/78) и на то, что многие скиллы требуют платных API-ключей (DataForSEO, Google Ads, YouTube, предоплаченный аккаунт glasser-research); seoagent даёт оценку C, aigrowthrank — предупреждения по разрешениям.
+  pros_ru:
+  - MIT, широкий набор маркетинговых задач
+  cons_ru:
+  - Несогласованное количество скиллов
+  - Много платных API-зависимостей
+  - Средняя оценка качества (C)
+  sources:
+  - title: 'OpenClaudia Skills: 34 or 78, and the API Key Bill'
+    url: https://hysenlabs.com/projects/openclaudia-openclaudia-skills
+    date: null
+    type: blog
+  - title: 'seoagent skill-grader: openclaudia-skills graded C'
+    url: https://seoagent.com/skill-grader/OpenClaudia/openclaudia-skills
+    date: null
+    type: catalog
+  - title: 'aigrowthrank: OpenClaudia Skills security review'
+    url: https://aigrowthrank.com/en/skills/openclaudia-skills/
+    date: null
+    type: catalog

@@ -1,0 +1,82 @@
+repo: AgriciDaniel/claude-ads
+category: ads
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Плагин paid-media операций для 12 рекламных платформ: детерминированные аудиты, диагностика бюджета/MER, скоринг аккаунтов, версионные JSON-отчёты и изменения только с подтверждением.'
+use_cases_ru:
+- Аудит Google/Meta Ads по экспорту
+- Поиск перерасхода бюджета и MER-диагностика
+- Планирование и запуск кампаний
+- Настройка server-side трекинга и атрибуции
+key_skills:
+- ads-audit
+- ads-google
+- ads-meta
+- ads-budget
+- ads-attribution
+- ads-creative
+- ads-plan
+- ads-server-side-tracking
+skills_count: 34
+format: marketplace
+language: en
+install: '/plugin install paid-ads --marketplace agricidaniel/claude-ads (или claude plugin marketplace add AgriciDaniel/claude-ads && claude plugin install paid-ads@ai-marketing-hub-claude-ads); standalone: bash install.sh; для claude.ai — ZIP-скил'
+agents:
+  claude-code: declared
+  codex: declared
+  claude-ai: declared
+  gemini-cli: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python CLI claude-ads-core (hash-locked .venv), опционально API рекламных платформ, генерация изображений
+risk_flags:
+- установка curl|bash (#31 закрыт)
+security_ru: read-only по умолчанию, изменения с diff и rollback; fetch_page.py с ограничениями — не замечено
+stars: 11697
+last_update: '2026-12-02'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Сильный аудит платной рекламы на 12 площадках. Уязвимости закрыты, но ставить вручную, а не через curl|bash.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Скилл для аудита и управления рекламой (Google/Meta/TikTok и др.). SkillCritic — recommended (read-only по умолчанию, approval gates), finds.dev даёт обзор; на Reddit пользователи спрашивают о безопасности, т.к. Claude отказывается автоматически ставить «недоверенный» код с доступом к рекламным аккаунтам.
+  pros_ru:
+  - Read-only по умолчанию, шлюзы подтверждения
+  - Полный охват рекламных платформ
+  cons_ru:
+  - Python-зависимости, curl-to-bash установщик
+  - Ложные находки аудита (#75)
+  - Тот же автор, что и claude-seo — риск промо
+  sources:
+  - title: AgriciDaniel/claude-ads - is it safe & working good?
+    url: https://www.reddit.com/r/ClaudeAI/comments/1v8tkeh/agricidanielclaudeads_is_it_safeworking_good/
+    date: null
+    type: reddit
+  - title: 'finds.dev: AgriciDaniel/claude-ads'
+    url: https://finds.dev/repo/AgriciDaniel/claude-ads
+    date: null
+    type: blog
+  - title: 'SkillCritic: AgriciDaniel/claude-ads — recommended'
+    url: https://skillcritic.com/skills/AgriciDaniel/claude-ads/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #31: curl-to-bash supply chain'
+    url: https://github.com/AgriciDaniel/claude-ads/issues/31
+    date: null
+    type: issue
+  - title: 'GitHub issue #30: path traversal'
+    url: https://github.com/AgriciDaniel/claude-ads/issues/30
+    date: null
+    type: issue
+  - title: 'GitHub issue #88: vulnerable pinned deps'
+    url: https://github.com/AgriciDaniel/claude-ads/issues/88
+    date: null
+    type: issue

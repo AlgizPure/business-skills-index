@@ -1,0 +1,66 @@
+repo: Jakeschincariol/founder-skill
+category: validation
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO, панель из 100 агентов-покупателей, ценообразование и план.'
+use_cases_ru:
+- Разбор идеи виртуальным советом директоров
+- Симуляция реакции 100 целевых покупателей
+- Расчёт маржи и юнит-экономики
+- План запуска и оффер
+key_skills:
+- founder-board
+- founder-consumer
+- founder-cfo
+- founder-pricing
+- founder-offer
+- founder-launch
+- founder-marketing
+- founder-competitors
+skills_count: 11
+format: claude-plugin
+language: en
+install: /plugin marketplace add Jakeschincariol/founder-skill && /plugin install founder-skill@founder-skill; или скопировать skills/* в ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python-скрипты (stdlib)
+security_ru: не замечено
+stars: 6417
+last_update: '2026-10-07'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Креативно и с тестами, но симуляции не заменяют реальную валидацию. Субагенты с явными фреймворками, unit-тесты для расчётов; синтетическая «панель покупателей» — сомнительная валидность.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: Пакет скиллов для проверки бизнес-идеи до запуска (≈6.4K звёзд). Найдены только листинги в каталогах (skills.sh, skillsmp, hotskills, agentgid); содержательных независимых отзывов нет.
+  pros_ru:
+  - Популярность в каталогах
+  cons_ru:
+  - Нет независимых отзывов
+  - Есть баг с падением (#23)
+  sources:
+  - title: 'skills.sh: jakeschincariol/founder-skill'
+    url: https://www.skills.sh/jakeschincariol/founder-skill
+    date: null
+    type: catalog
+  - title: 'agentgid: Founder skill'
+    url: https://agentgid.com/skills/jakeschincariol/founder-skill/
+    date: null
+    type: catalog
+  - title: 'GitHub issue #23: crash'
+    url: https://github.com/Jakeschincariol/founder-skill/issues/23
+    date: null
+    type: issue

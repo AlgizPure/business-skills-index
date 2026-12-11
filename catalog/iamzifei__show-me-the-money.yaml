@@ -1,0 +1,60 @@
+repo: iamzifei/show-me-the-money
+category: monetization
+also: []
+status: watch
+type: community
+used_in: []
+purpose_ru: '21 скил для построения и ведения автоматизированного онлайн-бизнеса: поиск идеи, цена, сайт, SEO, реклама, outreach, финансы и решения через единый роутер /money.'
+use_cases_ru:
+- Поиск и проверка идеи нишевого продукта
+- Запуск рекламы и SEO-контента
+- Диагностика продаж и финансов
+- Регулярные ретро и решения по портфелю продуктов
+key_skills:
+- money
+- money-discover
+- money-decide
+- money-ads
+- money-seo
+- money-outreach
+- money-finance
+- money-diagnose
+skills_count: 21
+format: claude-plugin
+language: en, zh
+install: npx skills add iamzifei/show-me-the-money (или npx @orrisai/show-me-the-money); либо claude plugin marketplace add iamzifei/show-me-the-money && claude plugin install money@show-me-the-money; затем /money
+agents:
+  claude-code: declared
+  codex: declared
+  gemini-cli: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: NOASSERTION
+deps:
+- npm-пакет @orrisai; двойная лицензия (есть COMMERCIAL-LICENSE)
+security_ru: не замечено; npm-установщик — проверять перед запуском
+stars: 1170
+last_update: '2026-12-07'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Хорошо инженерно сделано с evals, но маркетинговые обещания завышены. Есть evals с кейсами и эталонными ответами, скрипты проверки; амбициозные обещания «24/7 бизнеса».
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: Набор скиллов, обещающий построить и вести «автоматический бизнес 24/7» от идеи до выручки. Найдены только каталоги (skills.sh, agentgid, Skills Directory с оценкой Grade A); реальных отзывов нет. Обещания маркетинговые — стоит относиться скептически (вывод).
+  cons_ru:
+  - Нет внешних отзывов
+  - Завышенные обещания в описании
+  sources:
+  - title: 'Skills Directory: Money (Grade A)'
+    url: https://www.skillsdirectory.com/skills/iamzifei-money
+    date: null
+    type: catalog
+  - title: 'agentgid: iamzifei/show-me-the-money'
+    url: https://agentgid.com/skills/iamzifei/show-me-the-money/
+    date: null
+    type: catalog

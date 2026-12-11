@@ -1,0 +1,39 @@
+# Категории индекса. Поле group объединяет категории в три раздела верхнего уровня.
+groups:
+  analysis: "Анализ бизнеса"
+  running: "Ведение бизнеса"
+  growth: "Рост и заработок"
+  other: "Прочее"
+categories:
+  strategy:    {group: analysis, title: "Стратегия и консалтинг"}
+  validation:  {group: analysis, title: "Проверка идей и стартап"}
+  product:     {group: analysis, title: "Продукт и исследования"}
+  investing:   {group: analysis, title: "Инвестиции и анализ компаний"}
+  operations:  {group: running,  title: "Операции и управление"}
+  finance:     {group: running,  title: "Финансы, учёт, налоги"}
+  legal:       {group: running,  title: "Право и комплаенс"}
+  documents:   {group: running,  title: "Документы и коммуникации"}
+  marketing:   {group: growth,   title: "Маркетинг и контент"}
+  seo:         {group: growth,   title: "SEO и AI-поиск (GEO)"}
+  ads:         {group: growth,   title: "Платная реклама"}
+  social:      {group: growth,   title: "Соцсети"}
+  sales:       {group: growth,   title: "Продажи, outbound, GTM"}
+  ecommerce:   {group: growth,   title: "E-commerce и маркетплейсы"}
+  monetization: {group: growth,  title: "Заработок и запуск продукта"}
+  realestate:  {group: other,    title: "Недвижимость"}
+  collections: {group: other,    title: "Сборники и каталоги"}
+projects:
+  heard-and-booked: "Heard & Booked (сервис ответа на обращения, США)"
+  deep-and-bold: "Deep & Bold (креативное AI-агентство)"
+  clinics: "Сеть клиник (Россия)"
+  consulting: "Консалтинг и автоматизация МСБ"
+  owner-diary: "Дневник собственника / бизнес-игра"
+  legal-ai: "Юридический AI"
+  general: "Общее"
+agents: [claude-code, claude-ai, cowork, codex, antigravity, gemini-cli, kimi, qwen-code, cursor, opencode, perplexity-computer, other]
+statuses:
+  in-use: "Используем"
+  trial: "В пробе"
+  candidate: "Кандидат"
+  watch: "Наблюдаем"
+  rejected: "Отклонён"

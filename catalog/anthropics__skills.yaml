@@ -1,0 +1,69 @@
+repo: anthropics/skills
+category: documents
+also:
+- collections
+status: candidate
+type: official
+used_in: []
+purpose_ru: 'Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, skill-creator и др.'
+use_cases_ru:
+- Генерация и редактирование Word/Excel/PowerPoint/PDF
+- Создание собственных скилов через skill-creator
+- Брендирование документов по гайдлайнам
+- Внутренние коммуникации и шаблоны
+key_skills:
+- docx
+- xlsx
+- pptx
+- pdf
+- skill-creator
+- mcp-builder
+- brand-guidelines
+- internal-comms
+skills_count: 20
+format: marketplace
+language: en
+install: /plugin marketplace add anthropics/skills, затем Browse and install plugins (document-skills / example-skills); в claude.ai скилы доступны встроенно
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: none
+deps:
+- Python-скрипты (LibreOffice, openpyxl и т.п.), Anthropic API для claude-api
+security_ru: не замечено (сетевые вызовы только к api.anthropic.com в claude-api)
+stars: 206895
+last_update: '2026-12-04'
+curator:
+  score: 9
+  reviewed_at: '2026-12-11'
+  verdict_ru: Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Эталонный репозиторий Agent Skills от Anthropic (docx/xlsx/pptx/pdf, skill-creator и др.). Широко рекомендуется как reference-реализация формата SKILL.md; SkillCritic — recommended. Бизнес-ценность — документные скиллы (Office/PDF), а не предметные методики.
+  pros_ru:
+  - Эталон формата, высокое качество документных скиллов
+  - Огромное сообщество (≈207K звёзд)
+  - Скилл skill-creator с eval-харнессом
+  cons_ru:
+  - Мало предметных бизнес-методик
+  - Лицензии различаются по папкам (часть source-available)
+  - Баги в отдельных скриптах (pptx, webapp-testing)
+  sources:
+  - title: 'SkillCritic: anthropics/skills — recommended'
+    url: https://skillcritic.com/skills/anthropics/skills/
+    date: null
+    type: catalog
+  - title: 'HN: What''s inside the trending skills repos for Claude Code'
+    url: https://news.ycombinator.com/item?id=48383438
+    date: null
+    type: hn
+  - title: 'Claude: Skills'
+    url: https://claude.com/skills
+    date: null
+    type: blog

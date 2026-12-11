@@ -1,0 +1,60 @@
+repo: Jakeschincariol/seed-skill
+category: validation
+also:
+- finance
+status: watch
+type: community
+used_in: []
+purpose_ru: '11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных, бизнес-план, финмодель, дек, data room, term sheet и outreach.'
+use_cases_ru:
+- Список инвесторов с ранжированием по fit
+- Бизнес-план и питч-дек
+- Outreach инвесторам с follow-up
+- Разбор term sheet и инвесторские апдейты
+key_skills:
+- seed-investors
+- seed-deck
+- seed-plan
+- seed-model
+- seed-closer
+- seed-dataroom
+- seed-terms
+- seed-market
+skills_count: 11
+format: claude-plugin
+language: en
+install: /plugin marketplace add Jakeschincariol/seed-skill && /plugin install seed-skill@seed-skill; или cp -r папок в ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python (stdlib), публичные App Store feeds и SEC EDGAR; Gmail-коннектор для отправки
+security_ru: сетевые запросы к App Store и SEC EDGAR (ожидаемо); массовые рассылки — с лимитом и подтверждением
+stars: 391
+last_update: '2026-11-01'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Сквозной fundraising-воркфлоу с тестами. Тесты с фикстурами, общее состояние в seed/; продуманная этика рассылок.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: '11 скиллов для привлечения инвестиций: конкуренты, подбор инвесторов, бизнес-план. Новый репозиторий (ноябрь 2026); найдены только листинги в каталогах, отзывов нет.'
+  cons_ru:
+  - Нет внешних отзывов
+  - Очень новый, мало звёзд/истории
+  sources:
+  - title: 'skills.sh: jakeschincariol/seed-skill'
+    url: https://www.skills.sh/jakeschincariol/seed-skill
+    date: null
+    type: catalog
+  - title: 'SkillsMP: Jakeschincariol/seed-skill'
+    url: https://skillsmp.com/creators/jakeschincariol/seed-skill
+    date: null
+    type: catalog

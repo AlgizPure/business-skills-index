@@ -1,0 +1,62 @@
+repo: Firmable/firmable-mcp-gtm-skills
+category: sales
+also: []
+status: watch
+type: vendor
+used_in: []
+purpose_ru: '22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike, гигиена CRM, оценка TAM.'
+use_cases_ru:
+- Бриф по аккаунту перед встречей
+- Поиск похожих компаний для ABM
+- Проверка готовности списка к загрузке в CRM
+- Оценка TAM и white space по территориям
+key_skills:
+- account-brief
+- find-lookalike-accounts
+- build-prospecting-list
+- buying-committee-mapper
+- crm-gap-finder
+- tam-market-sizer
+- meeting-prep-brief
+- personalized-outreach
+skills_count: 22
+format: marketplace
+language: en
+install: Подключить Firmable MCP как коннектор, затем /plugin marketplace add Firmable/gtm-skills и /plugin install firmable-account-intel@firmable-gtm-skills (также firmable-prospecting, firmable-crm-hygiene, firmable-market-planning)
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cowork: declared
+  cursor: declared
+  codex: by-standard
+license: MIT
+deps:
+- Платная подписка Firmable и Firmable MCP; для 4 скилов — подключённый CRM
+risk_flags:
+- требует Firmable MCP (платные B2B-данные)
+security_ru: данные CRM и запросы уходят в Firmable MCP; есть CI security-проверки PR
+stars: 166
+last_update: '2026-12-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Качественно, но полностью привязано к платному Firmable. Аккуратно оформленный вендорский маркетплейс с таблицей, что трогает каждый скил; без Firmable бесполезен.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 22 GTM-скилла для account briefs и prospecting, работающих через Firmable MCP (B2B-данные, сильны в Австралии/APAC). Гайд youngtriesai показывает, как получить sales-ready бриф; без подписки Firmable скиллы малополезны.
+  pros_ru:
+  - Готовые account briefs на реальных данных
+  cons_ru:
+  - Требует платного Firmable
+  sources:
+  - title: Get a sales-ready account brief in Claude Code with Firmable
+    url: https://www.youngtriesai.com/en/guides/2026-12-03-guide-firmable-gtm-skills/
+    date: '2026-12-03'
+    type: blog
+  - title: Firmable MCP docs
+    url: https://developer.firmable.ai/products/mcp
+    date: null
+    type: blog

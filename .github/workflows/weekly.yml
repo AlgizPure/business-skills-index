@@ -1,0 +1,34 @@
+name: weekly-scan
+on:
+  schedule:
+    - cron: "0 4 * * 1"   # понедельник 07:00 по Москве
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml==6.0.2
+      - name: Метрики и обновления репозиториев
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python3 scripts/metrics.py
+      - name: Поиск новых кандидатов
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: python3 scripts/scan.py
+      - name: Пересборка рейтинга
+        run: python3 scripts/build.py
+      - name: Коммит
+        run: |
+          git config user.name "index-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "weekly: метрики, скан кандидатов, рейтинг [skip ci]"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && exit 0; sleep 5; done; exit 1

@@ -1,0 +1,54 @@
+repo: gcamilo/management-consulting
+category: strategy
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (issue trees, canvases).
+use_cases_ru:
+- Структурирование стратегического вопроса
+- Due diligence и анализ рынка
+- Диагностика организации
+- Подготовка клиентского деливерабла
+key_skills:
+- management-consulting
+skills_count: 1
+format: skill-md
+language: en
+install: cp -r management-consulting/ ~/.claude/skills/management-consulting/ или npx skills add gcamilo/management-consulting
+agents:
+  claude-code: declared
+  codex: declared
+  gemini-cli: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 143
+last_update: '2026-04-30'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Сильный одиночный скил с eval, но давно не обновлялся. Практичная глубина (good/bad примеры, анти-правила выбора фреймворков), опубликованы результаты eval; последний коммит в апреле 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: Скилл management consulting с 40+ фреймворками и визуальными deliverables, есть визуальный справочник на GitHub Pages. Найдены только каталоги (skills.sh, TypingMind, cultofclaude) и обсуждение похожих проектов на Reddit; отзывов о самом репо нет.
+  pros_ru:
+  - Визуальные deliverables, 40+ фреймворков
+  cons_ru:
+  - Нет внешних отзывов
+  sources:
+  - title: 'cultofclaude: gcamilo management-consulting'
+    url: https://cultofclaude.com/skills/gcamilo-management-consulting/
+    date: null
+    type: catalog
+  - title: 'TypingMind: Management Consulting by gcamilo'
+    url: https://www.typingmind.com/skills/gcamilo-management-consulting
+    date: null
+    type: catalog

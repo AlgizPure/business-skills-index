@@ -1,0 +1,64 @@
+repo: ognjengt/founder-skills
+category: validation
+also: []
+status: watch
+type: community
+used_in: []
+purpose_ru: '15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообразование, SOP, запуск на Product Hunt.'
+use_cases_ru:
+- Аудит лендинга по 13 принципам CRO
+- Написание SOP для процессов
+- План запуска на Product Hunt
+- PRD для новой фичи
+key_skills:
+- cro-optimization
+- brand-copywriter
+- go-to-market-plan
+- sop-creator
+- prd-generator
+- pricing-strategist
+- product-hunt-launch-plan
+- outreach-specialist
+skills_count: 15
+format: claude-plugin
+language: en
+install: npx skills add https://github.com/ognjengt/founder-skills (или --skill prd-generator); вручную cp -r founder-skills/skills/* ~/.claude/skills/
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет; промо saasstrats.com
+security_ru: не замечено
+stars: 728
+last_update: '2026-05-18'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Добротный, но базовый набор. Хорошие references, понятная структура; не обновлялся с мая 2026, тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 15 скиллов для growth-маркетинга основателя (копирайтинг в стиле Ogilvy, Product Hunt launch, 170+ идей). Есть авторский пост на r/ClaudeCode с небольшим откликом и листинги в claudemarketplaces; независимых оценок качества нет.
+  pros_ru:
+  - Практичные маркетинговые шаблоны
+  cons_ru:
+  - Мало внешних отзывов
+  - Конфликт plugin manifest (#2)
+  sources:
+  - title: I built a library of Claude skills that help founders with growth marketing
+    url: https://www.reddit.com/r/ClaudeCode/comments/1r0xqnl/
+    date: null
+    type: reddit
+  - title: 'claudemarketplaces: ognjengt/founder-skills'
+    url: https://claudemarketplaces.com/skills/ognjengt/founder-skills
+    date: null
+    type: catalog
+  - title: 'GitHub issue #2: plugin manifest conflict'
+    url: https://github.com/ognjengt/founder-skills/issues/2
+    date: null
+    type: issue

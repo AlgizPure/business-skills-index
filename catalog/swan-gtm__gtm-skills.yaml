@@ -1,0 +1,64 @@
+repo: swan-gtm/gtm-skills
+category: sales
+also: []
+status: watch
+type: vendor
+used_in: []
+purpose_ru: 'Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM, реклама, пайплайн и RevOps; курирует Swan.'
+use_cases_ru:
+- Персонализированный outbound и A/B-тесты
+- ABM-реклама 1-to-1
+- Поиск ICP по выигранным сделкам из HubSpot
+- Планирование выручки и техстека RevOps
+key_skills:
+- reach-out
+- account-research-brief
+- won-deal-icp-finder
+- 1-to-1-abm-ads
+- revops-revenue-planning
+- deal-blocker-maneuvers
+- ads-budget-allocation
+- account-tier-scoring
+skills_count: 423
+format: skill-md
+language: en
+install: 'npx skills add swan-gtm/gtm-skills --skill reach-out; все от автора: npx skills add swan-gtm/gtm-skills/skills/ido-goldberg; вся библиотека: npx skills add swan-gtm/gtm-skills (-a claude-code|cursor|codex)'
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: declared
+  claude-ai: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Отдельные скилы требуют HubSpot, LinkedIn API, OpenAI API; промо Swan (getswan.com)
+risk_flags:
+- полное выполнение только в платном Swan (от $240/мес)
+security_ru: отдельные скрипты ходят к LinkedIn/OpenAI API; контент от многих авторов — проверять выборочно
+stars: 255
+last_update: '2026-12-09'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Большая практическая GTM-база от сообщества. Много references (680), есть тесты у части скилов; неоднородность из-за множества авторов.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Открытые GTM-скиллы от Swan (gtmskills.com). Обзор growthtoolz: «легитимно, не обман», методология хорошая, но часть популярных скиллов (например Build list) вызывает собственные инструменты swan-* и полностью работает только в платном Swan (от $240/мес).'
+  pros_ru:
+  - Качественная методология (например column ladder для списков)
+  - Активные контрибуции
+  cons_ru:
+  - Часть скиллов привязана к инструментам Swan
+  sources:
+  - title: Is GTMSkills legit or hoax?
+    url: https://growthtoolz.com/blog/is-gtmskills-legit-or-hoax/
+    date: null
+    type: blog
+  - title: 'CorpusIQ: Swan GTM Skills setup'
+    url: https://docs.corpusiq.io/docs/hermes/skills/catalog/swan-gtm-skills-setup
+    date: null
+    type: catalog

@@ -1,0 +1,60 @@
+repo: MaxKmet/idea-validation-agents
+category: validation
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и трендов до TAM/SAM/SOM, CAC/LTV, pivot и decision memo.'
+use_cases_ru:
+- Брейншторм и скоринг идей приложений
+- Расчёт TAM/SAM/SOM и CAC/LTV
+- Поиск слабых мест идеи
+- Итоговое решение build/kill
+key_skills:
+- idea-scoring
+- trend-analysis
+- tam-sam-som-builder
+- cac-modeler
+- competitor-mapper
+- pricing-and-wtp
+- weakness-detection
+- decision-memo
+skills_count: 45
+format: mixed
+language: en
+install: git clone https://github.com/MaxKmet/idea-validation-agents.git и открыть папку в Claude Code / Codex / Cursor — агент активируется из CLAUDE.md/AGENTS.md (без установки)
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет
+security_ru: не замечено
+stars: 534
+last_update: '2026-06-16'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Удобный проектный агент, но узкий и без тестов. Хорошая оркестрация через CLAUDE.md/AGENTS.md, но ориентирован на B2C indie-приложения; тестов нет, обновлялся в июне 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Агенты для валидации идей. Есть обзор на hysenlabs и пост на r/codex; отклик небольшой, независимых подробных отзывов о результатах мало.
+  pros_ru:
+  - Поддержка Codex и Claude
+  cons_ru:
+  - Мало отзывов
+  sources:
+  - title: 'hysenlabs: MaxKmet idea-validation-agents'
+    url: https://hysenlabs.com/projects/maxkmet-idea-validation-agents
+    date: null
+    type: blog
+  - title: 'Reddit r/codex: idea-validation-agents'
+    url: https://www.reddit.com/r/codex/comments/1sliclf/
+    date: null
+    type: reddit

@@ -1,0 +1,63 @@
+repo: growthenginenowoslawski/coldoutboundskills
+category: sales
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '~31 скил и 19 signal-плейбуков для холодного email: ICP, лид-магниты, стратегия, сбор лидов (Prospeo, Google Maps, Clay), копирайтинг, доставляемость и операции.'
+use_cases_ru:
+- Запуск outbound-кампании с нуля
+- Сбор и обогащение списков лидов
+- Аудит доставляемости и spam-тесты
+- Еженедельный ритм оптимизации кампаний
+key_skills:
+- cold-email-kickoff
+- icp-onboarding
+- campaign-strategy
+- campaign-copywriting
+- list-builder
+- email-deliverability-audit
+- google-maps-list-builder
+- clay-playbooks
+skills_count: 52
+format: skill-md
+language: en
+install: 'git clone <repo> ~/cold-email-ai-skills, npm install -g tsx, задать API-ключи (npx tsx skills/cold-email-starter-kit/scripts/verify-credentials.ts) и открыть в Claude Code; старт: /cold-email-kickoff'
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- 'Платные API: Prospeo, MillionVerifier, Clay, Smartlead/Instantly и др.; TypeScript-скрипты (tsx)'
+security_ru: скрипты ходят во внешние API с ключами из env и собирают данные с сайтов/Google Maps — проверить соответствие ToS и законам о рассылках
+stars: 880
+last_update: '2026-11-24'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Хороший outbound-плейбук. Платные инструменты (Smartlead, Prospeo и др., около $130 в месяц) и требования к рассылкам (CAN-SPAM) — это цена метода, а не скрытый риск. Подходит для Heard & Booked после демо.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: positive
+  summary_ru: '30 скиллов + 19 сигнальных плейбуков для полного цикла B2B cold email (ICP, домены, инбоксы, warmup, списки, копирайтинг). 10xGTM оценивает как сильный, MIT-набор из опыта 1000+ кампаний, но предупреждает: инструменты стоят ~$130/мес, а Clay-плейбуки автор вживую не запускал. На Reddit упоминаются бесплатные списки Google Maps-компаний из репо.'
+  pros_ru:
+  - Полный цикл cold outbound, MIT
+  - Основан на реальных кампаниях
+  - Бесплатные outbound-листы
+  cons_ru:
+  - Нужны свои платные инструменты (~$130/мес)
+  - Часть плейбуков не протестирована
+  - Битая ссылка на сайт (#4)
+  sources:
+  - title: '10xGTM: Cold Outbound Skills review'
+    url: https://10xgtm.ai/oss/cold-outbound-skills
+    date: null
+    type: blog
+  - title: 'Reddit r/gtmengineering: lead lists discussion (упоминание репо)'
+    url: https://www.reddit.com/r/gtmengineering/comments/1rzzlf5/
+    date: null
+    type: reddit

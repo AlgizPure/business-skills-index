@@ -1,0 +1,65 @@
+repo: appeeky/aso-skills
+category: marketing
+also:
+- ecommerce
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-тесты страницы, Apple Search Ads, монетизация.'
+use_cases_ru:
+- Подбор ключевых слов и оптимизация метаданных
+- Аудит страницы приложения и иконки
+- A/B-тесты и custom product pages
+- Восстановление после отклонения в App Store
+key_skills:
+- aso-audit
+- keyword-research
+- metadata-optimization
+- competitor-analysis
+- apple-search-ads
+- ab-test-store-listing
+- paywall-optimization
+- localization
+skills_count: 40
+format: claude-plugin
+language: en
+install: 'npx skills add appeeky/aso-skills (Cursor: -a cursor); или /plugin marketplace add appeeky/aso-skills && /plugin install aso-skills@aso-skills'
+agents:
+  claude-code: declared
+  cursor: declared
+  codex: declared
+  gemini-cli: declared
+  opencode: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Appeeky API (сервис автора) для реальных данных App Store
+risk_flags:
+- данные только через Appeeky API/MCP
+security_ru: не замечено
+stars: 2401
+last_update: '2026-12-01'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Лучший ASO-набор, но завязан на Appeeky. Хорошо структурирован, есть роутер aso-router и reference-документация; данные — через платный API.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: ASO и app-marketing скиллы от Appeeky. Есть страница на Product Hunt; скиллы опираются на REST API/MCP Appeeky (платный сервис), независимых отзывов о качестве нет.
+  pros_ru:
+  - Нишевая ASO-экспертиза
+  cons_ru:
+  - Нет независимых отзывов
+  sources:
+  - title: 'Product Hunt: ASO & App Marketing Skills'
+    url: https://www.producthunt.com/p/aso-app-marketing-skills/aso-app-marketing-skills
+    date: null
+    type: ph
+  - title: 'Appeeky docs: AI Agent Skills'
+    url: https://docs.appeeky.com/docs/skills
+    date: null
+    type: blog

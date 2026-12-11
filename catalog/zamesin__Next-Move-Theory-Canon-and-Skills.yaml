@@ -1,0 +1,74 @@
+repo: zamesin/Next-Move-Theory-Canon-and-Skills
+category: product
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.'
+use_cases_ru:
+- Анализ клиентских интервью по AJTBD
+- Разработка ценностного предложения
+- PRD на основе работ клиента
+- GTM-стратегия и диагностика продукта
+key_skills:
+- nmt-chat
+- nmt-analyze-interviews
+- nmt-market-research
+- nmt-craft-value-proposition
+- nmt-product-requirements
+- nmt-craft-go-to-market
+- nmt-diagnose
+- nmt-update
+skills_count: 16
+format: mixed
+language: en (автор русскоязычный, методология AJTBD)
+install: curl -fsSL https://raw.githubusercontent.com/zamesin/Next-Move-Theory-Canon-and-Skills/main/install.sh | bash (или git clone + bash install.sh --target <проект>; Windows — install.ps1); ставит в .claude/skills и .agents/skills проекта
+agents:
+  claude-code: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: NOASSERTION
+deps:
+- нет внешних API
+security_ru: установка curl | bash; скилы проверяют обновления в конце запуска (описана опт-аут политика update checks/telemetry)
+stars: 495
+last_update: '2026-09-13'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Канон и скиллы «Next Move Theory» Ивана Замесина (продуктовая стратегия, JTBD-подобный подход). Show HN набрал ~19 очков, один из комментаторов назвал сайт «сплошной водой»; в русскоязычной аудитории продвигается через школу и Telegram-канал автора.
+  pros_ru:
+  - Целостная методология от известного продакт-эксперта
+  - Есть русскоязычная база знаний
+  cons_ru:
+  - Критика «много воды»
+  - Проблемы установки на Windows (#12), отсутствующий файл правил (#5)
+  sources:
+  - title: 'Show HN: Next Move Theory'
+    url: https://news.ycombinator.com/item?id=48629217
+    date: null
+    type: hn
+  - title: 'HN comment: website seems like a lot of fluff'
+    url: https://news.ycombinator.com/item?id=48894908
+    date: null
+    type: hn
+  - title: 'Zamesin school: NMT skills'
+    url: https://zamesinschool.ru/knowledge_base/nmt-skills
+    date: null
+    type: blog
+  - title: Telegram @zamesin
+    url: https://t.me/s/zamesin/2549
+    date: null
+    type: blog
+  - title: 'GitHub issue #12: Windows install fail'
+    url: https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills/issues/12
+    date: null
+    type: issue

@@ -1,0 +1,60 @@
+repo: whawkinsiv/solo-founder-skills
+category: validation
+also:
+- monetization
+status: candidate
+type: community
+used_in: []
+purpose_ru: '21 скил для соло-основателя SaaS по принципу «продай до того, как строишь»: путь от валидации и первых 10 клиентов до запуска, платежей, безопасности и роста до 100.'
+use_cases_ru:
+- Определить текущую стадию и следующий шаг
+- Дешёвая проверка спроса до разработки
+- Первая цена и приём платежей
+- Безопасный go-live и удержание
+key_skills:
+- journey
+- validate
+- first-customers
+- pricing
+- payments
+- go-live
+- secure
+- retention
+skills_count: 21
+format: claude-plugin
+language: en
+install: /plugin marketplace add whawkinsiv/solo-founder-skills && /plugin install solo-founder@solo-founder-skills-marketplace
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- нет (проверка доменов через RDAP)
+security_ru: не замечено
+stars: 278
+last_update: '2026-10-16'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Цельный и прагматичный путь соло-основателя. Логичная последовательность стадий, references с вопросами; тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Скиллы для инди-разработчиков и соло-основателей SaaS (Lovable, Bolt и т.п.). Есть Show HN «Solo Founder Toolkit» и инструкция по установке в каталоге CorpusIQ/Hermes; содержательных отзывов пользователей нет.
+  pros_ru:
+  - Ориентирован на bootstrapped SaaS
+  cons_ru:
+  - Мало отзывов
+  sources:
+  - title: 'Show HN: Solo Founder Toolkit Claude Code Plugin'
+    url: https://news.ycombinator.com/item?id=46349612
+    date: null
+    type: hn
+  - title: 'CorpusIQ docs: Solo Founder Skills setup'
+    url: https://docs.corpusiq.io/docs/hermes/skills/catalog/whawkinsiv-solo-founder-skills-setup
+    date: null
+    type: catalog

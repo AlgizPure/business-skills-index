@@ -1,0 +1,71 @@
+repo: gooseworks-ai/goose-skills
+category: sales
+also:
+- marketing
+status: watch
+type: vendor
+used_in: []
+purpose_ru: 'Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген, SEO и сбор данных через API GooseWorks.'
+use_cases_ru:
+- Генерация видео- и статичной рекламы
+- Анализ рекламных кампаний и углов
+- Поиск контактов компаний
+- Исследование бренда и конкурентов
+key_skills:
+- gooseworks
+- goose-ads
+- goose-video
+- ad-angle-miner
+- ad-campaign-analyzer
+- competitor-ad-intelligence
+- brand-research
+- company-contact-finder
+skills_count: 185
+format: mixed
+language: en
+install: 'npx gooseworks@latest install --claude --mcp (или --cursor/--codex, --all); либо попросить агента: «Install gooseworks: https://gooseworks.ai/creative-agent/install.md»'
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  cowork: declared
+  claude-ai: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- GooseWorks MCP и API с кредитами (платно), Apify, ScrapeCreators, Apollo, Meta, Ahrefs, fal.ai
+risk_flags:
+- часть скилов работает через data API Gooseworks
+security_ru: многие скилы ходят во внешние API с токенами, логин хранит ключ в ~/.gooseworks/credentials.json
+stars: 1394
+last_update: '2026-11-28'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Богатый, но вендор-центричный и захламлённый. Масштабный, с evals и шаблоном скилов, но много legacy/retired-скилов и сильная привязка к платформе.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: Библиотека 100+ GTM-скиллов (ads, соцсети, лидогенерация, SEO, сбор данных) от Gooseworks. Hysenlabs даёт нейтрально-позитивный обзор; основатель признаёт, что часть скиллов требует внешних API (Apollo, Apify) и собственных data API Gooseworks. Программа $100 за каждый принятый PR стимулирует поток контрибуций.
+  pros_ru:
+  - Широкий GTM-охват, установка одной командой
+  - Регулярные обновления
+  cons_ru:
+  - Многие скиллы требуют платных API
+  - Качество контрибуций под вопросом из-за баунти
+  sources:
+  - title: 'hysenlabs: goose-skills review'
+    url: https://hysenlabs.com/projects/gooseworks-ai-goose-skills
+    date: null
+    type: blog
+  - title: 100+ Skills to teach Claude how to do GTM
+    url: https://www.reddit.com/r/ClaudeGTM/comments/1s8brat/
+    date: null
+    type: reddit
+  - title: 'GitHub issue #212: Builder Program — $100 per merged skill PR?'
+    url: https://github.com/gooseworks-ai/goose-skills/issues/212
+    date: null
+    type: issue

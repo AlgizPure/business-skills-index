@@ -1,0 +1,64 @@
+repo: TheCraigHewitt/skills
+category: sales
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: '~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/call, discovery, контент, инвойсы, договоры.'
+use_cases_ru:
+- Подготовка и разбор discovery-звонков
+- Холодные письма и LinkedIn outreach
+- Разбор договоров и финансовый обзор
+- Стратегия YouTube-канала и контент-календарь
+key_skills:
+- strategic-sparring
+- cold-email
+- discovery-call
+- call-debrief
+- contract-review
+- financial-review
+- content-repurpose
+- channel-strategy
+skills_count: 66
+format: skill-md
+language: en
+install: 'npx skills@latest add TheCraigHewitt/skills --full-depth; по категориям: npx skills@latest add TheCraigHewitt/skills/ceo (sales, youtube, cowork, coding, general); отдельный: ... -s strategic-sparring'
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cowork: declared
+  cursor: declared
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Почти нет; carousels требует OPENAI_API_KEY
+security_ru: не замечено (вызовы OpenAI/Groq только в генерации изображений)
+stars: 187
+last_update: '2026-05-22'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Практичные скилы для основателя с evals. Аккуратные скилы, в cowork/ есть evals.json; не обновлялся с мая 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: positive
+  summary_ru: 47 скиллов для основателей, продаж и креаторов (CEO, Sales, YouTube). В Substack-обзоре AI Sales Lab скиллы sales-context и buyer-persona названы стартовыми для founder-led sales; одновременно автор обзора считает большие библиотеки «переусложнёнными».
+  pros_ru:
+  - Практичные sales-context и buyer-persona
+  - Подходит для founder-led sales
+  cons_ru:
+  - Мало других отзывов
+  sources:
+  - title: Your first sales manager is a folder (AI Sales Lab)
+    url: https://aisaleslab.substack.com/p/founder-led-sales-ai-skills-install-first
+    date: '2026-10-21'
+    type: blog
+  - title: 'There''s An AI For That: TheCraigHewitt/skills'
+    url: https://theresanaiforthat.com/company/thecraighewitt/repository/skills/
+    date: null
+    type: catalog

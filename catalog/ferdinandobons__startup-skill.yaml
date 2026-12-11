@@ -1,0 +1,70 @@
+repo: ferdinandobons/startup-skill
+category: validation
+also:
+- strategy
+status: candidate
+type: community
+used_in: []
+purpose_ru: '4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка, позиционирование и питч.'
+use_cases_ru:
+- Полный стратегический пакет по новой идее
+- Battle cards и ценовой ландшафт конкурентов
+- Разработка позиционирования
+- Подготовка питча инвесторам
+key_skills:
+- startup-design
+- startup-competitors
+- startup-positioning
+- startup-pitch
+skills_count: 4
+format: claude-plugin
+language: en
+install: claude plugin marketplace add ferdinandobons/startup-skill && claude plugin install startup@startup-skill; или npx skills add ferdinandobons/startup-skill; вручную cp -r startup-design .agents/skills/
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cursor: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Требует веб-поиска агента; промо startupskill.me
+security_ru: не замечено
+stars: 1352
+last_update: '2026-07-01'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: 'Честная проверка идеи: рынок, конкуренты, позиционирование, финмодель, план на 30 дней. Подходит для Heard & Booked и Deep & Bold.'
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Плагин валидации стартап-идей с 11 параллельными агентами, кросс-проверкой источников и go/no-go. Автор подробно описал архитектуру на Reddit; комментаторы ценят «честную, жёсткую обратную связь» вместо лести. Отзывы в основном от автора и немногих комментаторов.
+  pros_ru:
+  - Структурированный ресёрч с оценкой достоверности источников
+  - Чекпоинты PROGRESS.md, деградация без субагентов
+  - Нацелен «убить» слабую идею
+  cons_ru:
+  - Долгие и токен-затратные прогоны
+  - Не загружается в Claude.ai (#7)
+  - Качество зависит от публичных данных
+  sources:
+  - title: I built a Claude skill to validate startup ideas. It killed my first idea in 10 minutes
+    url: https://www.reddit.com/r/SaaS/comments/1rn3v5w/
+    date: null
+    type: reddit
+  - title: I built a Claude Code skill that spawns 11 parallel agents
+    url: https://www.reddit.com/r/ClaudeAI/comments/1s26cn4/
+    date: null
+    type: reddit
+  - title: Every AI tool tells you your idea is great. Startup Skill tries to kill it first
+    url: https://www.reddit.com/r/ClaudeCode/comments/1s2qaqg/
+    date: null
+    type: reddit
+  - title: 'GitHub issue #7: can''t upload to Claude.ai'
+    url: https://github.com/ferdinandobons/startup-skill/issues/7
+    date: null
+    type: issue

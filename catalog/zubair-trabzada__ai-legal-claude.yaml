@@ -1,0 +1,60 @@
+repo: zubair-trabzada/ai-legal-claude
+category: legal
+also: []
+status: watch
+type: community
+used_in: []
+purpose_ru: '14 юридических скилов и 5 параллельных агентов: ревью договоров со скором безопасности, риски, сравнение версий, генерация NDA, комплаенс, privacy policy и переговорная стратегия.'
+use_cases_ru:
+- Быстрый первичный ревью договора
+- Генерация NDA и договора фрилансера
+- Проверка privacy policy и terms
+- Подготовка позиции на переговорах
+key_skills:
+- legal-review
+- legal-risks
+- legal-compare
+- legal-nda
+- legal-negotiate
+- legal-compliance
+- legal-privacy
+- legal-missing
+skills_count: 14
+format: skill-md
+language: en
+install: 'curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/ai-legal-claude/main/install.sh | bash; для PDF: pip3 install reportlab'
+agents:
+  claude-code: declared
+license: none
+deps:
+- Python reportlab; промо Skool-сообщества
+risk_flags:
+- установка curl|sh
+security_ru: установка через curl | bash; не юридическая консультация
+stars: 1913
+last_update: '2026-03-27'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Полезный первичный ревью, но поверхностный и рискованный для юр. решений. Хорошая UX-подача, но оркестраторный SKILL.md без frontmatter, маркетинговые цифры без источников, тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 5/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Юридические скиллы: анализ договоров, NDA, compliance. Кроме каталогов и русскоязычного описания на devtrends независимых отзывов не найдено.'
+  pros_ru:
+  - Готовые отчёты для клиентов
+  cons_ru:
+  - Нет независимых отзывов
+  - Автор продвигает платное Skool-сообщество
+  - Нет LICENSE; юр. выводы без проверки юристом
+  sources:
+  - title: 'devtrends: ai-legal-claude'
+    url: https://devtrends.ru/python/zubair-trabzada-ai-legal-claude
+    date: null
+    type: blog
+  - title: 'SkillsMP: zubair-trabzada'
+    url: https://skillsmp.com/creators/zubair-trabzada
+    date: null
+    type: catalog

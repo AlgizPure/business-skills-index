@@ -1,0 +1,70 @@
+repo: thatrebeccarae/claude-marketing
+category: marketing
+also:
+- ads
+- seo
+status: candidate
+type: community
+used_in: []
+purpose_ru: 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO и AEO/GEO.
+use_cases_ru:
+- Скоринговый аудит рекламных аккаунтов
+- Аудит email-маркетинга в Klaviyo
+- Анализ пробелов трекинга GA4/GTM
+- CRO-аудит лендингов
+key_skills:
+- google-ads
+- facebook-ads
+- klaviyo-analyst
+- google-analytics
+- aeo-geo-optimizer
+- cro-auditor
+- ab-testing-framework
+- cross-platform-audit
+skills_count: 57
+format: marketplace
+language: en
+install: /plugin marketplace add thatrebeccarae/claude-marketing, затем /plugin install marketing-all@claude-marketing (или paid-media@claude-marketing); либо npx skills add thatrebeccarae/claude-marketing; для Cursor/Copilot/Gemini — bash scripts/install.sh
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: by-standard
+  kimi: by-standard
+  opencode: by-standard
+license: MIT
+deps:
+- Опционально Anthropic API-ключ для агентов (api.anthropic.com), uv/Python; промо гайда автора (kit.com, Substack)
+security_ru: агенты вызывают api.anthropic.com; в инструкции установка uv через curl | sh
+stars: 241
+last_update: '2026-12-10'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Глубокие скоринговые аудиты и активная поддержка. Активно развивается (v1.9.0), бенчмарки и чек-листы, интеграции для Cursor/Copilot/Gemini; хороший уровень.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: positive
+  summary_ru: '56 маркетинговых скиллов (Klaviyo, Shopify, GA4, Looker Studio, paid media). Finds.dev: в основном доменные знания и чек-листы, но GA4-пайплайн содержит реальную логику (diff живых событий против JSON-схемы); полезно консультантам и in-house командам. Автор продвигает через Substack.'
+  pros_ru:
+  - Реальная логика в GA4-мониторинге
+  - Глубина по e-commerce стеку (Klaviyo/Shopify)
+  cons_ru:
+  - Большая часть — текстовые знания
+  - Скрипты Klaviyo ломались против API (#2, закрыт)
+  sources:
+  - title: 'finds.dev: thatrebeccarae/claude-marketing review'
+    url: https://finds.dev/repo/thatrebeccarae/claude-marketing
+    date: null
+    type: blog
+  - title: The marketing expertise layer for Claude Code
+    url: https://dgtldept.substack.com/p/the-marketing-expertise-layer-for-claude-code
+    date: null
+    type: blog
+  - title: 'GitHub issue #2: klaviyo scripts failed vs API'
+    url: https://github.com/thatrebeccarae/claude-marketing/issues/2
+    date: null
+    type: issue

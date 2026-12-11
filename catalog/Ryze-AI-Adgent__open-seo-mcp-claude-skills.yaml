@@ -1,0 +1,58 @@
+repo: Ryze-AI-Adgent/open-seo-mcp-claude-skills
+category: seo
+also: []
+status: watch
+type: vendor
+used_in: []
+purpose_ru: 8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4 через Ryze MCP.
+use_cases_ru:
+- SEO-аудит сайта по реальным данным GSC
+- Подбор ключевых слов и контент-брифы
+- Мониторинг позиций
+- Анализ трафика из ChatGPT/Perplexity
+key_skills:
+- seo-audit
+- keyword-research
+- rank-tracking
+- backlink-check
+- competitor-gap
+- content-brief
+- ai-visibility
+- seo-vs-ads
+skills_count: 8
+format: claude-plugin
+language: en
+install: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp; claude plugin marketplace add Ryze-AI-Adgent/ryze-open-seo-mcp-claude-skills && claude plugin install open-seo-mcp-skills@ryze-open-seo; или bash install.sh
+agents:
+  claude-code: declared
+  cursor: declared
+  claude-ai: by-standard
+  codex: by-standard
+license: MIT
+deps:
+- Ryze MCP (живые функции требуют платного плана/триала), DataForSEO через Ryze
+risk_flags:
+- требует Ryze AI MCP
+security_ru: доступ к GSC/GA4 через сторонний hosted MCP; иначе не замечено
+stars: 11780
+last_update: '2026-12-03'
+curator:
+  score: 5
+  reviewed_at: '2026-12-11'
+  verdict_ru: Мало скилов, основная ценность — в платном сервисе. Короткие аккуратные скилы, работают и на экспортах; фактически лид-магнит Ryze.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 5/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: SEO-скиллы, работающие через MCP Ryze AI. Встречается в каталогах (mcp-vetted); независимых отзывов нет, issues — в основном промо-спам.
+  pros_ru:
+  - Готовая интеграция SEO через MCP
+  cons_ru:
+  - Зависимость от сервиса Ryze AI
+  - Нет независимых отзывов
+  sources:
+  - title: 'mcp-vetted: Ryze open-seo-mcp-claude-skills'
+    url: https://mcp-vetted.com/servers/ryze-ai-adgent-open-seo-mcp-claude-skills/
+    date: null
+    type: catalog

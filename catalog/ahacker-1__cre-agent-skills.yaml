@@ -1,0 +1,66 @@
+repo: ahacker-1/cre-agent-skills
+category: realestate
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '14 пакетов (~90 саб-скилов) для коммерческой недвижимости: андеррайтинг, due diligence, финансирование, брокеридж, юридика, закрытие сделок, asset management и кредитный анализ.'
+use_cases_ru:
+- Разбор rent roll и T-12
+- Андеррайтинг и IC-memo по объекту
+- Сравнение предложений кредиторов
+- Квартальные отчёты LP и стресс-тесты портфеля
+key_skills:
+- cre-underwriting
+- cre-due-diligence
+- cre-document-ingestion
+- cre-financing
+- cre-lender-credit
+- cre-asset-management
+- cre-closing
+- cre-legal
+skills_count: 14
+format: marketplace
+language: en
+install: /plugin install aicn-cre-acquisitions --marketplace ahacker-1/cre-agent-skills (а также aicn-cre-financing-legal-closing, aicn-cre-asset-management, aicn-cre-development, aicn-cre-lender-credit и др.); или копировать пакет в ~/.claude/skills; отдельные .md можно вставлять в любой LLM
+agents:
+  claude-code: declared
+  claude-ai: declared
+  cursor: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: Apache-2.0
+deps:
+- нет; промо The AI Consulting Network
+security_ru: не замечено
+stars: 157
+last_update: '2026-12-09'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Редкая глубокая CRE-экспертиза. Глубокая доменная экспертиза (автор J.D.), research-файлы, human-review гейты; тестов нет.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Скиллы для коммерческой недвижимости (андеррайтинг, due diligence, финансирование, закрытие сделок) от практика Avi Hacker. Автор раздаёт фреймворк в Substack и LinkedIn; независимых отзывов немного, каталоги (aiteamguide) описывают как пригодный для андеррайтинга.
+  pros_ru:
+  - Редкая ниша CRE с практической экспертизой
+  cons_ru:
+  - Мало независимых отзывов
+  - Нет встроенных данных по объектам (#4)
+  sources:
+  - title: I'm giving away my CRE AI framework
+    url: https://avihacker.substack.com/p/im-giving-away-my-cre-ai-framework
+    date: null
+    type: blog
+  - title: 'aiteamguide: CRE Agent Skills'
+    url: https://aiteamguide.com/hub/skills/ahacker-1-cre-agent-skills/
+    date: null
+    type: catalog
+  - title: 'LinkedIn: CRE Agent Skills: 25 AI Tools'
+    url: https://www.linkedin.com/posts/avi-hacker_github-ahacker-1cre-agent-skills-25-standalone-activity-7444741199246036992-k_
+    date: null
+    type: blog

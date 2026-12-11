@@ -1,0 +1,69 @@
+repo: elvisun/newsjack
+category: marketing
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, fact-check, кризисные заявления и AI-видимость бренда.'
+use_cases_ru:
+- Ежедневный мониторинг инфоповодов с доставкой в Slack
+- Поиск журналистов и проверка fit
+- Подготовка комментария или кризисного holding statement
+- Аудит упоминаний бренда в ответах AI
+key_skills:
+- newsjack-detector
+- find-journalists
+- angle-generator
+- pr-strategist
+- fact-check
+- crisis-holding
+- reactive-comment
+- ai-answer-audit
+skills_count: 71
+format: claude-plugin
+language: en
+install: curl -fsSL newsjack.sh | bash (рекомендуют сначала прочитать install.sh); либо Claude Code plugin через .claude-plugin/marketplace.json; затем newsjack login
+agents:
+  claude-code: declared
+  codex: declared
+  cowork: declared
+  claude-ai: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Go CLI newsjack с OAuth-логином в сервис newsjack.sh (часть функций — облачные), Slack
+risk_flags:
+- установщик шлёт телеметрию установок
+security_ru: установка через curl | bash; на сайте есть install-телеметрия; CLI с авторизацией в облако автора
+stars: 1749
+last_update: '2026-12-09'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Мощный PR-стек, но curl|bash и облачная привязка. Серьёзная инженерия (Go-тесты, evals, релизы), но тяжёлый монорепо (4400 файлов).
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'PR-инструмент: Claude как PR-ассистент 24/7 (newsjacking, питчинг журналистам, утренние брифы). Автор активно продвигает в LinkedIn (180K просмотров, 313 PR-команд), есть Show HN; в issues — баги с загрузкой профиля и синхронизацией маркетплейса.'
+  pros_ru:
+  - Нишевая и полезная PR-автоматизация
+  cons_ru:
+  - 'Баг: monitor не загружает профиль (#71)'
+  - Сбой синхронизации маркетплейса (#55)
+  - Отзывы в основном от автора
+  sources:
+  - title: 'HN: newsjack'
+    url: https://news.ycombinator.com/item?id=48461894
+    date: null
+    type: hn
+  - title: 'LinkedIn: Newsjack Open Source PR Tool Gains 180k Views'
+    url: https://www.linkedin.com/posts/elvissun_180k-views-9000-visits-313-pr-teams-119-activity-7470852628940513280-oKBS
+    date: null
+    type: blog
+  - title: 'GitHub issue #71: monitor never loads profile'
+    url: https://github.com/elvisun/newsjack/issues/71
+    date: null
+    type: issue

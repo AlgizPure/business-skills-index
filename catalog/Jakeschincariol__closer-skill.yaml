@@ -1,0 +1,59 @@
+repo: Jakeschincariol/closer-skill
+category: sales
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонков, предложения, договоры и прогноз пайплайна.'
+use_cases_ru:
+- Ведение пайплайна сделок без CRM
+- Холодные письма и follow-up до назначения звонка
+- Подсказки по возражениям во время звонка
+- Генерация договора и КП по итогам звонка
+key_skills:
+- prospector
+- follow-up
+- sales-coach
+- pipeline
+- contract-writer
+- proposal-writer
+- forecaster
+- win-back
+skills_count: 11
+format: claude-plugin
+language: en
+install: /plugin marketplace add Jakeschincariol/closer-skill && /plugin install closer-skill@closer-skill; или git clone и cp -r <11 папок> ~/.claude/skills/; либо вставить ссылку в Claude и сказать «install skill»
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python 3.8+ (stdlib); лучше с Gmail/Calendar-коннекторами Claude
+security_ru: не замечено; отправка писем только после подтверждения
+stars: 160
+last_update: '2026-11-01'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Продуманный sales-стек с тестами, но молодой репо. Единый общий модуль deals.py, unit-тесты к скриптам, human-in-the-loop; один большой коммит без истории.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. '
+reviews:
+  sentiment: none
+  summary_ru: '11 скиллов для отдела продаж: лиды, cold outreach, follow-up, коучинг звонков, договоры. Новый репозиторий (ноябрь 2026); найдены только листинги в каталогах, отзывов нет.'
+  cons_ru:
+  - Нет внешних отзывов
+  - Очень новый, мало звёзд/истории
+  sources:
+  - title: 'skills.sh: jakeschincariol/closer-skill'
+    url: https://www.skills.sh/jakeschincariol/closer-skill
+    date: null
+    type: catalog
+  - title: 'SkillsMP: Jakeschincariol/closer-skill'
+    url: https://skillsmp.com/creators/jakeschincariol/closer-skill
+    date: null
+    type: catalog

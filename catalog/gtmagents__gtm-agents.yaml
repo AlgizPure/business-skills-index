@@ -1,0 +1,70 @@
+repo: gtmagents/gtm-agents
+category: sales
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success и RevOps.
+use_cases_ru:
+- Prospecting и email-последовательности
+- Аудит пайплайна и прогнозирование
+- ABM-программы и тиринг аккаунтов
+- QBR и планы успеха клиентов
+key_skills:
+- account-tiering
+- account-based-blueprint
+- battlecard-system
+- cadence-design
+- call-analysis-framework
+- attribution-playbook
+- adoption-playbook
+- board-readiness-kit
+skills_count: 245
+format: marketplace
+language: en
+install: /plugin marketplace add gtmagents/gtm-agents, затем /plugin install sales-prospecting (sales-pipeline, sales-enablement, account-management и др.)
+agents:
+  claude-code: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: Apache-2.0
+deps:
+- нет обязательных
+security_ru: не замечено
+stars: 472
+last_update: '2026-04-03'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широко, но поверхностно и заброшено. Широкий, но многие скилы шаблонные и короткие; не обновлялся с апреля 2026.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: positive
+  summary_ru: Маркетплейс из 67 плагинов Claude Code для продаж, маркетинга, CS и RevOps. Ревью codeline.co (Florian Narr) подробно разбирает структуру и валидаторы (часть не подключена к CI); есть страница на Product Hunt и обзор 10xGTM. В issues — битые пути маркетплейса.
+  pros_ru:
+  - Большой структурированный маркетплейс GTM-плагинов
+  - Есть валидаторы, продуманный микс моделей Haiku/Sonnet
+  cons_ru:
+  - Часть валидаторов не встроена в CI
+  - Битые пути в marketplace (#101/#102)
+  sources:
+  - title: 'GTM Agents: 67 Claude Code Plugins for Sales, Marketing, and Revenue Ops'
+    url: https://www.codeline.co/thoughts/repo-review/2026/gtm-agents-claude-code-plugins-for-sales-marketing-and-revenue-ops
+    date: '2026-05-14'
+    type: blog
+  - title: '10xGTM: gtm-agents'
+    url: https://10xgtm.ai/oss/gtm-agents
+    date: null
+    type: blog
+  - title: 'Product Hunt: GTM Agents'
+    url: https://www.producthunt.com/products/gtm-agents
+    date: null
+    type: ph
+  - title: 'GitHub issue #101: broken marketplace paths'
+    url: https://github.com/gtmagents/gtm-agents/issues/101
+    date: null
+    type: issue

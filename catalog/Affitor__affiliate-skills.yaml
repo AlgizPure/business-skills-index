@@ -1,0 +1,70 @@
+repo: Affitor/affiliate-skills
+category: monetization
+also:
+- marketing
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с замкнутым циклом оптимизации.'
+use_cases_ru:
+- Поиск и сравнение партнёрских программ
+- Обзорные и сравнительные статьи
+- Сборка и деплой лендинга на GitHub Pages
+- Проверка FTC-комплаенса раскрытия
+key_skills:
+- affiliate-program-search
+- comparison-post-writer
+- affiliate-blog-builder
+- funnel-planner
+- grand-slam-offer
+- compliance-checker
+- content-decay-detector
+- github-pages-deployer
+skills_count: 55
+format: skill-md
+language: en
+install: 'npx skills add Affitor/affiliate-skills; или git clone https://github.com/Affitor/affiliate-skills.git ~/.claude/skills/affiliate-skills && ./setup; OpenClaw: clawhub install affiliate-skills'
+agents:
+  claude-code: declared
+  gemini-cli: declared
+  cursor: declared
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- API каталога openaffiliate.dev / Affitor (промо автора), локальный демон affiliate-check
+risk_flags:
+- research-скилы ходят на list.affitor.com
+security_ru: корневой скил запускает фоновый демон и ходит к внешнему API openaffiliate.dev — проверить
+stars: 837
+last_update: '2026-10-19'
+curator:
+  score: 6
+  reviewed_at: '2026-12-11'
+  verdict_ru: Широкий охват с evals, но нишевый и завязан на сервис автора. Типизированные input/output, registry.json, evals-скрипт; часть скилов шаблонная.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 45–52 скилла для партнёрского маркетинга по всей воронке (research → контент → лендинги → аналитика). Hysenlabs хвалит механизм цепочек (suggested_next) и опору на реальные источники; Show HN — 3 комментария. Скилл исследования программ опирается на базу list.affitor.com автора.
+  pros_ru:
+  - Продуманные цепочки скиллов по воронке
+  - FTC-дисклеймеры, MIT
+  cons_ru:
+  - Установка через curl bun | bash (#37)
+  - Данные по программам — из сервиса автора
+  sources:
+  - title: 'hysenlabs: Affitor affiliate-skills review'
+    url: https://hysenlabs.com/projects/affitor-affiliate-skills
+    date: null
+    type: blog
+  - title: 'Show HN: AI Skills for Affiliate Marketing'
+    url: https://news.ycombinator.com/item?id=47420553
+    date: null
+    type: hn
+  - title: 'GitHub issue #37: curl bun install | bash'
+    url: https://github.com/Affitor/affiliate-skills/issues/37
+    date: null
+    type: issue

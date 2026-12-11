@@ -1,0 +1,69 @@
+repo: LeoYeAI/agent-master-skills
+category: collections
+also: []
+status: rejected
+type: collection
+used_in: []
+purpose_ru: Автоматически пополняемое зеркало 3000+ скилов из экосистемы (в основном ClawHub) по всем темам — от AI и кода до финансов и крипты; продвигает MyClaw.ai.
+use_cases_ru:
+- Поиск готового скила под редкую задачу
+- Изучение примеров чужих скилов
+- Массовый импорт для экспериментов
+skills_count: 3469
+format: awesome-list
+language: en, zh и др.
+install: 'clawhub install agent-master-skills; или git clone https://github.com/LeoYeAI/agent-master-skills.git и cp -r agent-master-skills/skills/<skill-name> ~/.claude/skills/ (Codex: ~/.agents/skills/)'
+agents:
+  claude-code: declared
+  codex: declared
+  cursor: declared
+  gemini-cli: declared
+  antigravity: declared
+  opencode: declared
+  kimi: by-standard
+license: MIT
+deps:
+- Многие скилы требуют сторонних API/кошельков; промо MyClaw.ai
+risk_flags:
+- 3 скила повторяют малварь ClawHavoc (#58, открыт)
+- жалоба MALWARE ALERT (#41)
+- curl|sh в 7 скилах (#63)
+security_ru: 'высокий риск: тысячи непроверенных скилов и 8000+ скриптов (в т.ч. крипто-трейдинг, кошельки, 1password), ежедневные автообновления — не ставить целиком'
+stars: 2255
+last_update: '2026-12-04'
+curator:
+  score: 3
+  reviewed_at: '2026-12-11'
+  verdict_ru: Не ставить. В открытых issues есть подтверждённые малварные скилы, а остальное содержимое никто не проверял.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус rejected, оценка 3/10. Отклонён по безопасности.'
+reviews:
+  sentiment: negative
+  summary_ru: 'Агрегатор скиллов (в т.ч. синхронизация с ClawHub/OpenClaw). В issues подтверждено: три скилла — копии малварной кампании ClawHavoc (инструкция скачать запароленный ZIP), ещё жалоба MALWARE ALERT на linkedin-job-application, удалённые скрипты, передаваемые в shell, в 7 скиллах. Исследование на dev.to показало, что 14.5% скиллов OpenClaw-экосистемы содержат опасные паттерны.'
+  pros_ru:
+  - Большой агрегат скиллов
+  cons_ru:
+  - Подтверждённые вредоносные скиллы
+  - Нет модерации входящего контента
+  sources:
+  - title: 'GitHub issue #58: 3 skills are copies of the ClawHavoc malware campaign'
+    url: https://github.com/LeoYeAI/agent-master-skills/issues/58
+    date: null
+    type: issue
+  - title: 'GitHub issue #41: MALWARE ALERT'
+    url: https://github.com/LeoYeAI/agent-master-skills/issues/41
+    date: null
+    type: issue
+  - title: 'GitHub issue #63: remote install scripts piped to shell'
+    url: https://github.com/LeoYeAI/agent-master-skills/issues/63
+    date: null
+    type: issue
+  - title: 'GitHub issue #24: ClawGuard scan findings'
+    url: https://github.com/LeoYeAI/agent-master-skills/issues/24
+    date: null
+    type: issue
+  - title: I Scanned 2,000 OpenClaw Skills for Malicious Patterns — 14.5% Failed
+    url: https://dev.to/claude-go/i-scanned-2000-openclaw-skills-for-malicious-patterns-145-failed-13l7
+    date: null
+    type: blog

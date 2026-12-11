@@ -1,0 +1,53 @@
+repo: DogInfantry/claude-skill-management-consultant-B1
+category: strategy
+also: []
+status: watch
+type: community
+used_in: []
+purpose_ru: 'Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.'
+use_cases_ru:
+- Подготовка к кейс-интервью
+- Оценка размера рынка
+- Структурирование стратегической проблемы для правления
+- Due diligence при M&A
+key_skills:
+- management-consultant
+skills_count: 1
+format: mixed
+language: en
+install: /plugin marketplace add DogInfantry/claude-skill-management-consultant-B1 && /plugin install management-consultant; для Codex/Gemini/Copilot — AGENTS.md/GEMINI.md подхватываются автоматически
+agents:
+  claude-code: declared
+  claude-ai: declared
+  codex: declared
+  gemini-cli: declared
+  cursor: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: NOASSERTION
+deps:
+- нет
+security_ru: не замечено
+stars: 182
+last_update: '2026-09-21'
+curator:
+  score: 7
+  reviewed_at: '2026-12-11'
+  verdict_ru: Богатая база знаний, но один монолитный скил. Очень объёмная база знаний в references, EVALS.md; лицензия NOASSERTION (в README — Apache-2.0), содержание местами энциклопедично.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус watch, оценка 7/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Скилл «MBB-консультант»: case-interview, фреймворки, отраслевые справочники. Есть авторский пост на r/ClaudeAI (8 голосов); комментарии по сути — реклама похожего проекта. Независимых отзывов нет.'
+  pros_ru:
+  - MIT, открытые reference-файлы
+  - Подходит для подготовки к кейс-интервью
+  cons_ru:
+  - Отзывы только от автора
+  - Issues — самосозданные «вопросы сообществу»
+  sources:
+  - title: Building a Claude skill for consulting and strategy work
+    url: https://www.reddit.com/r/ClaudeAI/comments/1sex1ku/
+    date: null
+    type: reddit

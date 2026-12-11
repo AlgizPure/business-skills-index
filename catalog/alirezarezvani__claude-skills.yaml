@@ -1,0 +1,86 @@
+repo: alirezarezvani/claude-skills
+category: collections
+also:
+- strategy
+- marketing
+status: candidate
+type: collection
+used_in: []
+purpose_ru: Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, комплаенса, финансов и C-level-советников, с агентами и командами.
+use_cases_ru:
+- Виртуальный совет директоров (CEO/CFO/CISO-advisor) для разбора решений
+- Подготовка board deck и board meeting
+- 'Комплаенс: AI Act readiness, ISO 27001/SOC2-аудиты'
+- Инженерные ревью, changelog, архитектура облака
+key_skills:
+- ceo-advisor
+- cfo-advisor
+- board-deck-builder
+- chief-of-staff
+- ai-act-readiness
+- change-management
+- capacity-planner
+- ciso-advisor
+skills_count: 502
+format: marketplace
+language: en (часть pt-BR)
+install: '/plugin marketplace add alirezarezvani/claude-skills затем /plugin install engineering-skills@claude-code-skills; для других агентов: npx skills add alirezarezvani/claude-skills'
+agents:
+  claude-code: declared
+  codex: declared
+  gemini-cli: declared
+  cursor: declared
+  opencode: declared
+  antigravity: declared
+  kimi: by-standard
+  claude-ai: by-standard
+license: MIT
+deps:
+- ~960 Python/JS-скриптов (в основном stdlib), часть скилов под внешние сервисы (BrowserStack, AWS/Azure); промо getskillcheck.com
+risk_flags:
+- скилы могут выдумывать отзывы и кейсы (#1207/#1208)
+security_ru: явных curl|bash не найдено в выборке; большой объём скриптов — проверять выборочно перед запуском
+stars: 31166
+last_update: '2026-12-05'
+curator:
+  score: 8
+  reviewed_at: '2026-12-11'
+  verdict_ru: Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
+  evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
+  history:
+  - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+reviews:
+  sentiment: mixed
+  summary_ru: 'Огромная библиотека (сотни скиллов для маркетинга, C-level, PM, compliance и т.д.). SkillCritic: «широко, но неглубоко», много пересечений, установщик curl|sh и zip-бинарники. В issues — скиллы, которые выдумывают отзывы/кейсы, и поломки на Windows.'
+  pros_ru:
+  - Огромный охват ролей
+  - Активные обновления, плагины для разных агентов
+  cons_ru:
+  - Качество неравномерное, много дублирования
+  - Скиллы могут фабриковать отзывы и утверждения (#1207/#1208)
+  - 'Windows: symlink-и ломают пути скриптов (#1196)'
+  sources:
+  - title: 'SkillCritic: alirezarezvani/claude-skills — with caveats'
+    url: https://skillcritic.com/skills/alirezarezvani/claude-skills/
+    date: null
+    type: catalog
+  - title: 'Reddit: alirezarezvani/claude-skills — comprehensive collection'
+    url: https://www.reddit.com/r/ClaudeAI/comments/1oc692f/
+    date: null
+    type: reddit
+  - title: 'HN: claude-skills'
+    url: https://news.ycombinator.com/item?id=47321892
+    date: null
+    type: hn
+  - title: 'GitHub issue #1207: skills fabricate testimonials'
+    url: https://github.com/alirezarezvani/claude-skills/issues/1207
+    date: null
+    type: issue
+  - title: 'GitHub issue #1196: Windows symlinks break script paths'
+    url: https://github.com/alirezarezvani/claude-skills/issues/1196
+    date: null
+    type: issue
+  - title: 'GitHub issue #1001: AI Skill Shield scan report'
+    url: https://github.com/alirezarezvani/claude-skills/issues/1001
+    date: null
+    type: issue
