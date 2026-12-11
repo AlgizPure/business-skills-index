@@ -397,6 +397,7 @@
       var r = document.documentElement;
       var next = r.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       r.setAttribute('data-theme', next);
+      try { localStorage.setItem('bsi-theme', next); } catch (e) {}
       this.setAttribute('aria-label', next === 'dark' ? 'Включить светлую тему' : 'Включить тёмную тему');
     });
     window.addEventListener('hashchange', function () { S = readHash(); render(); });

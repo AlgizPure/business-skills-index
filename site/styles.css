@@ -68,7 +68,9 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--space-16); }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--space-16); background: var(--bg); color: var(--ink); color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; }
+main, section, footer, .toolbar, .list, #list { background-color: var(--bg); }
 body {
   margin: 0; background: var(--bg); color: var(--ink);
   font: 400 var(--text-sm)/1.5 var(--font-body);

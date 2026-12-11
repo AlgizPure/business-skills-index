@@ -6,9 +6,12 @@
 <title>Библиотека бизнес-скилов — каталог и рейтинг</title>
 <meta name="description" content="Публичный каталог и рейтинг бизнес-скилов для AI-агентов: Claude Code, Codex, Antigravity, Kimi. Обновляется еженедельно.">
 <meta name="color-scheme" content="light dark">
+<meta name="darkreader-lock">
 <script>
   (function () {
-    var t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var t = null;
+    try { t = localStorage.getItem('bsi-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.setAttribute('data-theme', t);
   })();
 </script>
