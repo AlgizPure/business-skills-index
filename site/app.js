@@ -147,7 +147,7 @@
       '<span class="rank num">' + place + '</span>' +
       '<span class="tiercell"><span class="tier tier--' + esc(it.tier) + '" title="Тир ' + esc(it.tier) + '">' + esc(it.tier) + '</span></span>' +
       '<span class="score">' + fmtScore(it.score) + '<small>кур. ' + esc(it.curator != null ? it.curator : '—') + '</small></span>' +
-      '<span class="main-cell"><span class="repo"><span class="owner">' + esc(parts[0]) + '/</span>' + esc(parts.slice(1).join('/')) + '</span>' +
+      '<span class="main-cell"><span class="repo"><span class="owner">' + esc(parts[0]) + '/</span><wbr>' + esc(parts.slice(1).join('/')) + '</span>' +
       '<span class="purpose">' + esc(it.purpose_ru || 'Описание пока не заполнено.') + '</span>' +
       '<span class="meta">' + meta + '</span></span>' +
       '<span class="cell-num">' + fmtStars(it.stars) + '</span>' +
@@ -219,7 +219,7 @@
     h += '<dl class="kpis">' +
       '<div><dt>Балл</dt><dd>' + fmtScore(it.score) + '<small> /100</small></dd></div>' +
       '<div><dt>Куратор</dt><dd>' + esc(it.curator != null ? it.curator : '—') + '<small> /10</small></dd></div>' +
-      '<div><dt>Практика' + (fb ? ' · ' + fb + ' отз.' : ' · нет отзывов') + '</dt><dd>' + (it.field != null ? fmtScore(it.field) : '—') + '<small> /10</small></dd></div>' +
+      '<div><dt>Практика' + (fb ? ' · ' + fb + ' отз.' : ' · нет отзывов') + '</dt><dd>' + (fb && it.field != null ? fmtScore(it.field) : '—') + '<small> /10</small></dd></div>' +
       '<div><dt>Звёзды</dt><dd>' + fmtInt(it.stars) + '</dd></div></dl>';
 
     h += sec('Назначение', '<p>' + esc(it.purpose_ru || 'Не заполнено.') + '</p>' +
