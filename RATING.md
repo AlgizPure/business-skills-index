@@ -1,6 +1,6 @@
 # Полный рейтинг бизнес-скилов
 
-Обновлено: 2026-12-11. Всего: 74. Методика — [METHODOLOGY.md](METHODOLOGY.md). Таблица с поиском и сортировкой: [data/rating.csv](data/rating.csv).
+Обновлено: 2026-12-12. Всего: 74. Методика — [METHODOLOGY.md](METHODOLOGY.md). Таблица с поиском и сортировкой: [data/rating.csv](data/rating.csv).
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Категория | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|---|
@@ -52,10 +52,10 @@
 | 46 | [zubair-trabzada/geo-seo-claude](cards/zubair-trabzada__geo-seo-claude.md) | **B** | 64.0 | 6 | — | — | Кандидат | SEO и AI-поиск (GEO) | GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры,… |
 | 47 | [gooseworks-ai/goose-skills](cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Продажи, outbound, GTM | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
 | 48 | [borghei/Claude-Skills](cards/borghei__Claude-Skills.md) | **B** | 64.0 | 7 | — | — | Наблюдаем | Сборники и каталоги | 411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг,… |
-| 49 | [nexscope-ai/Amazon-Skills](cards/nexscope-ai__Amazon-Skills.md) | **B** | 63.5 | 6 | — | — | Кандидат | E-commerce и маркетплейсы | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
-| 50 | [OpenClaudia/openclaudia-skills](cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | Маркетинг и контент | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
-| 51 | [ComposioHQ/awesome-claude-skills](cards/ComposioHQ__awesome-claude-skills.md) | **B** | 62.0 | 6 | — | — | Наблюдаем | Сборники и каталоги | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
-| 52 | [Firmable/firmable-mcp-gtm-skills](cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | Продажи, outbound, GTM | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
+| 49 | [OpenClaudia/openclaudia-skills](cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | Маркетинг и контент | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
+| 50 | [ComposioHQ/awesome-claude-skills](cards/ComposioHQ__awesome-claude-skills.md) | **B** | 62.0 | 6 | — | — | Наблюдаем | Сборники и каталоги | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
+| 51 | [Firmable/firmable-mcp-gtm-skills](cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | Продажи, outbound, GTM | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
+| 52 | [nexscope-ai/Amazon-Skills](cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.5 | 6 | — | — | Кандидат | E-commerce и маркетплейсы | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
 | 53 | [Affitor/affiliate-skills](cards/Affitor__affiliate-skills.md) | **B** | 60.3 | 6 | — | — | Кандидат | Заработок и запуск продукта | ~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с за… |
 | 54 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](cards/Ryze-AI-Adgent__open-seo-mcp-claude-skills.md) | **B** | 60.0 | 5 | — | — | Наблюдаем | SEO и AI-поиск (GEO) | 8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4… |
 | 55 | [TheCraigHewitt/skills](cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | Продажи, outbound, GTM | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "groups": {
   "analysis": "Анализ бизнеса",
   "running": "Ведение бизнеса",
@@ -4661,98 +4661,6 @@
    "feedback": []
   },
   {
-   "repo": "nexscope-ai/Amazon-Skills",
-   "id": "nexscope-ai__Amazon-Skills",
-   "category": "ecommerce",
-   "status": "candidate",
-   "score": 63.5,
-   "tier": "B",
-   "curator": 6,
-   "field": 6.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 948,
-   "pushed_at": "2026-11-11",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 52,
-   "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
-   "rank": 49,
-   "also": [],
-   "type": "vendor",
-   "tags": [],
-   "use_cases_ru": [
-    "Аудит и оптимизация листинга",
-    "Подбор ключевых слов и backend-keywords",
-    "Расчёт FBA-юнит-экономики",
-    "Стратегия рекламы Amazon PPC"
-   ],
-   "key_skills": [
-    "amazon-keyword-research",
-    "amazon-listing-optimization",
-    "amazon-a-plus-content",
-    "amazon-fba-calculator",
-    "amazon-advertising-strategy",
-    "amazon-buy-box",
-    "amazon-competitor-analysis",
-    "amazon-inventory-management"
-   ],
-   "install": "npx skills add nexscope-ai/Amazon-Skills -g (или --skill <name> -g)",
-   "agents": {
-    "claude-code": "declared",
-    "cursor": "declared",
-    "codex": "declared",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "Промо Nexscope MCP/API для данных"
-   ],
-   "risk_flags": [
-    "парсинг Amazon: риск нарушения ToS"
-   ],
-   "security_ru": "не замечено",
-   "format": "skill-md",
-   "language": "en",
-   "verdict_ru": "Полезный нишевый справочник без данных. Аккуратные однотипные скилы, без тестов; ценность ограничена без живых данных.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. "
-   ],
-   "reviews": {
-    "sentiment": "mixed",
-    "summary_ru": "53 скилла для продавцов Amazon (ключевые слова, конкуренты, аудит листингов, FBA-калькуляторы). Hysenlabs: самые конкретные — калькуляторы, но таблицы комиссий и пошлин не версионируются и устаревают. SkillCritic: промпты без данных, парсит страницы Amazon, продвигает платный продукт вендора.",
-    "pros_ru": [
-     "Полезные калькуляторы FBA/пошлин"
-    ],
-    "cons_ru": [
-     "Тарифы без даты актуальности",
-     "Парсинг страниц Amazon",
-     "Промо платного Nexscope"
-    ],
-    "sources": [
-     {
-      "title": "hysenlabs: Amazon Skills Review",
-      "url": "https://hysenlabs.com/projects/nexscope-ai-amazon-skills",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "SkillCritic: nexscope-ai/Amazon-Skills — with caveats",
-      "url": "https://skillcritic.com/skills/nexscope-ai/Amazon-Skills/",
-      "date": null,
-      "type": "catalog"
-     }
-    ]
-   },
-   "release": null,
-   "feedback": []
-  },
-  {
    "repo": "OpenClaudia/openclaudia-skills",
    "id": "OpenClaudia__openclaudia-skills",
    "category": "marketing",
@@ -4773,7 +4681,7 @@
    "agents_ok": [],
    "skills_count": 78,
    "purpose_ru": "78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).",
-   "rank": 50,
+   "rank": 49,
    "also": [
     "seo"
    ],
@@ -4872,7 +4780,7 @@
    "agents_ok": [],
    "skills_count": 864,
    "purpose_ru": "Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.",
-   "rank": 51,
+   "rank": 50,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -4971,7 +4879,7 @@
    "agents_ok": [],
    "skills_count": 22,
    "purpose_ru": "22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike, гигиена CRM, оценка TAM.",
-   "rank": 52,
+   "rank": 51,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5034,6 +4942,98 @@
       "url": "https://developer.firmable.ai/products/mcp",
       "date": null,
       "type": "blog"
+     }
+    ]
+   },
+   "release": null,
+   "feedback": []
+  },
+  {
+   "repo": "nexscope-ai/Amazon-Skills",
+   "id": "nexscope-ai__Amazon-Skills",
+   "category": "ecommerce",
+   "status": "candidate",
+   "score": 60.5,
+   "tier": "B",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 948,
+   "pushed_at": "2026-11-11",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 52,
+   "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
+   "rank": 52,
+   "also": [],
+   "type": "vendor",
+   "tags": [],
+   "use_cases_ru": [
+    "Аудит и оптимизация листинга",
+    "Подбор ключевых слов и backend-keywords",
+    "Расчёт FBA-юнит-экономики",
+    "Стратегия рекламы Amazon PPC"
+   ],
+   "key_skills": [
+    "amazon-keyword-research",
+    "amazon-listing-optimization",
+    "amazon-a-plus-content",
+    "amazon-fba-calculator",
+    "amazon-advertising-strategy",
+    "amazon-buy-box",
+    "amazon-competitor-analysis",
+    "amazon-inventory-management"
+   ],
+   "install": "npx skills add nexscope-ai/Amazon-Skills -g (или --skill <name> -g)",
+   "agents": {
+    "claude-code": "declared",
+    "cursor": "declared",
+    "codex": "declared",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "Промо Nexscope MCP/API для данных"
+   ],
+   "risk_flags": [
+    "парсинг Amazon: риск нарушения ToS"
+   ],
+   "security_ru": "не замечено",
+   "format": "skill-md",
+   "language": "en",
+   "verdict_ru": "Полезный нишевый справочник без данных. Аккуратные однотипные скилы, без тестов; ценность ограничена без живых данных.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. "
+   ],
+   "reviews": {
+    "sentiment": "mixed",
+    "summary_ru": "53 скилла для продавцов Amazon (ключевые слова, конкуренты, аудит листингов, FBA-калькуляторы). Hysenlabs: самые конкретные — калькуляторы, но таблицы комиссий и пошлин не версионируются и устаревают. SkillCritic: промпты без данных, парсит страницы Amazon, продвигает платный продукт вендора.",
+    "pros_ru": [
+     "Полезные калькуляторы FBA/пошлин"
+    ],
+    "cons_ru": [
+     "Тарифы без даты актуальности",
+     "Парсинг страниц Amazon",
+     "Промо платного Nexscope"
+    ],
+    "sources": [
+     {
+      "title": "hysenlabs: Amazon Skills Review",
+      "url": "https://hysenlabs.com/projects/nexscope-ai-amazon-skills",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "SkillCritic: nexscope-ai/Amazon-Skills — with caveats",
+      "url": "https://skillcritic.com/skills/nexscope-ai/Amazon-Skills/",
+      "date": null,
+      "type": "catalog"
      }
     ]
    },

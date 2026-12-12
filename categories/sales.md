@@ -1,6 +1,6 @@
 # Продажи, outbound, GTM
 
-Раздел: Рост и заработок. Позиций: 16. Обновлено: 2026-12-11.
+Раздел: Рост и заработок. Позиций: 16. Обновлено: 2026-12-12.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
@@ -13,7 +13,7 @@
 | 42 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
 | 44 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
 | 47 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
-| 52 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
+| 51 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
 | 55 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
 | 60 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
 | 62 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |

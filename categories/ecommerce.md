@@ -1,11 +1,11 @@
 # E-commerce и маркетплейсы
 
-Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-11.
+Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-12.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 29 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
-| 49 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 63.5 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
+| 52 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.5 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
 | 58 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.3 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
 
 ## Кратко по каждому
@@ -21,7 +21,7 @@
 
 Вердикт куратора: Лучший ASO-набор, но завязан на Appeeky. Хорошо структурирован, есть роутер aso-router и reference-документация; данные — через платный API.
 
-### [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) — B 63.5
+### [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) — B 60.5
 
 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.
 

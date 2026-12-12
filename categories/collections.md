@@ -1,6 +1,6 @@
 # Сборники и каталоги
 
-Раздел: Прочее. Позиций: 10. Обновлено: 2026-12-11.
+Раздел: Прочее. Позиций: 10. Обновлено: 2026-12-12.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
@@ -10,7 +10,7 @@
 | 26 | [openai/plugins](../cards/openai__plugins.md) | **A** | 72.6 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
 | 42 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
 | 48 | [borghei/Claude-Skills](../cards/borghei__Claude-Skills.md) | **B** | 64.0 | 7 | — | — | Наблюдаем | 411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг,… |
-| 51 | [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) | **B** | 62.0 | 6 | — | — | Наблюдаем | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
+| 50 | [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) | **B** | 62.0 | 6 | — | — | Наблюдаем | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
 | 68 | [w95/awesome-claude-corporate-skills](../cards/w95__awesome-claude-corporate-skills.md) | **D** | 43.9 | 5 | — | — | Наблюдаем | Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, за… |
 | 72 | [openai/skills](../cards/openai__skills.md) | **D** | 40 | 4 | — | — | Отклонён | Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безоп… |
 | 73 | [LeoYeAI/agent-master-skills](../cards/LeoYeAI__agent-master-skills.md) | **D** | 37.7 | 3 | — | — | Отклонён | Автоматически пополняемое зеркало 3000+ скилов из экосистемы (в основном ClawHub) по всем темам — от AI и код… |

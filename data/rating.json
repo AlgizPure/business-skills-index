@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "rows": [
   {
    "repo": "coreyhaines31/marketingskills",
@@ -1106,29 +1106,6 @@
    "rank": 48
   },
   {
-   "repo": "nexscope-ai/Amazon-Skills",
-   "id": "nexscope-ai__Amazon-Skills",
-   "category": "ecommerce",
-   "status": "candidate",
-   "score": 63.5,
-   "tier": "B",
-   "curator": 6,
-   "field": 6.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 948,
-   "pushed_at": "2026-11-11",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 52,
-   "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
-   "rank": 49
-  },
-  {
    "repo": "OpenClaudia/openclaudia-skills",
    "id": "OpenClaudia__openclaudia-skills",
    "category": "marketing",
@@ -1149,7 +1126,7 @@
    "agents_ok": [],
    "skills_count": 78,
    "purpose_ru": "78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).",
-   "rank": 50
+   "rank": 49
   },
   {
    "repo": "ComposioHQ/awesome-claude-skills",
@@ -1172,7 +1149,7 @@
    "agents_ok": [],
    "skills_count": 864,
    "purpose_ru": "Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.",
-   "rank": 51
+   "rank": 50
   },
   {
    "repo": "Firmable/firmable-mcp-gtm-skills",
@@ -1195,6 +1172,29 @@
    "agents_ok": [],
    "skills_count": 22,
    "purpose_ru": "22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike, гигиена CRM, оценка TAM.",
+   "rank": 51
+  },
+  {
+   "repo": "nexscope-ai/Amazon-Skills",
+   "id": "nexscope-ai__Amazon-Skills",
+   "category": "ecommerce",
+   "status": "candidate",
+   "score": 60.5,
+   "tier": "B",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 948,
+   "pushed_at": "2026-11-11",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 52,
+   "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
    "rank": 52
   },
   {
