@@ -1,15 +1,15 @@
 # Финансы, учёт, налоги
 
-Раздел: Ведение бизнеса. Позиций: 6. Обновлено: 2026-12-12.
+Раздел: Ведение бизнеса. Позиций: 6. Обновлено: 2026-12-14.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 2 | [anthropics/financial-services](../cards/anthropics__financial-services.md) | **S** | 92.8 | 9 | — | — | Кандидат | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
-| 14 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
-| 18 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.7 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
+| 13 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
+| 17 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.8 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
 | 34 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
-| 67 | [openaccountant/skills](../cards/openaccountant__skills.md) | **C** | 45.7 | 5 | — | — | Кандидат | 44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, run… |
+| 67 | [openaccountant/skills](../cards/openaccountant__skills.md) | **C** | 45.8 | 5 | — | — | Кандидат | 44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, run… |
 
 ## Кратко по каждому
 
@@ -46,7 +46,7 @@
 
 Вердикт куратора: Глубокий финпакет с trigger-evals. Хорошая доменная структура, trigger-evals и evals.json; ориентирован на регулирование США.
 
-### [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) — A 76.7
+### [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) — A 76.8
 
 Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лицензированными бухгалтерами, плюс калькуляторы и MCP-сервер.
 
@@ -68,7 +68,7 @@
 
 Вердикт куратора: Сквозной fundraising-воркфлоу с тестами. Тесты с фикстурами, общее состояние в seed/; продуманная этика рассылок.
 
-### [openaccountant/skills](../cards/openaccountant__skills.md) — C 45.7
+### [openaccountant/skills](../cards/openaccountant__skills.md) — C 45.8
 
 44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, runway, долги, чистая стоимость активов.
 

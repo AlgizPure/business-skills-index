@@ -1,14 +1,14 @@
 # Операции и управление
 
-Раздел: Ведение бизнеса. Позиций: 8. Обновлено: 2026-12-12.
+Раздел: Ведение бизнеса. Позиций: 8. Обновлено: 2026-12-14.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
-| 21 | [bradfeld/ceos](../cards/bradfeld__ceos.md) | **A** | 75.1 | 8 | — | — | Кандидат | Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, Pe… |
-| 26 | [openai/plugins](../cards/openai__plugins.md) | **A** | 72.6 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
-| 44 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
-| 59 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
+| 25 | [openai/plugins](../cards/openai__plugins.md) | **A** | 72.6 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
+| 29 | [bradfeld/ceos](../cards/bradfeld__ceos.md) | **A** | 70.6 | 8 | — | — | Кандидат | Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, Pe… |
+| 43 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
+| 58 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
 | 63 | [shawnpang/startup-founder-skills](../cards/shawnpang__startup-founder-skills.md) | **C** | 54.1 | 6 | — | — | Кандидат | 50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и р… |
 | 68 | [w95/awesome-claude-corporate-skills](../cards/w95__awesome-claude-corporate-skills.md) | **D** | 43.9 | 5 | — | — | Наблюдаем | Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, за… |
 | 70 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
@@ -26,7 +26,13 @@
 
 Вердикт куратора: Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.
 
-### [bradfeld/ceos](../cards/bradfeld__ceos.md) — A 75.1
+### [openai/plugins](../cards/openai__plugins.md) — A 72.6
+
+Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.
+
+Вердикт куратора: Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.
+
+### [bradfeld/ceos](../cards/bradfeld__ceos.md) — A 70.6
 
 Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, People Analyzer с данными в markdown.
 
@@ -36,12 +42,6 @@
 - Ведение оргструктуры Accountability Chart
 
 Вердикт куратора: Ведение бизнеса по EOS: ритмы, Rocks, L10-встречи. Подходит для управления сетью клиник.
-
-### [openai/plugins](../cards/openai__plugins.md) — A 72.6
-
-Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.
-
-Вердикт куратора: Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.
 
 ### [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) — B 64.7
 

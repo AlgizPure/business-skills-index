@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-14",
  "groups": {
   "analysis": "Анализ бизнеса",
   "running": "Ведение бизнеса",
@@ -107,7 +107,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 65695,
+   "stars": 66188,
    "pushed_at": "2026-12-11",
    "license": "MIT",
    "used_in": [],
@@ -226,7 +226,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 41787,
+   "stars": 41849,
    "pushed_at": "2026-11-30",
    "license": "Apache-2.0",
    "used_in": [],
@@ -331,8 +331,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 37868,
-   "pushed_at": "2026-12-10",
+   "stars": 38040,
+   "pushed_at": "2026-12-11",
    "license": "Apache-2.0",
    "used_in": [],
    "agents_ok": [],
@@ -453,7 +453,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 206897,
+   "stars": 207853,
    "pushed_at": "2026-12-04",
    "license": "none",
    "used_in": [],
@@ -544,7 +544,7 @@
    "id": "tradermonty__claude-trading-skills",
    "category": "investing",
    "status": "candidate",
-   "score": 83.8,
+   "score": 83.9,
    "tier": "S",
    "curator": 8,
    "field": 8.0,
@@ -553,8 +553,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 10574,
-   "pushed_at": "2026-12-11",
+   "stars": 10929,
+   "pushed_at": "2026-12-14",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
@@ -645,7 +645,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 8331,
+   "stars": 8363,
    "pushed_at": "2026-12-11",
    "license": "NOASSERTION",
    "used_in": [],
@@ -755,7 +755,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 31166,
+   "stars": 31259,
    "pushed_at": "2026-12-05",
    "license": "MIT",
    "used_in": [],
@@ -869,7 +869,7 @@
    "id": "wondelai__skills",
    "category": "strategy",
    "status": "candidate",
-   "score": 82.2,
+   "score": 82.3,
    "tier": "S",
    "curator": 8,
    "field": 8.0,
@@ -878,7 +878,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 3316,
+   "stars": 3428,
    "pushed_at": "2026-11-30",
    "license": "MIT",
    "used_in": [],
@@ -973,8 +973,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 11697,
-   "pushed_at": "2026-12-02",
+   "stars": 11760,
+   "pushed_at": "2026-12-13",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
@@ -1082,7 +1082,7 @@
    "id": "boringmarketer__boring-marketing-skills",
    "category": "marketing",
    "status": "candidate",
-   "score": 80.6,
+   "score": 80.7,
    "tier": "S",
    "curator": 8,
    "field": 8.0,
@@ -1091,7 +1091,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1034,
+   "stars": 1058,
    "pushed_at": "2026-11-17",
    "license": "MIT",
    "used_in": [],
@@ -1163,7 +1163,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1015,
+   "stars": 1038,
    "pushed_at": "2026-12-10",
    "license": "MIT",
    "used_in": [],
@@ -1254,92 +1254,6 @@
    "feedback": []
   },
   {
-   "repo": "CosmoBlk/email-marketing-bible",
-   "id": "CosmoBlk__email-marketing-bible",
-   "category": "marketing",
-   "status": "candidate",
-   "score": 79.3,
-   "tier": "A",
-   "curator": 8,
-   "field": 8.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 394,
-   "pushed_at": "2026-11-12",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 2,
-   "purpose_ru": "Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и отправка писем с жёсткими гейтами безопасности отправки.",
-   "rank": 12,
-   "also": [],
-   "type": "community",
-   "tags": [],
-   "use_cases_ru": [
-    "Welcome-серия и abandoned cart для e-commerce",
-    "Аудит доставляемости и сегментации",
-    "Работа с Klaviyo/Mailchimp/Brevo",
-    "Безопасная отправка кампании с подтверждением"
-   ],
-   "key_skills": [
-    "email-marketing-bible"
-   ],
-   "install": "ZIP из релиза → загрузить в Claude; или /plugin marketplace add CosmoBlk/email-marketing-bible && /plugin install email-marketing-bible@email-marketing-bible; для Codex/Cursor/Gemini: npx skills add CosmoBlk/email-marketing-bible",
-   "agents": {
-    "claude-code": "declared",
-    "claude-ai": "declared",
-    "cowork": "declared",
-    "codex": "declared",
-    "cursor": "declared",
-    "gemini-cli": "declared",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "Опционально ESP (Klaviyo, Mailchimp, Brevo, Kit); раскрыт конфликт интересов с Nitrosend"
-   ],
-   "risk_flags": [],
-   "security_ru": "не замечено; отправка более чем 1 адресату только после «send it»",
-   "format": "claude-plugin",
-   "language": "en",
-   "verdict_ru": "Экспертный и безопасный email-скил. Один глубокий скил с 16 references, версии и changelog; тестов нет.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. "
-   ],
-   "reviews": {
-    "sentiment": "mixed",
-    "summary_ru": "Скилл-база знаний по email-маркетингу (908 источников) от основателя SmartrMail. Авторский пост на r/ClaudeAI и HN; независимых отзывов практически нет. Цель — убрать выдуманные бенчмарки в ответах Claude.",
-    "pros_ru": [
-     "Опора на источники, а не на догадки модели",
-     "Опытный автор (SmartrMail, 28K клиентов)"
-    ],
-    "cons_ru": [
-     "Мало отзывов",
-     "Это база знаний, а не автоматизация"
-    ],
-    "sources": [
-     {
-      "title": "Claude Code skill for email marketing (free, open source)",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ractvz/",
-      "date": null,
-      "type": "reddit"
-     },
-     {
-      "title": "HN: email-marketing-bible",
-      "url": "https://news.ycombinator.com/item?id=47096335",
-      "date": null,
-      "type": "hn"
-     }
-    ]
-   },
-   "release": "v2.8.4",
-   "feedback": []
-  },
-  {
    "repo": "AIDevGTM/gtm-cofounder",
    "id": "AIDevGTM__gtm-cofounder",
    "category": "sales",
@@ -1353,14 +1267,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 351,
+   "stars": 352,
    "pushed_at": "2026-12-07",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 20,
    "purpose_ru": "20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня пользователей, запуск, ценообразование, founder-led sales.",
-   "rank": 13,
+   "rank": 12,
    "also": [
     "marketing"
    ],
@@ -1452,14 +1366,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 292,
+   "stars": 299,
    "pushed_at": "2026-11-26",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 91,
    "purpose_ru": "91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML, реклама, records), advisory-практика, трейдинг и операции.",
-   "rank": 14,
+   "rank": 13,
    "also": [
     "investing"
    ],
@@ -1548,14 +1462,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 38000,
-   "pushed_at": "2026-12-07",
+   "stars": 38070,
+   "pushed_at": "2026-12-13",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 0,
    "purpose_ru": "Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей установки для разных агентов.",
-   "rank": 15,
+   "rank": 14,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -1623,14 +1537,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 241,
+   "stars": 247,
    "pushed_at": "2026-12-10",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 57,
    "purpose_ru": "57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO и AEO/GEO.",
-   "rank": 16,
+   "rank": 15,
    "also": [
     "ads",
     "seo"
@@ -1724,14 +1638,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 157,
+   "stars": 159,
    "pushed_at": "2026-12-09",
    "license": "Apache-2.0",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 14,
    "purpose_ru": "14 пакетов (~90 саб-скилов) для коммерческой недвижимости: андеррайтинг, due diligence, финансирование, брокеридж, юридика, закрытие сделок, asset management и кредитный анализ.",
-   "rank": 17,
+   "rank": 16,
    "also": [],
    "type": "community",
    "tags": [],
@@ -1811,7 +1725,7 @@
    "id": "openaccountants__openaccountants",
    "category": "finance",
    "status": "candidate",
-   "score": 76.7,
+   "score": 76.8,
    "tier": "A",
    "curator": 8,
    "field": 8.0,
@@ -1820,14 +1734,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 549,
-   "pushed_at": "2026-12-11",
+   "stars": 559,
+   "pushed_at": "2026-12-13",
    "license": "AGPL-3.0",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 2619,
    "purpose_ru": "Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лицензированными бухгалтерами, плюс калькуляторы и MCP-сервер.",
-   "rank": 18,
+   "rank": 17,
    "also": [
     "legal"
    ],
@@ -1921,6 +1835,92 @@
    "feedback": []
   },
   {
+   "repo": "CosmoBlk/email-marketing-bible",
+   "id": "CosmoBlk__email-marketing-bible",
+   "category": "marketing",
+   "status": "candidate",
+   "score": 76.3,
+   "tier": "A",
+   "curator": 8,
+   "field": 8.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 397,
+   "pushed_at": "2026-11-12",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 2,
+   "purpose_ru": "Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и отправка писем с жёсткими гейтами безопасности отправки.",
+   "rank": 18,
+   "also": [],
+   "type": "community",
+   "tags": [],
+   "use_cases_ru": [
+    "Welcome-серия и abandoned cart для e-commerce",
+    "Аудит доставляемости и сегментации",
+    "Работа с Klaviyo/Mailchimp/Brevo",
+    "Безопасная отправка кампании с подтверждением"
+   ],
+   "key_skills": [
+    "email-marketing-bible"
+   ],
+   "install": "ZIP из релиза → загрузить в Claude; или /plugin marketplace add CosmoBlk/email-marketing-bible && /plugin install email-marketing-bible@email-marketing-bible; для Codex/Cursor/Gemini: npx skills add CosmoBlk/email-marketing-bible",
+   "agents": {
+    "claude-code": "declared",
+    "claude-ai": "declared",
+    "cowork": "declared",
+    "codex": "declared",
+    "cursor": "declared",
+    "gemini-cli": "declared",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "Опционально ESP (Klaviyo, Mailchimp, Brevo, Kit); раскрыт конфликт интересов с Nitrosend"
+   ],
+   "risk_flags": [],
+   "security_ru": "не замечено; отправка более чем 1 адресату только после «send it»",
+   "format": "claude-plugin",
+   "language": "en",
+   "verdict_ru": "Экспертный и безопасный email-скил. Один глубокий скил с 16 references, версии и changelog; тестов нет.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. "
+   ],
+   "reviews": {
+    "sentiment": "mixed",
+    "summary_ru": "Скилл-база знаний по email-маркетингу (908 источников) от основателя SmartrMail. Авторский пост на r/ClaudeAI и HN; независимых отзывов практически нет. Цель — убрать выдуманные бенчмарки в ответах Claude.",
+    "pros_ru": [
+     "Опора на источники, а не на догадки модели",
+     "Опытный автор (SmartrMail, 28K клиентов)"
+    ],
+    "cons_ru": [
+     "Мало отзывов",
+     "Это база знаний, а не автоматизация"
+    ],
+    "sources": [
+     {
+      "title": "Claude Code skill for email marketing (free, open source)",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ractvz/",
+      "date": null,
+      "type": "reddit"
+     },
+     {
+      "title": "HN: email-marketing-bible",
+      "url": "https://news.ycombinator.com/item?id=47096335",
+      "date": null,
+      "type": "hn"
+     }
+    ]
+   },
+   "release": "v2.8.4",
+   "feedback": []
+  },
+  {
    "repo": "smixs/humanizer-ru",
    "id": "smixs__humanizer-ru",
    "category": "documents",
@@ -1934,7 +1934,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 242,
+   "stars": 245,
    "pushed_at": "2026-09-23",
    "license": "MIT",
    "used_in": [],
@@ -2018,7 +2018,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 184,
+   "stars": 185,
    "pushed_at": "2026-10-16",
    "license": "GPL-3.0",
    "used_in": [],
@@ -2087,190 +2087,6 @@
    "feedback": []
   },
   {
-   "repo": "bradfeld/ceos",
-   "id": "bradfeld__ceos",
-   "category": "operations",
-   "status": "candidate",
-   "score": 75.1,
-   "tier": "A",
-   "curator": 8,
-   "field": 8.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 172,
-   "pushed_at": "2026-09-13",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 23,
-   "purpose_ru": "Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, People Analyzer с данными в markdown.",
-   "rank": 21,
-   "also": [],
-   "type": "community",
-   "tags": [],
-   "use_cases_ru": [
-    "Проведение еженедельных L10-встреч руководства",
-    "Квартальное планирование Rocks и скоркарда",
-    "Оценка сотрудников People Analyzer",
-    "Ведение оргструктуры Accountability Chart"
-   ],
-   "key_skills": [
-    "ceos-l10",
-    "ceos-rocks",
-    "ceos-scorecard",
-    "ceos-vto",
-    "ceos-ids",
-    "ceos-quarterly-planning",
-    "ceos-people",
-    "ceos-accountability"
-   ],
-   "install": "git clone https://github.com/bradfeld/ceos.git && cd ceos && ./setup.sh (ставит скилы и инициализирует данные компании)",
-   "agents": {
-    "claude-code": "declared",
-    "codex": "by-standard",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "Нет внешних API; bash setup.sh"
-   ],
-   "risk_flags": [],
-   "security_ru": "не замечено",
-   "format": "skill-md",
-   "language": "en",
-   "verdict_ru": "Ведение бизнеса по EOS: ритмы, Rocks, L10-встречи. Подходит для управления сетью клиник.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. "
-   ],
-   "reviews": {
-    "sentiment": "positive",
-    "summary_ru": "Скиллы для ведения бизнеса по EOS (Entrepreneurial Operating System: L10, rocks, scorecard) от венчурного инвестора Брэда Фелда. Автор описал применение в блоге; в issues — реальная обратная связь по L10-встречам и отзыв «Genuinely impressed».",
-    "pros_ru": [
-     "Известный автор, реальная практика EOS",
-     "Положительные отзывы пользователей в issues"
-    ],
-    "cons_ru": [
-     "Узкая ниша — компании на EOS"
-    ],
-    "sources": [
-     {
-      "title": "Feld: Streamline workflow with CEOS — Claude meets EOS",
-      "url": "https://feld.com/archives/2026/02/streamline-workflow-with-ceos-claude-meets-eos/",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "GitHub issue #8: Genuinely impressed",
-      "url": "https://github.com/bradfeld/ceos/issues/8",
-      "date": null,
-      "type": "issue"
-     },
-     {
-      "title": "GitHub issue #1: real L10 use feedback",
-      "url": "https://github.com/bradfeld/ceos/issues/1",
-      "date": null,
-      "type": "issue"
-     }
-    ]
-   },
-   "release": "v1.0.1",
-   "feedback": []
-  },
-  {
-   "repo": "Jakeschincariol/instagram-agent-skill",
-   "id": "Jakeschincariol__instagram-agent-skill",
-   "category": "social",
-   "status": "candidate",
-   "score": 74.1,
-   "tier": "A",
-   "curator": 7,
-   "field": 7.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 12950,
-   "pushed_at": "2026-09-13",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 13,
-   "purpose_ru": "13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.",
-   "rank": 22,
-   "also": [],
-   "type": "community",
-   "tags": [],
-   "use_cases_ru": [
-    "Сценарии Reels и карусели для бренда",
-    "Недельный контент-план",
-    "Аудит профиля и прошлых постов",
-    "Ответы на комментарии и DM"
-   ],
-   "key_skills": [
-    "ig-reel",
-    "ig-viral",
-    "ig-caption",
-    "ig-carousel",
-    "ig-plan",
-    "ig-profile",
-    "ig-human",
-    "ig-audit"
-   ],
-   "install": "git clone https://github.com/Jakeschincariol/instagram-agent-skill.git && cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/; или /plugin marketplace add Jakeschincariol/instagram-agent-skill && /plugin install instagram-agent",
-   "agents": {
-    "claude-code": "declared",
-    "claude-ai": "declared",
-    "codex": "by-standard",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "нет"
-   ],
-   "risk_flags": [],
-   "security_ru": "не замечено",
-   "format": "claude-plugin",
-   "language": "en",
-   "verdict_ru": "Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
-   ],
-   "reviews": {
-    "sentiment": "positive",
-    "summary_ru": "13 скиллов для ведения Instagram (Reels по хук-формулам, вирусный ресёрч, календарь). На Substack есть два обзора, включая эксперимент «дал Claude вести мой Instagram»; тон в целом позитивный. Issues заполнены случайным спамом.",
-    "pros_ru": [
-     "Конкретные хук-формулы и шаблоны",
-     "Популярен (≈13K звёзд)"
-    ],
-    "cons_ru": [
-     "Трекер issues засорён спамом",
-     "Нет подтверждённых метрик роста"
-    ],
-    "sources": [
-     {
-      "title": "The Instagram Agent Skill: 13 free skills",
-      "url": "https://mehdiagentai.substack.com/p/the-instagram-agent-skill-13-free",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "I let Claude run my Instagram account",
-      "url": "https://shikshita.substack.com/p/i-let-claude-run-my-instagram-account",
-      "date": null,
-      "type": "blog"
-     }
-    ]
-   },
-   "release": null,
-   "feedback": []
-  },
-  {
    "repo": "ferdinandobons/startup-skill",
    "id": "ferdinandobons__startup-skill",
    "category": "validation",
@@ -2284,14 +2100,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1352,
+   "stars": 1360,
    "pushed_at": "2026-07-01",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 4,
    "purpose_ru": "4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка, позиционирование и питч.",
-   "rank": 23,
+   "rank": 21,
    "also": [
     "strategy"
    ],
@@ -2387,14 +2203,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 880,
+   "stars": 884,
    "pushed_at": "2026-11-24",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 52,
    "purpose_ru": "~31 скил и 19 signal-плейбуков для холодного email: ICP, лид-магниты, стратегия, сбор лидов (Prospeo, Google Maps, Clay), копирайтинг, доставляемость и операции.",
-   "rank": 24,
+   "rank": 22,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2478,14 +2294,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 6417,
+   "stars": 6598,
    "pushed_at": "2026-10-07",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO, панель из 100 агентов-покупателей, ценообразование и план.",
-   "rank": 25,
+   "rank": 23,
    "also": [
     "strategy"
    ],
@@ -2562,56 +2378,11 @@
    "feedback": []
   },
   {
-   "repo": "openai/plugins",
-   "id": "openai__plugins",
-   "category": "collections",
-   "status": "candidate",
-   "score": 72.6,
-   "tier": "A",
-   "curator": 7,
-   "field": 7.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 8644,
-   "pushed_at": "2026-12-10",
-   "license": "none",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": null,
-   "purpose_ru": "Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.",
-   "rank": 26,
-   "also": [
-    "operations"
-   ],
-   "type": "official",
-   "tags": [],
-   "use_cases_ru": [],
-   "key_skills": [],
-   "install": null,
-   "agents": {},
-   "deps": [],
-   "risk_flags": [],
-   "security_ru": null,
-   "format": null,
-   "language": null,
-   "verdict_ru": "Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
-   ],
-   "reviews": {},
-   "release": null,
-   "feedback": []
-  },
-  {
    "repo": "Jakeschincariol/linkedin-agent-skill",
    "id": "Jakeschincariol__linkedin-agent-skill",
    "category": "social",
    "status": "candidate",
-   "score": 72.6,
+   "score": 72.7,
    "tier": "A",
    "curator": 7,
    "field": 7.0,
@@ -2620,14 +2391,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 4382,
+   "stars": 4492,
    "pushed_at": "2026-09-17",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.",
-   "rank": 27,
+   "rank": 24,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2703,6 +2474,51 @@
    "feedback": []
   },
   {
+   "repo": "openai/plugins",
+   "id": "openai__plugins",
+   "category": "collections",
+   "status": "candidate",
+   "score": 72.6,
+   "tier": "A",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 8744,
+   "pushed_at": "2026-12-14",
+   "license": "none",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": null,
+   "purpose_ru": "Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.",
+   "rank": 25,
+   "also": [
+    "operations"
+   ],
+   "type": "official",
+   "tags": [],
+   "use_cases_ru": [],
+   "key_skills": [],
+   "install": null,
+   "agents": {},
+   "deps": [],
+   "risk_flags": [],
+   "security_ru": null,
+   "format": null,
+   "language": null,
+   "verdict_ru": "Смотреть, что из бизнес-плагинов появится для Codex. Содержимое ещё не разобрано.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
+   ],
+   "reviews": {},
+   "release": null,
+   "feedback": []
+  },
+  {
    "repo": "AgriciDaniel/claude-seo",
    "id": "AgriciDaniel__claude-seo",
    "category": "seo",
@@ -2716,14 +2532,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 35422,
-   "pushed_at": "2026-12-01",
+   "stars": 35748,
+   "pushed_at": "2026-12-13",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 40,
    "purpose_ru": "Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-commerce SEO, отчёты) плюс 11 расширений для живых данных.",
-   "rank": 28,
+   "rank": 26,
    "also": [],
    "type": "community",
    "tags": [],
@@ -2846,14 +2662,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 2401,
+   "stars": 2414,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 40,
    "purpose_ru": "40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-тесты страницы, Apple Search Ads, монетизация.",
-   "rank": 29,
+   "rank": 27,
    "also": [
     "ecommerce"
    ],
@@ -2940,14 +2756,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1749,
-   "pushed_at": "2026-12-09",
+   "stars": 1752,
+   "pushed_at": "2026-12-12",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 71,
    "purpose_ru": "35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, fact-check, кризисные заявления и AI-видимость бренда.",
-   "rank": 30,
+   "rank": 28,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3026,6 +2842,100 @@
    "feedback": []
   },
   {
+   "repo": "bradfeld/ceos",
+   "id": "bradfeld__ceos",
+   "category": "operations",
+   "status": "candidate",
+   "score": 70.6,
+   "tier": "A",
+   "curator": 8,
+   "field": 8.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 172,
+   "pushed_at": "2026-09-13",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 23,
+   "purpose_ru": "Реализация Entrepreneurial Operating System (EOS) в Claude Code: V/TO, Rocks, Scorecard, L10-встречи, IDS, People Analyzer с данными в markdown.",
+   "rank": 29,
+   "also": [],
+   "type": "community",
+   "tags": [],
+   "use_cases_ru": [
+    "Проведение еженедельных L10-встреч руководства",
+    "Квартальное планирование Rocks и скоркарда",
+    "Оценка сотрудников People Analyzer",
+    "Ведение оргструктуры Accountability Chart"
+   ],
+   "key_skills": [
+    "ceos-l10",
+    "ceos-rocks",
+    "ceos-scorecard",
+    "ceos-vto",
+    "ceos-ids",
+    "ceos-quarterly-planning",
+    "ceos-people",
+    "ceos-accountability"
+   ],
+   "install": "git clone https://github.com/bradfeld/ceos.git && cd ceos && ./setup.sh (ставит скилы и инициализирует данные компании)",
+   "agents": {
+    "claude-code": "declared",
+    "codex": "by-standard",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "Нет внешних API; bash setup.sh"
+   ],
+   "risk_flags": [],
+   "security_ru": "не замечено",
+   "format": "skill-md",
+   "language": "en",
+   "verdict_ru": "Ведение бизнеса по EOS: ритмы, Rocks, L10-встречи. Подходит для управления сетью клиник.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. "
+   ],
+   "reviews": {
+    "sentiment": "positive",
+    "summary_ru": "Скиллы для ведения бизнеса по EOS (Entrepreneurial Operating System: L10, rocks, scorecard) от венчурного инвестора Брэда Фелда. Автор описал применение в блоге; в issues — реальная обратная связь по L10-встречам и отзыв «Genuinely impressed».",
+    "pros_ru": [
+     "Известный автор, реальная практика EOS",
+     "Положительные отзывы пользователей в issues"
+    ],
+    "cons_ru": [
+     "Узкая ниша — компании на EOS"
+    ],
+    "sources": [
+     {
+      "title": "Feld: Streamline workflow with CEOS — Claude meets EOS",
+      "url": "https://feld.com/archives/2026/02/streamline-workflow-with-ceos-claude-meets-eos/",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "GitHub issue #8: Genuinely impressed",
+      "url": "https://github.com/bradfeld/ceos/issues/8",
+      "date": null,
+      "type": "issue"
+     },
+     {
+      "title": "GitHub issue #1: real L10 use feedback",
+      "url": "https://github.com/bradfeld/ceos/issues/1",
+      "date": null,
+      "type": "issue"
+     }
+    ]
+   },
+   "release": "v1.0.1",
+   "feedback": []
+  },
+  {
    "repo": "getagentseal/founder-playbook",
    "id": "getagentseal__founder-playbook",
    "category": "strategy",
@@ -3039,14 +2949,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 831,
+   "stars": 840,
    "pushed_at": "2026-10-06",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов плюс мета-скил diagnose для маршрутизации.",
-   "rank": 31,
+   "rank": 30,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3125,14 +3035,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1170,
+   "stars": 1171,
    "pushed_at": "2026-12-07",
    "license": "NOASSERTION",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "21 скил для построения и ведения автоматизированного онлайн-бизнеса: поиск идеи, цена, сайт, SEO, реклама, outreach, финансы и решения через единый роутер /money.",
-   "rank": 32,
+   "rank": 31,
    "also": [],
    "type": "community",
    "tags": [],
@@ -3199,6 +3109,96 @@
    "feedback": []
   },
   {
+   "repo": "Jakeschincariol/instagram-agent-skill",
+   "id": "Jakeschincariol__instagram-agent-skill",
+   "category": "social",
+   "status": "candidate",
+   "score": 69.7,
+   "tier": "B",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 13237,
+   "pushed_at": "2026-09-13",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 13,
+   "purpose_ru": "13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.",
+   "rank": 32,
+   "also": [],
+   "type": "community",
+   "tags": [],
+   "use_cases_ru": [
+    "Сценарии Reels и карусели для бренда",
+    "Недельный контент-план",
+    "Аудит профиля и прошлых постов",
+    "Ответы на комментарии и DM"
+   ],
+   "key_skills": [
+    "ig-reel",
+    "ig-viral",
+    "ig-caption",
+    "ig-carousel",
+    "ig-plan",
+    "ig-profile",
+    "ig-human",
+    "ig-audit"
+   ],
+   "install": "git clone https://github.com/Jakeschincariol/instagram-agent-skill.git && cp -r instagram-agent-skill/skills/ig-* ~/.claude/skills/; или /plugin marketplace add Jakeschincariol/instagram-agent-skill && /plugin install instagram-agent",
+   "agents": {
+    "claude-code": "declared",
+    "claude-ai": "declared",
+    "codex": "by-standard",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "нет"
+   ],
+   "risk_flags": [],
+   "security_ru": "не замечено",
+   "format": "claude-plugin",
+   "language": "en",
+   "verdict_ru": "Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
+   ],
+   "reviews": {
+    "sentiment": "positive",
+    "summary_ru": "13 скиллов для ведения Instagram (Reels по хук-формулам, вирусный ресёрч, календарь). На Substack есть два обзора, включая эксперимент «дал Claude вести мой Instagram»; тон в целом позитивный. Issues заполнены случайным спамом.",
+    "pros_ru": [
+     "Конкретные хук-формулы и шаблоны",
+     "Популярен (≈13K звёзд)"
+    ],
+    "cons_ru": [
+     "Трекер issues засорён спамом",
+     "Нет подтверждённых метрик роста"
+    ],
+    "sources": [
+     {
+      "title": "The Instagram Agent Skill: 13 free skills",
+      "url": "https://mehdiagentai.substack.com/p/the-instagram-agent-skill-13-free",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "I let Claude run my Instagram account",
+      "url": "https://shikshita.substack.com/p/i-let-claude-run-my-instagram-account",
+      "date": null,
+      "type": "blog"
+     }
+    ]
+   },
+   "release": null,
+   "feedback": []
+  },
+  {
    "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
    "id": "Ryze-AI-Adgent__marketing-engineering-skills",
    "category": "ads",
@@ -3212,7 +3212,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 9287,
+   "stars": 9304,
    "pushed_at": "2026-12-03",
    "license": "none",
    "used_in": [],
@@ -3307,7 +3307,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 391,
+   "stars": 407,
    "pushed_at": "2026-11-01",
    "license": "MIT",
    "used_in": [],
@@ -3395,7 +3395,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 278,
+   "stars": 279,
    "pushed_at": "2026-10-16",
    "license": "MIT",
    "used_in": [],
@@ -3484,8 +3484,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 255,
-   "pushed_at": "2026-12-09",
+   "stars": 256,
+   "pushed_at": "2026-12-13",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
@@ -3576,7 +3576,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1644,
+   "stars": 1701,
    "pushed_at": "2026-09-23",
    "license": "Apache-2.0",
    "used_in": [],
@@ -3635,7 +3635,7 @@
    "id": "Jakeschincariol__whale-skill",
    "category": "sales",
    "status": "candidate",
-   "score": 68.2,
+   "score": 68.3,
    "tier": "B",
    "curator": 7,
    "field": 7.0,
@@ -3644,7 +3644,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 182,
+   "stars": 187,
    "pushed_at": "2026-11-06",
    "license": "MIT",
    "used_in": [],
@@ -3729,7 +3729,7 @@
    "id": "Jakeschincariol__closer-skill",
    "category": "sales",
    "status": "candidate",
-   "score": 68.0,
+   "score": 68.2,
    "tier": "B",
    "curator": 7,
    "field": 7.0,
@@ -3738,7 +3738,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 160,
+   "stars": 175,
    "pushed_at": "2026-11-01",
    "license": "MIT",
    "used_in": [],
@@ -3824,8 +3824,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1183,
-   "pushed_at": "2026-12-11",
+   "stars": 1187,
+   "pushed_at": "2026-12-12",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
@@ -3903,115 +3903,6 @@
    "feedback": []
   },
   {
-   "repo": "zamesin/Next-Move-Theory-Canon-and-Skills",
-   "id": "zamesin__Next-Move-Theory-Canon-and-Skills",
-   "category": "product",
-   "status": "candidate",
-   "score": 65.6,
-   "tier": "B",
-   "curator": 7,
-   "field": 7.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 495,
-   "pushed_at": "2026-09-13",
-   "license": "NOASSERTION",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 16,
-   "purpose_ru": "Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.",
-   "rank": 41,
-   "also": [
-    "strategy"
-   ],
-   "type": "community",
-   "tags": [],
-   "use_cases_ru": [
-    "Анализ клиентских интервью по AJTBD",
-    "Разработка ценностного предложения",
-    "PRD на основе работ клиента",
-    "GTM-стратегия и диагностика продукта"
-   ],
-   "key_skills": [
-    "nmt-chat",
-    "nmt-analyze-interviews",
-    "nmt-market-research",
-    "nmt-craft-value-proposition",
-    "nmt-product-requirements",
-    "nmt-craft-go-to-market",
-    "nmt-diagnose",
-    "nmt-update"
-   ],
-   "install": "curl -fsSL https://raw.githubusercontent.com/zamesin/Next-Move-Theory-Canon-and-Skills/main/install.sh | bash (или git clone + bash install.sh --target <проект>; Windows — install.ps1); ставит в .claude/skills и .agents/skills проекта",
-   "agents": {
-    "claude-code": "declared",
-    "codex": "declared",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "нет внешних API"
-   ],
-   "risk_flags": [],
-   "security_ru": "установка curl | bash; скилы проверяют обновления в конце запуска (описана опт-аут политика update checks/telemetry)",
-   "format": "mixed",
-   "language": "en (автор русскоязычный, методология AJTBD)",
-   "verdict_ru": "Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
-   ],
-   "reviews": {
-    "sentiment": "mixed",
-    "summary_ru": "Канон и скиллы «Next Move Theory» Ивана Замесина (продуктовая стратегия, JTBD-подобный подход). Show HN набрал ~19 очков, один из комментаторов назвал сайт «сплошной водой»; в русскоязычной аудитории продвигается через школу и Telegram-канал автора.",
-    "pros_ru": [
-     "Целостная методология от известного продакт-эксперта",
-     "Есть русскоязычная база знаний"
-    ],
-    "cons_ru": [
-     "Критика «много воды»",
-     "Проблемы установки на Windows (#12), отсутствующий файл правил (#5)"
-    ],
-    "sources": [
-     {
-      "title": "Show HN: Next Move Theory",
-      "url": "https://news.ycombinator.com/item?id=48629217",
-      "date": null,
-      "type": "hn"
-     },
-     {
-      "title": "HN comment: website seems like a lot of fluff",
-      "url": "https://news.ycombinator.com/item?id=48894908",
-      "date": null,
-      "type": "hn"
-     },
-     {
-      "title": "Zamesin school: NMT skills",
-      "url": "https://zamesinschool.ru/knowledge_base/nmt-skills",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "Telegram @zamesin",
-      "url": "https://t.me/s/zamesin/2549",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "GitHub issue #12: Windows install fail",
-      "url": "https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills/issues/12",
-      "date": null,
-      "type": "issue"
-     }
-    ]
-   },
-   "release": null,
-   "feedback": []
-  },
-  {
    "repo": "OneWave-AI/claude-skills",
    "id": "OneWave-AI__claude-skills",
    "category": "collections",
@@ -4025,14 +3916,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 470,
+   "stars": 475,
    "pushed_at": "2026-12-04",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 233,
    "purpose_ru": "~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».",
-   "rank": 42,
+   "rank": 41,
    "also": [
     "sales",
     "marketing"
@@ -4118,14 +4009,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 533,
+   "stars": 536,
    "pushed_at": "2026-07-23",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными стандартами и redline-правками для юристов.",
-   "rank": 43,
+   "rank": 42,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4209,7 +4100,7 @@
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, триажа входящих и проверяемых агентных воркфлоу с одобрением.",
-   "rank": 44,
+   "rank": 43,
    "also": [
     "operations"
    ],
@@ -4294,14 +4185,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 182,
+   "stars": 185,
    "pushed_at": "2026-09-21",
    "license": "NOASSERTION",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.",
-   "rank": 45,
+   "rank": 44,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4364,7 +4255,7 @@
    "id": "zubair-trabzada__geo-seo-claude",
    "category": "seo",
    "status": "candidate",
-   "score": 64.0,
+   "score": 64.1,
    "tier": "B",
    "curator": 6,
    "field": 6.0,
@@ -4373,14 +4264,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 12242,
-   "pushed_at": "2026-12-11",
+   "stars": 12305,
+   "pushed_at": "2026-12-14",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры, llms.txt, бренд-упоминания, schema и PDF-отчёты.",
-   "rank": 46,
+   "rank": 45,
    "also": [],
    "type": "community",
    "tags": [],
@@ -4475,14 +4366,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1394,
+   "stars": 1400,
    "pushed_at": "2026-11-28",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 185,
    "purpose_ru": "Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген, SEO и сбор данных через API GooseWorks.",
-   "rank": 47,
+   "rank": 46,
    "also": [
     "marketing"
    ],
@@ -4577,14 +4468,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1328,
+   "stars": 1342,
    "pushed_at": "2026-12-03",
    "license": "NOASSERTION",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 420,
    "purpose_ru": "411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг, C-level, комплаенс, бизнес-операции, юр. и финансы.",
-   "rank": 48,
+   "rank": 47,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -4674,14 +4565,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 769,
+   "stars": 772,
    "pushed_at": "2026-12-01",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 78,
    "purpose_ru": "78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).",
-   "rank": 49,
+   "rank": 48,
    "also": [
     "seo"
    ],
@@ -4773,14 +4664,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 81418,
+   "stars": 81604,
    "pushed_at": "2026-09-18",
    "license": "none",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 864,
    "purpose_ru": "Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.",
-   "rank": 50,
+   "rank": 49,
    "also": [],
    "type": "collection",
    "tags": [],
@@ -4859,6 +4750,115 @@
    "feedback": []
   },
   {
+   "repo": "zamesin/Next-Move-Theory-Canon-and-Skills",
+   "id": "zamesin__Next-Move-Theory-Canon-and-Skills",
+   "category": "product",
+   "status": "candidate",
+   "score": 61.1,
+   "tier": "B",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 496,
+   "pushed_at": "2026-09-13",
+   "license": "NOASSERTION",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 16,
+   "purpose_ru": "Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.",
+   "rank": 50,
+   "also": [
+    "strategy"
+   ],
+   "type": "community",
+   "tags": [],
+   "use_cases_ru": [
+    "Анализ клиентских интервью по AJTBD",
+    "Разработка ценностного предложения",
+    "PRD на основе работ клиента",
+    "GTM-стратегия и диагностика продукта"
+   ],
+   "key_skills": [
+    "nmt-chat",
+    "nmt-analyze-interviews",
+    "nmt-market-research",
+    "nmt-craft-value-proposition",
+    "nmt-product-requirements",
+    "nmt-craft-go-to-market",
+    "nmt-diagnose",
+    "nmt-update"
+   ],
+   "install": "curl -fsSL https://raw.githubusercontent.com/zamesin/Next-Move-Theory-Canon-and-Skills/main/install.sh | bash (или git clone + bash install.sh --target <проект>; Windows — install.ps1); ставит в .claude/skills и .agents/skills проекта",
+   "agents": {
+    "claude-code": "declared",
+    "codex": "declared",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "нет внешних API"
+   ],
+   "risk_flags": [],
+   "security_ru": "установка curl | bash; скилы проверяют обновления в конце запуска (описана опт-аут политика update checks/telemetry)",
+   "format": "mixed",
+   "language": "en (автор русскоязычный, методология AJTBD)",
+   "verdict_ru": "Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. "
+   ],
+   "reviews": {
+    "sentiment": "mixed",
+    "summary_ru": "Канон и скиллы «Next Move Theory» Ивана Замесина (продуктовая стратегия, JTBD-подобный подход). Show HN набрал ~19 очков, один из комментаторов назвал сайт «сплошной водой»; в русскоязычной аудитории продвигается через школу и Telegram-канал автора.",
+    "pros_ru": [
+     "Целостная методология от известного продакт-эксперта",
+     "Есть русскоязычная база знаний"
+    ],
+    "cons_ru": [
+     "Критика «много воды»",
+     "Проблемы установки на Windows (#12), отсутствующий файл правил (#5)"
+    ],
+    "sources": [
+     {
+      "title": "Show HN: Next Move Theory",
+      "url": "https://news.ycombinator.com/item?id=48629217",
+      "date": null,
+      "type": "hn"
+     },
+     {
+      "title": "HN comment: website seems like a lot of fluff",
+      "url": "https://news.ycombinator.com/item?id=48894908",
+      "date": null,
+      "type": "hn"
+     },
+     {
+      "title": "Zamesin school: NMT skills",
+      "url": "https://zamesinschool.ru/knowledge_base/nmt-skills",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "Telegram @zamesin",
+      "url": "https://t.me/s/zamesin/2549",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "GitHub issue #12: Windows install fail",
+      "url": "https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills/issues/12",
+      "date": null,
+      "type": "issue"
+     }
+    ]
+   },
+   "release": null,
+   "feedback": []
+  },
+  {
    "repo": "Firmable/firmable-mcp-gtm-skills",
    "id": "Firmable__firmable-mcp-gtm-skills",
    "category": "sales",
@@ -4872,7 +4872,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 166,
+   "stars": 168,
    "pushed_at": "2026-12-11",
    "license": "MIT",
    "used_in": [],
@@ -4962,7 +4962,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 948,
+   "stars": 957,
    "pushed_at": "2026-11-11",
    "license": "MIT",
    "used_in": [],
@@ -5054,7 +5054,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 837,
+   "stars": 845,
    "pushed_at": "2026-10-19",
    "license": "MIT",
    "used_in": [],
@@ -5155,7 +5155,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 11780,
+   "stars": 11786,
    "pushed_at": "2026-12-03",
    "license": "MIT",
    "used_in": [],
@@ -5239,7 +5239,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 187,
+   "stars": 188,
    "pushed_at": "2026-05-22",
    "license": "MIT",
    "used_in": [],
@@ -5332,7 +5332,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 143,
+   "stars": 144,
    "pushed_at": "2026-04-30",
    "license": "MIT",
    "used_in": [],
@@ -5401,94 +5401,6 @@
    "feedback": []
   },
   {
-   "repo": "MaxKmet/idea-validation-agents",
-   "id": "MaxKmet__idea-validation-agents",
-   "category": "validation",
-   "status": "candidate",
-   "score": 58.2,
-   "tier": "C",
-   "curator": 6,
-   "field": 6.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 534,
-   "pushed_at": "2026-06-16",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 45,
-   "purpose_ru": "Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и трендов до TAM/SAM/SOM, CAC/LTV, pivot и decision memo.",
-   "rank": 57,
-   "also": [],
-   "type": "community",
-   "tags": [],
-   "use_cases_ru": [
-    "Брейншторм и скоринг идей приложений",
-    "Расчёт TAM/SAM/SOM и CAC/LTV",
-    "Поиск слабых мест идеи",
-    "Итоговое решение build/kill"
-   ],
-   "key_skills": [
-    "idea-scoring",
-    "trend-analysis",
-    "tam-sam-som-builder",
-    "cac-modeler",
-    "competitor-mapper",
-    "pricing-and-wtp",
-    "weakness-detection",
-    "decision-memo"
-   ],
-   "install": "git clone https://github.com/MaxKmet/idea-validation-agents.git и открыть папку в Claude Code / Codex / Cursor — агент активируется из CLAUDE.md/AGENTS.md (без установки)",
-   "agents": {
-    "claude-code": "declared",
-    "codex": "declared",
-    "cursor": "declared",
-    "antigravity": "by-standard",
-    "kimi": "by-standard"
-   },
-   "deps": [
-    "нет"
-   ],
-   "risk_flags": [],
-   "security_ru": "не замечено",
-   "format": "mixed",
-   "language": "en",
-   "verdict_ru": "Удобный проектный агент, но узкий и без тестов. Хорошая оркестрация через CLAUDE.md/AGENTS.md, но ориентирован на B2C indie-приложения; тестов нет, обновлялся в июне 2026.",
-   "reviewed_at": "2026-12-11",
-   "history": [
-    "2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. "
-   ],
-   "reviews": {
-    "sentiment": "mixed",
-    "summary_ru": "Агенты для валидации идей. Есть обзор на hysenlabs и пост на r/codex; отклик небольшой, независимых подробных отзывов о результатах мало.",
-    "pros_ru": [
-     "Поддержка Codex и Claude"
-    ],
-    "cons_ru": [
-     "Мало отзывов"
-    ],
-    "sources": [
-     {
-      "title": "hysenlabs: MaxKmet idea-validation-agents",
-      "url": "https://hysenlabs.com/projects/maxkmet-idea-validation-agents",
-      "date": null,
-      "type": "blog"
-     },
-     {
-      "title": "Reddit r/codex: idea-validation-agents",
-      "url": "https://www.reddit.com/r/codex/comments/1sliclf/",
-      "date": null,
-      "type": "reddit"
-     }
-    ]
-   },
-   "release": null,
-   "feedback": []
-  },
-  {
    "repo": "nexscope-ai/eCommerce-Skills",
    "id": "nexscope-ai__eCommerce-Skills",
    "category": "ecommerce",
@@ -5502,14 +5414,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1675,
+   "stars": 1697,
    "pushed_at": "2026-12-04",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 162,
    "purpose_ru": "~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценообразование, маркетинг, цепочки поставок, защита бренда.",
-   "rank": 58,
+   "rank": 57,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5608,7 +5520,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «агент готовит — владелец одобряет — агент исполняет».",
-   "rank": 59,
+   "rank": 58,
    "also": [
     "marketing"
    ],
@@ -5689,14 +5601,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 338,
+   "stars": 340,
    "pushed_at": "2026-11-04",
    "license": "none",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 98,
    "purpose_ru": "Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров, 34 шаблона писем, ICP, ABM, Clay-обогащение.",
-   "rank": 60,
+   "rank": 59,
    "also": [],
    "type": "vendor",
    "tags": [],
@@ -5780,14 +5692,14 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 728,
+   "stars": 731,
    "pushed_at": "2026-05-18",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообразование, SOP, запуск на Product Hunt.",
-   "rank": 61,
+   "rank": 60,
    "also": [],
    "type": "community",
    "tags": [],
@@ -5861,6 +5773,94 @@
    "feedback": []
   },
   {
+   "repo": "MaxKmet/idea-validation-agents",
+   "id": "MaxKmet__idea-validation-agents",
+   "category": "validation",
+   "status": "candidate",
+   "score": 54.5,
+   "tier": "C",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 536,
+   "pushed_at": "2026-06-16",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 45,
+   "purpose_ru": "Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и трендов до TAM/SAM/SOM, CAC/LTV, pivot и decision memo.",
+   "rank": 61,
+   "also": [],
+   "type": "community",
+   "tags": [],
+   "use_cases_ru": [
+    "Брейншторм и скоринг идей приложений",
+    "Расчёт TAM/SAM/SOM и CAC/LTV",
+    "Поиск слабых мест идеи",
+    "Итоговое решение build/kill"
+   ],
+   "key_skills": [
+    "idea-scoring",
+    "trend-analysis",
+    "tam-sam-som-builder",
+    "cac-modeler",
+    "competitor-mapper",
+    "pricing-and-wtp",
+    "weakness-detection",
+    "decision-memo"
+   ],
+   "install": "git clone https://github.com/MaxKmet/idea-validation-agents.git и открыть папку в Claude Code / Codex / Cursor — агент активируется из CLAUDE.md/AGENTS.md (без установки)",
+   "agents": {
+    "claude-code": "declared",
+    "codex": "declared",
+    "cursor": "declared",
+    "antigravity": "by-standard",
+    "kimi": "by-standard"
+   },
+   "deps": [
+    "нет"
+   ],
+   "risk_flags": [],
+   "security_ru": "не замечено",
+   "format": "mixed",
+   "language": "en",
+   "verdict_ru": "Удобный проектный агент, но узкий и без тестов. Хорошая оркестрация через CLAUDE.md/AGENTS.md, но ориентирован на B2C indie-приложения; тестов нет, обновлялся в июне 2026.",
+   "reviewed_at": "2026-12-11",
+   "history": [
+    "2026-12-11: добавлен в индекс, статус candidate, оценка 6/10. "
+   ],
+   "reviews": {
+    "sentiment": "mixed",
+    "summary_ru": "Агенты для валидации идей. Есть обзор на hysenlabs и пост на r/codex; отклик небольшой, независимых подробных отзывов о результатах мало.",
+    "pros_ru": [
+     "Поддержка Codex и Claude"
+    ],
+    "cons_ru": [
+     "Мало отзывов"
+    ],
+    "sources": [
+     {
+      "title": "hysenlabs: MaxKmet idea-validation-agents",
+      "url": "https://hysenlabs.com/projects/maxkmet-idea-validation-agents",
+      "date": null,
+      "type": "blog"
+     },
+     {
+      "title": "Reddit r/codex: idea-validation-agents",
+      "url": "https://www.reddit.com/r/codex/comments/1sliclf/",
+      "date": null,
+      "type": "reddit"
+     }
+    ]
+   },
+   "release": null,
+   "feedback": []
+  },
+  {
    "repo": "gtmagents/gtm-agents",
    "id": "gtmagents__gtm-agents",
    "category": "sales",
@@ -5874,7 +5874,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 472,
+   "stars": 474,
    "pushed_at": "2026-04-03",
    "license": "Apache-2.0",
    "used_in": [],
@@ -5977,7 +5977,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 405,
+   "stars": 407,
    "pushed_at": "2026-03-16",
    "license": "MIT",
    "used_in": [],
@@ -6074,7 +6074,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 3015,
+   "stars": 3028,
    "pushed_at": "2026-03-02",
    "license": "MIT",
    "used_in": [],
@@ -6156,7 +6156,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1638,
+   "stars": 1641,
    "pushed_at": "2026-03-27",
    "license": "MIT",
    "used_in": [],
@@ -6237,7 +6237,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 388,
+   "stars": 389,
    "pushed_at": "2026-09-08",
    "license": "none",
    "used_in": [],
@@ -6314,7 +6314,7 @@
    "id": "openaccountant__skills",
    "category": "finance",
    "status": "candidate",
-   "score": 45.7,
+   "score": 45.8,
    "tier": "C",
    "curator": 5,
    "field": 5.0,
@@ -6323,7 +6323,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 154,
+   "stars": 156,
    "pushed_at": "2026-04-09",
    "license": "MIT",
    "used_in": [],
@@ -6414,7 +6414,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 364,
+   "stars": 366,
    "pushed_at": "2026-02-26",
    "license": "MIT",
    "used_in": [],
@@ -6507,7 +6507,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 223,
+   "stars": 226,
    "pushed_at": "2026-04-29",
    "license": "MIT",
    "used_in": [],
@@ -6585,7 +6585,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 169,
+   "stars": 170,
    "pushed_at": "2026-04-08",
    "license": "MIT",
    "used_in": [],
@@ -6669,7 +6669,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 1913,
+   "stars": 1915,
    "pushed_at": "2026-03-27",
    "license": "none",
    "used_in": [],
@@ -6757,7 +6757,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 29441,
+   "stars": 29610,
    "pushed_at": "2026-10-28",
    "license": "none",
    "used_in": [],
@@ -6859,8 +6859,8 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 2255,
-   "pushed_at": "2026-12-04",
+   "stars": 2263,
+   "pushed_at": "2026-12-13",
    "license": "MIT",
    "used_in": [],
    "agents_ok": [],
@@ -6945,7 +6945,7 @@
      }
     ]
    },
-   "release": "v0.22.15",
+   "release": "v0.22.17",
    "feedback": []
   },
   {
@@ -6962,7 +6962,7 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 134,
+   "stars": 136,
    "pushed_at": "2026-05-31",
    "license": "MIT",
    "used_in": [],

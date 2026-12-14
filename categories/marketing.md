@@ -1,27 +1,27 @@
 # Маркетинг и контент
 
-Раздел: Рост и заработок. Позиций: 21. Обновлено: 2026-12-12.
+Раздел: Рост и заработок. Позиций: 21. Обновлено: 2026-12-14.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 1 | [coreyhaines31/marketingskills](../cards/coreyhaines31__marketingskills.md) | **S** | 93.0 | 9 | — | — | Кандидат | Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, за… |
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
 | 7 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
-| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.2 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
-| 10 | [boringmarketer/boring-marketing-skills](../cards/boringmarketer__boring-marketing-skills.md) | **S** | 80.6 | 8 | — | — | Кандидат | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
-| 12 | [CosmoBlk/email-marketing-bible](../cards/CosmoBlk__email-marketing-bible.md) | **A** | 79.3 | 8 | — | — | Кандидат | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
-| 13 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
-| 16 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.6 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
+| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 10 | [boringmarketer/boring-marketing-skills](../cards/boringmarketer__boring-marketing-skills.md) | **S** | 80.7 | 8 | — | — | Кандидат | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
+| 12 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
+| 15 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.6 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
+| 18 | [CosmoBlk/email-marketing-bible](../cards/CosmoBlk__email-marketing-bible.md) | **A** | 76.3 | 8 | — | — | Кандидат | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
 | 19 | [smixs/humanizer-ru](../cards/smixs__humanizer-ru.md) | **A** | 75.6 | 8 | — | — | Кандидат | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
-| 29 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
-| 30 | [elvisun/newsjack](../cards/elvisun__newsjack.md) | **A** | 71.4 | 7 | — | — | Кандидат | 35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, f… |
+| 27 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
+| 28 | [elvisun/newsjack](../cards/elvisun__newsjack.md) | **A** | 71.4 | 7 | — | — | Кандидат | 35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, f… |
 | 33 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.7 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
 | 40 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
-| 42 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
-| 47 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
-| 49 | [OpenClaudia/openclaudia-skills](../cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
+| 41 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
+| 46 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
+| 48 | [OpenClaudia/openclaudia-skills](../cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
 | 53 | [Affitor/affiliate-skills](../cards/Affitor__affiliate-skills.md) | **B** | 60.3 | 6 | — | — | Кандидат | ~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с за… |
-| 59 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
+| 58 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
 | 62 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
 | 64 | [zubair-trabzada/ai-marketing-claude](../cards/zubair-trabzada__ai-marketing-claude.md) | **C** | 53.9 | 6 | — | — | Кандидат | 15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контен… |
 | 70 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
@@ -61,7 +61,7 @@
 
 Вердикт куратора: Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
 
-### [wondelai/skills](../cards/wondelai__skills.md) — S 82.2
+### [wondelai/skills](../cards/wondelai__skills.md) — S 82.3
 
 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
 
@@ -72,7 +72,7 @@
 
 Вердикт куратора: Глубокие книжные фреймворки с метаскилами. Более 1000 references, плагины по спецификации Agent Plugins, релизы; много дублей под разные агенты.
 
-### [boringmarketer/boring-marketing-skills](../cards/boringmarketer__boring-marketing-skills.md) — S 80.6
+### [boringmarketer/boring-marketing-skills](../cards/boringmarketer__boring-marketing-skills.md) — S 80.7
 
 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-поиск, реклама, email и глубокий пакет для локального бизнеса.
 
@@ -82,17 +82,6 @@
 - Поиск клиентов для агентства
 
 Вердикт куратора: Практичный, протестированный маркетинговый набор. 116 references, Python-тесты с фикстурами, версии; очень практичный контент.
-
-### [CosmoBlk/email-marketing-bible](../cards/CosmoBlk__email-marketing-bible.md) — A 79.3
-
-Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и отправка писем с жёсткими гейтами безопасности отправки.
-
-- Welcome-серия и abandoned cart для e-commerce
-- Аудит доставляемости и сегментации
-- Работа с Klaviyo/Mailchimp/Brevo
-- Безопасная отправка кампании с подтверждением
-
-Вердикт куратора: Экспертный и безопасный email-скил. Один глубокий скил с 16 references, версии и changelog; тестов нет.
 
 ### [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) — A 79.1
 
@@ -115,6 +104,17 @@
 - CRO-аудит лендингов
 
 Вердикт куратора: Глубокие скоринговые аудиты и активная поддержка. Активно развивается (v1.9.0), бенчмарки и чек-листы, интеграции для Cursor/Copilot/Gemini; хороший уровень.
+
+### [CosmoBlk/email-marketing-bible](../cards/CosmoBlk__email-marketing-bible.md) — A 76.3
+
+Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и отправка писем с жёсткими гейтами безопасности отправки.
+
+- Welcome-серия и abandoned cart для e-commerce
+- Аудит доставляемости и сегментации
+- Работа с Klaviyo/Mailchimp/Brevo
+- Безопасная отправка кампании с подтверждением
+
+Вердикт куратора: Экспертный и безопасный email-скил. Один глубокий скил с 16 references, версии и changelog; тестов нет.
 
 ### [smixs/humanizer-ru](../cards/smixs__humanizer-ru.md) — A 75.6
 

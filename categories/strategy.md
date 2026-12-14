@@ -1,18 +1,18 @@
 # Стратегия и консалтинг
 
-Раздел: Анализ бизнеса. Позиций: 12. Обновлено: 2026-12-12.
+Раздел: Анализ бизнеса. Позиций: 12. Обновлено: 2026-12-14.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 6 | [deanpeters/Product-Manager-Skills](../cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
 | 7 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
-| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.2 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
 | 11 | [emotixco/claude-skills-founder](../cards/emotixco__claude-skills-founder.md) | **S** | 80.6 | 8 | — | — | Кандидат | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
-| 23 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
-| 25 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.2 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
-| 31 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.3 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
-| 41 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 65.6 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
-| 45 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **B** | 64.2 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
+| 21 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
+| 23 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.2 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
+| 30 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.3 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
+| 44 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **B** | 64.2 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
+| 50 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
 | 55 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
 | 56 | [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) | **C** | 59.6 | 7 | — | — | Кандидат | Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (i… |
 | 66 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
@@ -41,7 +41,7 @@
 
 Вердикт куратора: Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
 
-### [wondelai/skills](../cards/wondelai__skills.md) — S 82.2
+### [wondelai/skills](../cards/wondelai__skills.md) — S 82.3
 
 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
 
@@ -96,17 +96,6 @@
 
 Вердикт куратора: Полезные выжимки книг с кейсами, без тестов. Каждый скил с examples и cases, есть роутер; вопрос авторских прав при пересказе книг.
 
-### [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) — B 65.6
-
-Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.
-
-- Анализ клиентских интервью по AJTBD
-- Разработка ценностного предложения
-- PRD на основе работ клиента
-- GTM-стратегия и диагностика продукта
-
-Вердикт куратора: Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.
-
 ### [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) — B 64.2
 
 Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.
@@ -117,6 +106,17 @@
 - Due diligence при M&A
 
 Вердикт куратора: Богатая база знаний, но один монолитный скил. Очень объёмная база знаний в references, EVALS.md; лицензия NOASSERTION (в README — Apache-2.0), содержание местами энциклопедично.
+
+### [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) — B 61.1
+
+Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.
+
+- Анализ клиентских интервью по AJTBD
+- Разработка ценностного предложения
+- PRD на основе работ клиента
+- GTM-стратегия и диагностика продукта
+
+Вердикт куратора: Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.
 
 ### [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) — B 60.0
 

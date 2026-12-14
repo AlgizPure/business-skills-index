@@ -1,27 +1,16 @@
 # Соцсети
 
-Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-12.
+Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-14.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 22 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **A** | 74.1 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
-| 27 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **A** | 72.6 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
+| 24 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **A** | 72.7 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
+| 32 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.7 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
 | 40 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
 
 ## Кратко по каждому
 
-### [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) — A 74.1
-
-13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.
-
-- Сценарии Reels и карусели для бренда
-- Недельный контент-план
-- Аудит профиля и прошлых постов
-- Ответы на комментарии и DM
-
-Вердикт куратора: Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.
-
-### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — A 72.6
+### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — A 72.7
 
 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.
 
@@ -31,6 +20,17 @@
 - Аудит профиля
 
 Вердикт куратора: Конкретный и применимый B2B-SMM-набор. Аналог Instagram-набора, хорошо структурирован, без тестов; одна версия v1.0.
+
+### [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) — B 69.7
+
+13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.
+
+- Сценарии Reels и карусели для бренда
+- Недельный контент-план
+- Аудит профиля и прошлых постов
+- Ответы на комментарии и DM
+
+Вердикт куратора: Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.
 
 ### [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) — B 66.8
 
