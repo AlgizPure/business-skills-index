@@ -19,29 +19,40 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 845
+  "stars": 846
  },
  "AgriciDaniel/claude-ads": {
   "archived": false,
-  "forks": 1690,
+  "forks": 1692,
   "license": "MIT",
   "open_issues": 2,
   "pushed_at": "2026-12-13T10:35:50Z",
   "release": "v3.0.0",
   "release_at": "2026-12-01T23:13:14Z",
   "renamed_to": null,
-  "stars": 11760
+  "stars": 11774
+ },
+ "AgriciDaniel/claude-blog": {
+  "archived": false,
+  "forks": 524,
+  "license": "MIT",
+  "open_issues": 3,
+  "pushed_at": "2026-12-13T10:26:17Z",
+  "release": "v2.4.0",
+  "release_at": "2026-12-02T21:51:20Z",
+  "renamed_to": null,
+  "stars": 3107
  },
  "AgriciDaniel/claude-seo": {
   "archived": false,
-  "forks": 4600,
+  "forks": 4622,
   "license": "MIT",
-  "open_issues": 53,
+  "open_issues": 52,
   "pushed_at": "2026-12-13T14:50:57Z",
   "release": "v2.7.1",
   "release_at": "2026-12-01T00:18:07Z",
   "renamed_to": null,
-  "stars": 35748
+  "stars": 35834
  },
  "Cold-IQ/ColdIQ-s-GTM-Skills": {
   "archived": false,
@@ -56,14 +67,14 @@
  },
  "ComposioHQ/awesome-claude-skills": {
   "archived": false,
-  "forks": 10292,
+  "forks": 10305,
   "license": "none",
   "open_issues": 1964,
   "pushed_at": "2026-09-18T07:16:11Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 81604
+  "stars": 81648
  },
  "CosmoBlk/email-marketing-bible": {
   "archived": false,
@@ -98,60 +109,71 @@
   "renamed_to": null,
   "stars": 168
  },
+ "Illyism/seo-skills": {
+  "archived": false,
+  "forks": 273,
+  "license": "MIT",
+  "open_issues": 1,
+  "pushed_at": "2026-12-14T17:09:15Z",
+  "release": "v1.5.2",
+  "release_at": "2026-12-14T01:57:14Z",
+  "renamed_to": null,
+  "stars": 2565
+ },
  "Jakeschincariol/closer-skill": {
   "archived": false,
-  "forks": 27,
+  "forks": 28,
   "license": "MIT",
   "open_issues": 0,
   "pushed_at": "2026-11-01T14:15:16Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 175
+  "stars": 176
  },
  "Jakeschincariol/founder-skill": {
   "archived": false,
-  "forks": 860,
+  "forks": 863,
   "license": "MIT",
   "open_issues": 19,
   "pushed_at": "2026-10-07T01:07:17Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 6598
+  "stars": 6619
  },
  "Jakeschincariol/instagram-agent-skill": {
   "archived": false,
-  "forks": 2079,
+  "forks": 2100,
   "license": "MIT",
-  "open_issues": 92,
+  "open_issues": 94,
   "pushed_at": "2026-09-13T14:10:31Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 13237
+  "stars": 13313
  },
  "Jakeschincariol/linkedin-agent-skill": {
   "archived": false,
-  "forks": 742,
+  "forks": 746,
   "license": "MIT",
   "open_issues": 23,
   "pushed_at": "2026-09-17T11:27:52Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 4492
+  "stars": 4518
  },
  "Jakeschincariol/seed-skill": {
   "archived": false,
-  "forks": 83,
+  "forks": 84,
   "license": "MIT",
   "open_issues": 0,
   "pushed_at": "2026-11-01T19:51:51Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 407
+  "stars": 411
  },
  "Jakeschincariol/whale-skill": {
   "archived": false,
@@ -163,6 +185,17 @@
   "release_at": null,
   "renamed_to": null,
   "stars": 187
+ },
+ "Jakeschincariol/youtube-agent-skill": {
+  "archived": false,
+  "forks": 2676,
+  "license": "MIT",
+  "open_issues": 170,
+  "pushed_at": "2026-09-16T13:32:08Z",
+  "release": null,
+  "release_at": null,
+  "renamed_to": null,
+  "stars": 10069
  },
  "JoelLewis/finance_skills": {
   "archived": false,
@@ -177,14 +210,14 @@
  },
  "LeoYeAI/agent-master-skills": {
   "archived": false,
-  "forks": 345,
+  "forks": 346,
   "license": "MIT",
-  "open_issues": 45,
+  "open_issues": 46,
   "pushed_at": "2026-12-13T02:01:05Z",
   "release": "v0.22.17",
   "release_at": "2026-12-13T02:01:06Z",
   "renamed_to": null,
-  "stars": 2263
+  "stars": 2264
  },
  "MaxKmet/idea-validation-agents": {
   "archived": false,
@@ -206,11 +239,11 @@
   "release": "v2.1.0",
   "release_at": "2026-06-08T01:25:27Z",
   "renamed_to": null,
-  "stars": 475
+  "stars": 477
  },
  "OpenClaudia/openclaudia-skills": {
   "archived": false,
-  "forks": 70,
+  "forks": 71,
   "license": "MIT",
   "open_issues": 5,
   "pushed_at": "2026-12-01T09:06:03Z",
@@ -221,14 +254,14 @@
  },
  "Ryze-AI-Adgent/marketing-engineering-skills": {
   "archived": false,
-  "forks": 613,
+  "forks": 614,
   "license": "none",
   "open_issues": 6,
   "pushed_at": "2026-12-03T02:42:14Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 9304
+  "stars": 9306
  },
  "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
   "archived": false,
@@ -239,7 +272,18 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 11786
+  "stars": 11783
+ },
+ "ScrapeCreators/social-media-research-skills": {
+  "archived": false,
+  "forks": 382,
+  "license": "MIT",
+  "open_issues": 10,
+  "pushed_at": "2026-12-11T22:12:35Z",
+  "release": null,
+  "release_at": null,
+  "renamed_to": null,
+  "stars": 9477
  },
  "TheCraigHewitt/skills": {
   "archived": false,
@@ -254,14 +298,14 @@
  },
  "VoltAgent/awesome-agent-skills": {
   "archived": false,
-  "forks": 4479,
+  "forks": 4483,
   "license": "MIT",
-  "open_issues": 15,
+  "open_issues": 19,
   "pushed_at": "2026-12-13T03:13:19Z",
   "release": null,
   "release_at": null,
   "renamed_to": "VoltAgent/claude-code-skills",
-  "stars": 38070
+  "stars": 38093
  },
  "aapersh/strategy-skills-for-claude": {
   "archived": false,
@@ -287,14 +331,14 @@
  },
  "alirezarezvani/claude-skills": {
   "archived": false,
-  "forks": 4282,
+  "forks": 4286,
   "license": "MIT",
   "open_issues": 19,
   "pushed_at": "2026-12-05T05:05:04Z",
   "release": "v2.14.20",
   "release_at": "2026-12-03T05:15:55Z",
   "renamed_to": null,
-  "stars": 31259
+  "stars": 31280
  },
  "anildash/better-documents": {
   "archived": false,
@@ -309,47 +353,47 @@
  },
  "anthropics/financial-services": {
   "archived": false,
-  "forks": 5866,
+  "forks": 5871,
   "license": "Apache-2.0",
   "open_issues": 240,
   "pushed_at": "2026-11-30T17:11:37Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 41849
+  "stars": 41859
  },
  "anthropics/knowledge-work-plugins": {
   "archived": false,
-  "forks": 4280,
+  "forks": 4286,
   "license": "Apache-2.0",
   "open_issues": 200,
-  "pushed_at": "2026-12-11T16:28:38Z",
+  "pushed_at": "2026-12-14T19:39:18Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 38040
+  "stars": 38070
  },
  "anthropics/launch-your-agent": {
   "archived": false,
-  "forks": 351,
+  "forks": 352,
   "license": "Apache-2.0",
   "open_issues": 3,
   "pushed_at": "2026-09-23T07:36:41Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1701
+  "stars": 1710
  },
  "anthropics/skills": {
   "archived": false,
-  "forks": 24346,
+  "forks": 24370,
   "license": "none",
-  "open_issues": 1625,
+  "open_issues": 1628,
   "pushed_at": "2026-12-04T17:29:03Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 207853
+  "stars": 208048
  },
  "appeeky/aso-skills": {
   "archived": false,
@@ -360,18 +404,18 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 2414
+  "stars": 2416
  },
  "borghei/Claude-Skills": {
   "archived": false,
-  "forks": 245,
+  "forks": 247,
   "license": "NOASSERTION",
   "open_issues": 1,
   "pushed_at": "2026-12-03T19:11:56Z",
   "release": "v5.1.0",
   "release_at": "2026-12-03T19:11:57Z",
   "renamed_to": null,
-  "stars": 1342
+  "stars": 1346
  },
  "boringmarketer/boring-marketing-skills": {
   "archived": false,
@@ -382,7 +426,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1058
+  "stars": 1060
  },
  "bradfeld/ceos": {
   "archived": false,
@@ -397,25 +441,25 @@
  },
  "coreyhaines31/marketingskills": {
   "archived": false,
-  "forks": 9871,
+  "forks": 9900,
   "license": "MIT",
-  "open_issues": 35,
-  "pushed_at": "2026-12-11T18:26:58Z",
-  "release": "v2.14.59",
-  "release_at": "2026-12-11T04:09:59Z",
+  "open_issues": 30,
+  "pushed_at": "2026-12-14T19:10:48Z",
+  "release": "v2.14.63",
+  "release_at": "2026-12-14T19:10:49Z",
   "renamed_to": null,
-  "stars": 66188
+  "stars": 66315
  },
  "deanpeters/Product-Manager-Skills": {
   "archived": false,
-  "forks": 998,
+  "forks": 997,
   "license": "NOASSERTION",
   "open_issues": 4,
   "pushed_at": "2026-12-11T00:14:52Z",
   "release": "v0.87",
   "release_at": "2026-12-10T23:20:00Z",
   "renamed_to": null,
-  "stars": 8363
+  "stars": 8371
  },
  "elvisun/newsjack": {
   "archived": false,
@@ -426,7 +470,7 @@
   "release": "v0.1.26",
   "release_at": "2026-11-25T22:04:55Z",
   "renamed_to": null,
-  "stars": 1752
+  "stars": 1754
  },
  "emotixco/claude-skills-founder": {
   "archived": false,
@@ -437,7 +481,18 @@
   "release": "v2.4.0",
   "release_at": "2026-11-01T13:24:30Z",
   "renamed_to": null,
-  "stars": 1038
+  "stars": 1050
+ },
+ "ericosiu/ai-marketing-skills": {
+  "archived": false,
+  "forks": 729,
+  "license": "MIT",
+  "open_issues": 22,
+  "pushed_at": "2026-12-13T02:21:05Z",
+  "release": null,
+  "release_at": null,
+  "renamed_to": null,
+  "stars": 3947
  },
  "evolsb/claude-legal-skill": {
   "archived": false,
@@ -448,7 +503,7 @@
   "release": "v3.0.0",
   "release_at": "2026-02-17T14:37:17Z",
   "renamed_to": null,
-  "stars": 536
+  "stars": 535
  },
  "ferdinandobons/startup-skill": {
   "archived": false,
@@ -474,14 +529,14 @@
  },
  "getagentseal/founder-playbook": {
   "archived": false,
-  "forks": 160,
+  "forks": 162,
   "license": "MIT",
   "open_issues": 1,
   "pushed_at": "2026-10-06T21:44:36Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 840
+  "stars": 844
  },
  "gmapsscraper/google-maps-agent-skills": {
   "archived": false,
@@ -503,7 +558,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1400
+  "stars": 1402
  },
  "growthenginenowoslawski/coldoutboundskills": {
   "archived": false,
@@ -518,7 +573,7 @@
  },
  "gtmagents/gtm-agents": {
   "archived": false,
-  "forks": 92,
+  "forks": 91,
   "license": "Apache-2.0",
   "open_issues": 100,
   "pushed_at": "2026-04-03T17:37:23Z",
@@ -551,14 +606,25 @@
  },
  "kostja94/marketing-skills": {
   "archived": false,
-  "forks": 168,
+  "forks": 170,
   "license": "MIT",
-  "open_issues": 8,
+  "open_issues": 9,
   "pushed_at": "2026-12-12T16:05:09Z",
   "release": "v1.0.0",
   "release_at": "2026-03-11T17:50:32Z",
   "renamed_to": null,
-  "stars": 1187
+  "stars": 1188
+ },
+ "lawve-ai/awesome-legal-skills": {
+  "archived": false,
+  "forks": 140,
+  "license": "NOASSERTION",
+  "open_issues": 12,
+  "pushed_at": "2026-12-12T18:38:10Z",
+  "release": null,
+  "release_at": null,
+  "renamed_to": null,
+  "stars": 1017
  },
  "nexscope-ai/Amazon-Skills": {
   "archived": false,
@@ -569,18 +635,18 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 957
+  "stars": 958
  },
  "nexscope-ai/eCommerce-Skills": {
   "archived": false,
-  "forks": 227,
+  "forks": 228,
   "license": "MIT",
   "open_issues": 9,
   "pushed_at": "2026-12-04T08:12:58Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1697
+  "stars": 1703
  },
  "ognjengt/founder-skills": {
   "archived": false,
@@ -591,7 +657,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 731
+  "stars": 732
  },
  "openaccountant/skills": {
   "archived": false,
@@ -602,40 +668,62 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 156
+  "stars": 157
  },
  "openaccountants/openaccountants": {
   "archived": false,
-  "forks": 84,
+  "forks": 85,
   "license": "AGPL-3.0",
-  "open_issues": 83,
-  "pushed_at": "2026-12-13T19:54:01Z",
+  "open_issues": 85,
+  "pushed_at": "2026-12-14T20:34:49Z",
   "release": "v2.4.0",
   "release_at": "2026-11-18T19:53:27Z",
   "renamed_to": null,
-  "stars": 559
+  "stars": 560
  },
  "openai/plugins": {
   "archived": false,
-  "forks": 1154,
+  "forks": 1162,
   "license": "none",
-  "open_issues": 70,
-  "pushed_at": "2026-12-14T07:12:16Z",
+  "open_issues": 69,
+  "pushed_at": "2026-12-14T17:48:59Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 8744
+  "stars": 8781
  },
  "openai/skills": {
   "archived": false,
-  "forks": 2111,
+  "forks": 2207,
   "license": "none",
   "open_issues": 305,
   "pushed_at": "2026-10-28T17:31:41Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 29610
+  "stars": 29800
+ },
+ "rohasnagpal/legal-ai-skills": {
+  "archived": false,
+  "forks": 49,
+  "license": "MIT",
+  "open_issues": 2,
+  "pushed_at": "2026-12-07T16:46:23Z",
+  "release": "v4.8.0",
+  "release_at": "2026-12-07T16:46:24Z",
+  "renamed_to": null,
+  "stars": 237
+ },
+ "sergebulaev/linkedin-skills": {
+  "archived": false,
+  "forks": 1065,
+  "license": "MIT",
+  "open_issues": 8,
+  "pushed_at": "2026-12-08T11:04:59Z",
+  "release": "v1.1.32",
+  "release_at": "2026-12-04T17:18:27Z",
+  "renamed_to": null,
+  "stars": 6602
  },
  "shawnpang/startup-founder-skills": {
   "archived": false,
@@ -646,7 +734,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 407
+  "stars": 408
  },
  "smixs/humanizer-ru": {
   "archived": false,
@@ -657,7 +745,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 245
+  "stars": 248
  },
  "swan-gtm/gtm-skills": {
   "archived": false,
@@ -672,32 +760,32 @@
  },
  "thatrebeccarae/claude-marketing": {
   "archived": false,
-  "forks": 44,
+  "forks": 47,
   "license": "MIT",
-  "open_issues": 1,
+  "open_issues": 2,
   "pushed_at": "2026-12-10T00:42:34Z",
   "release": "v1.9.0",
   "release_at": "2026-12-10T00:42:53Z",
   "renamed_to": null,
-  "stars": 247
+  "stars": 252
  },
  "tradermonty/claude-trading-skills": {
   "archived": false,
-  "forks": 1593,
+  "forks": 1599,
   "license": "MIT",
-  "open_issues": 65,
-  "pushed_at": "2026-12-14T04:26:07Z",
+  "open_issues": 56,
+  "pushed_at": "2026-12-14T20:20:18Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 10929
+  "stars": 10964
  },
  "w95/awesome-claude-corporate-skills": {
   "archived": false,
-  "forks": 82,
+  "forks": 84,
   "license": "MIT",
-  "open_issues": 13,
-  "pushed_at": "2026-02-26T16:14:58Z",
+  "open_issues": 14,
+  "pushed_at": "2026-12-14T12:03:42Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
@@ -712,18 +800,18 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 279
+  "stars": 280
  },
  "wondelai/skills": {
   "archived": false,
-  "forks": 339,
+  "forks": 340,
   "license": "MIT",
   "open_issues": 14,
   "pushed_at": "2026-11-30T18:38:27Z",
   "release": "v1.8.0",
   "release_at": "2026-08-29T23:39:47Z",
   "renamed_to": null,
-  "stars": 3428
+  "stars": 3452
  },
  "zamesin/Next-Move-Theory-Canon-and-Skills": {
   "archived": false,
@@ -734,7 +822,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 496
+  "stars": 497
  },
  "zapier/gtm-cheat-codes": {
   "archived": false,
@@ -745,7 +833,7 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 369
+  "stars": 370
  },
  "zubair-trabzada/ai-agency-claude": {
   "archived": false,
@@ -767,18 +855,18 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1915
+  "stars": 1914
  },
  "zubair-trabzada/ai-marketing-claude": {
   "archived": false,
-  "forks": 746,
+  "forks": 747,
   "license": "MIT",
   "open_issues": 7,
   "pushed_at": "2026-03-02T01:18:40Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 3028
+  "stars": 3032
  },
  "zubair-trabzada/ai-realestate-claude": {
   "archived": false,
@@ -800,17 +888,17 @@
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 1641
+  "stars": 1642
  },
  "zubair-trabzada/geo-seo-claude": {
   "archived": false,
-  "forks": 1820,
+  "forks": 1821,
   "license": "MIT",
   "open_issues": 34,
   "pushed_at": "2026-12-14T06:45:07Z",
   "release": null,
   "release_at": null,
   "renamed_to": null,
-  "stars": 12305
+  "stars": 12315
  }
 }

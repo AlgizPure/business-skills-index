@@ -4,6 +4,15 @@
 
 ## 2026-12-14
 
+- anthropics/knowledge-work-plugins: обновления (push 2026-12-14), звёзды 38040 → 38070
+- coreyhaines31/marketingskills: новый релиз v2.14.63 (2026-12-14)
+- openaccountants/openaccountants: обновления (push 2026-12-14), звёзды 559 → 560
+- openai/plugins: обновления (push 2026-12-14), звёзды 8744 → 8781
+- tradermonty/claude-trading-skills: обновления (push 2026-12-14), звёзды 10929 → 10964
+- w95/awesome-claude-corporate-skills: обновления (push 2026-12-14), звёзды 366 → 366
+
+## 2026-12-14
+
 - AgriciDaniel/claude-ads: обновления (push 2026-12-13), звёзды 11697 → 11760
 - AgriciDaniel/claude-seo: обновления (push 2026-12-13), звёзды 35422 → 35748
 - LeoYeAI/agent-master-skills: новый релиз v0.22.17 (2026-12-13)

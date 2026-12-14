@@ -10,7 +10,7 @@
 | 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
 | 10 | [boringmarketer/boring-marketing-skills](../cards/boringmarketer__boring-marketing-skills.md) | **S** | 80.7 | 8 | — | — | Кандидат | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
 | 12 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
-| 15 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.6 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
+| 14 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.7 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
 | 18 | [CosmoBlk/email-marketing-bible](../cards/CosmoBlk__email-marketing-bible.md) | **A** | 76.3 | 8 | — | — | Кандидат | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
 | 19 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
 | 20 | [smixs/humanizer-ru](../cards/smixs__humanizer-ru.md) | **A** | 75.6 | 8 | — | — | Кандидат | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
@@ -20,16 +20,16 @@
 | 35 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.7 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
 | 39 | [elvisun/newsjack](../cards/elvisun__newsjack.md) | **B** | 68.4 | 7 | — | — | Кандидат | 35 PR-скилов (продублированы в plugins/): мониторинг инфоповодов для newsjacking, поиск журналистов, питчи, f… |
 | 43 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
-| 44 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
-| 45 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
-| 47 | [Illyism/seo-skills](../cards/Illyism__seo-skills.md) | **B** | 64.8 | 6 | — | — | Кандидат | 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновлени… |
+| 44 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.6 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
+| 45 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
+| 47 | [Illyism/seo-skills](../cards/Illyism__seo-skills.md) | **B** | 64.9 | 6 | — | — | Кандидат | 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновлени… |
 | 51 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
 | 53 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.7 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
 | 54 | [OpenClaudia/openclaudia-skills](../cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
 | 59 | [Affitor/affiliate-skills](../cards/Affitor__affiliate-skills.md) | **B** | 60.3 | 6 | — | — | Кандидат | ~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с за… |
 | 64 | [hewi333/Mom-n-Pop-Skills](../cards/hewi333__Mom-n-Pop-Skills.md) | **C** | 56.2 | 6 | — | — | Кандидат | Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «аген… |
-| 69 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
-| 71 | [zubair-trabzada/ai-marketing-claude](../cards/zubair-trabzada__ai-marketing-claude.md) | **C** | 53.9 | 6 | — | — | Кандидат | 15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контен… |
+| 70 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
+| 72 | [zubair-trabzada/ai-marketing-claude](../cards/zubair-trabzada__ai-marketing-claude.md) | **C** | 53.9 | 6 | — | — | Кандидат | 15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контен… |
 | 78 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
 
 ## Кратко по каждому
@@ -100,7 +100,7 @@
 
 Вердикт куратора: Цельная GTM-программа для технических основателей. Единый founder-brief, на который опираются все скилы, нумерованный путь; без тестов, но с релизами.
 
-### [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) — A 78.6
+### [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) — A 78.7
 
 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO и AEO/GEO.
 
@@ -210,6 +210,17 @@
 
 Вердикт куратора: Широкий, методичный, но фрагментирован по репозиториям. Явное разделение фактов и допущений, но часть скилов — заглушки-указатели «moved»; много мелких скилов.
 
+### [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) — B 65.6
+
+~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».
+
+- Board deck и прогноз cash flow
+- Разбор оттока (churn autopsy) и бюджетная оптимизация
+- Аудит доступности сайта и бренд-консистентности
+- Параллельный запуск множества агентов для больших задач
+
+Вердикт куратора: Большой, но разношёрстный каталог. Много references, но качество неоднородно и разброс тем (вплоть до bracket-predictor); мало тестов.
+
 ### [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) — B 65.5
 
 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-магниты ManyChat, sales playbook, growth-эксперименты.
@@ -221,18 +232,7 @@
 
 Вердикт куратора: Широкий практический стек агентства, но часть скилов — воронка в платный шлюз Single Brain. Брать отдельные скилы, проверять сетевые вызовы.
 
-### [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) — B 65.5
-
-~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».
-
-- Board deck и прогноз cash flow
-- Разбор оттока (churn autopsy) и бюджетная оптимизация
-- Аудит доступности сайта и бренд-консистентности
-- Параллельный запуск множества агентов для больших задач
-
-Вердикт куратора: Большой, но разношёрстный каталог. Много references, но качество неоднородно и разброс тем (вплоть до bracket-predictor); мало тестов.
-
-### [Illyism/seo-skills](../cards/Illyism__seo-skills.md) — B 64.8
+### [Illyism/seo-skills](../cards/Illyism__seo-skills.md) — B 64.9
 
 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновление блога, покрытие контента, AI-SEO-отчёт, аутрич, сабмиты в каталоги.
 

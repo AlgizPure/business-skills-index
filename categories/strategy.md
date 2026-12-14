@@ -15,7 +15,7 @@
 | 56 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
 | 61 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
 | 62 | [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) | **C** | 59.6 | 7 | — | — | Кандидат | Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (i… |
-| 74 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
+| 75 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
 
 ## Кратко по каждому
 

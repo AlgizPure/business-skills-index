@@ -7,7 +7,7 @@
 | 4 | [anthropics/skills](../cards/anthropics__skills.md) | **S** | 89.0 | 9 | — | — | Кандидат | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
 | 20 | [smixs/humanizer-ru](../cards/smixs__humanizer-ru.md) | **A** | 75.6 | 8 | — | — | Кандидат | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
 | 21 | [anildash/better-documents](../cards/anildash__better-documents.md) | **A** | 75.2 | 8 | — | — | Кандидат | Скил Анила Дэша, применяющий принципы деловой коммуникации к генерации и ревью документов, презентаций и писе… |
-| 67 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 54.6 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
+| 68 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 54.6 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
 | 80 | [openai/skills](../cards/openai__skills.md) | **D** | 40 | 4 | — | — | Отклонён | Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безоп… |
 
 ## Кратко по каждому

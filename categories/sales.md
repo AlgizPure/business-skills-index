@@ -10,15 +10,15 @@
 | 38 | [swan-gtm/gtm-skills](../cards/swan-gtm__gtm-skills.md) | **B** | 68.7 | 7 | — | — | Наблюдаем | Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM… |
 | 41 | [Jakeschincariol/whale-skill](../cards/Jakeschincariol__whale-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа… |
 | 42 | [Jakeschincariol/closer-skill](../cards/Jakeschincariol__closer-skill.md) | **B** | 68.2 | 7 | — | — | Кандидат | 11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонк… |
-| 44 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
-| 45 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.5 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
+| 44 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.6 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
+| 45 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
 | 48 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
 | 51 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
 | 57 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
 | 61 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
-| 65 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
-| 69 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
-| 72 | [zubair-trabzada/ai-sales-team-claude](../cards/zubair-trabzada__ai-sales-team-claude.md) | **C** | 53.0 | 6 | — | — | Кандидат | 14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка… |
+| 66 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
+| 70 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
+| 73 | [zubair-trabzada/ai-sales-team-claude](../cards/zubair-trabzada__ai-sales-team-claude.md) | **C** | 53.0 | 6 | — | — | Кандидат | 14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка… |
 | 78 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
 | 82 | [gmapsscraper/google-maps-agent-skills](../cards/gmapsscraper__google-maps-agent-skills.md) | **D** | 32.6 | 4 | — | — | Отклонён | 8 скилов для лидогенерации по Google Maps: выгрузка компаний, извлечение email, анализ отзывов и конкурентов,… |
 
@@ -90,6 +90,17 @@
 
 Вердикт куратора: Продуманный sales-стек с тестами, но молодой репо. Единый общий модуль deals.py, unit-тесты к скриптам, human-in-the-loop; один большой коммит без истории.
 
+### [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) — B 65.6
+
+~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».
+
+- Board deck и прогноз cash flow
+- Разбор оттока (churn autopsy) и бюджетная оптимизация
+- Аудит доступности сайта и бренд-консистентности
+- Параллельный запуск множества агентов для больших задач
+
+Вердикт куратора: Большой, но разношёрстный каталог. Много references, но качество неоднородно и разброс тем (вплоть до bracket-predictor); мало тестов.
+
 ### [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) — B 65.5
 
 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-магниты ManyChat, sales playbook, growth-эксперименты.
@@ -100,17 +111,6 @@
 - Sales playbook
 
 Вердикт куратора: Широкий практический стек агентства, но часть скилов — воронка в платный шлюз Single Brain. Брать отдельные скилы, проверять сетевые вызовы.
-
-### [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) — B 65.5
-
-~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».
-
-- Board deck и прогноз cash flow
-- Разбор оттока (churn autopsy) и бюджетная оптимизация
-- Аудит доступности сайта и бренд-консистентности
-- Параллельный запуск множества агентов для больших задач
-
-Вердикт куратора: Большой, но разношёрстный каталог. Много references, но качество неоднородно и разброс тем (вплоть до bracket-predictor); мало тестов.
 
 ### [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) — B 64.7
 
