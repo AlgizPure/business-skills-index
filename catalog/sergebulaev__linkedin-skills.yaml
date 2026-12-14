@@ -1,0 +1,48 @@
+repo: sergebulaev/linkedin-skills
+category: social
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: '12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee advocacy; снимают признаки AI и ждут одобрения перед публикацией.'
+use_cases_ru:
+- Посты LinkedIn для эксперта или основателя
+- Ответы и комментарии
+- Оптимизация профиля
+- План недели
+key_skills:
+- linkedin-reply-handler
+- linkedin-profile-optimizer
+- linkedin-engager-analytics
+- linkedin-employee-advocacy
+- linkedin-thread-monitor
+skills_count: 12
+format: claude-plugin
+language: en
+install: '/plugin marketplace add sergebulaev/linkedin-skills; Codex: codex plugin marketplace add sergebulaev/linkedin-skills'
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- опционально Publora для автопубликации
+security_ru: curl|sh нет; публикация только через опциональный сервис Publora; README соседнего набора называет «400+ звёзд» при 6,5k на GitHub — следить за динамикой
+stars: 6586
+last_update: '2026-12-08'
+curator:
+  score: 7
+  reviewed_at: '2026-12-14'
+  verdict_ru: Аккуратный набор с одобрением перед публикацией и семейством под X, Instagram, TikTok. Сравнить с linkedin-agent-skill Jake Schincariol.
+  evidence: Прочитаны README и список SKILL.md через git clone. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из подборки collections/content-autopilot.md), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

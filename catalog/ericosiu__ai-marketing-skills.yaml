@@ -1,0 +1,62 @@
+repo: ericosiu/ai-marketing-skills
+category: marketing
+also:
+- seo
+- sales
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-магниты ManyChat, sales playbook, growth-эксперименты.'
+use_cases_ru:
+- SEO/AEO-операции и разрыв страниц
+- Видео- и short-form-пайплайн
+- Конкурентный разбор YouTube
+- Sales playbook
+key_skills:
+- seo-ops
+- video-content-engine
+- short-form-pipeline
+- hook-steal-engine
+- yt-competitive-analysis
+- page-gap-rebuild
+- sales-playbook
+- content-eval
+skills_count: 55
+format: skill-md
+language: en
+install: npx skills add ericosiu/ai-marketing-skills (Node.js ≥ 22.20); можно по одному скилу
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- многие скилы — Python и env-ключи
+- gateway.singlebrain.com (MCP и регистрация)
+risk_flags:
+- многие скилы ведут на MCP и регистрацию gateway.singlebrain.com (агентство автора, UTM-ссылки)
+security_ru: curl|sh нет; около 90 файлов читают env-ключи; MCP-шлюз автора — передача данных третьей стороне
+stars: 3944
+last_update: '2026-12-13'
+curator:
+  score: 6
+  reviewed_at: '2026-12-14'
+  verdict_ru: Широкий практический стек агентства, но часть скилов — воронка в платный шлюз Single Brain. Брать отдельные скилы, проверять сетевые вызовы.
+  evidence: Прочитаны README и выборка SKILL.md (video-content-engine) через git clone; посчитаны внешние хосты. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из предложения сессии 2026-12-11), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: mixed
+  summary_ru: Обсуждение на r/ClaudeGTM как открытый стек агентства; отзывов о применении не найдено.
+  pros_ru:
+  - Реальные процессы агентства
+  - Активно обновляется
+  cons_ru:
+  - Привязка к шлюзу Single Brain
+  sources:
+  - title: 'r/ClaudeGTM: a marketing agency just open-sourced its entire stack'
+    url: https://www.reddit.com/r/ClaudeGTM/comments/1sb6ovn/a_marketing_agency_just_opensourced_its_entire/
+    date: null
+    type: reddit

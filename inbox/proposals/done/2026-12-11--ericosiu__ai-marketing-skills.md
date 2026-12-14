@@ -1,4 +1,7 @@
 ---
+decision: accepted
+decision_note: "Добавлен как candidate, 6/10; флаг: воронка в gateway.singlebrain.com."
+decided_at: '2026-12-14'
 type: new
 repo: ericosiu/ai-marketing-skills
 category: tbd

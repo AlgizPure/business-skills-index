@@ -1,4 +1,7 @@
 ---
+decision: accepted
+decision_note: "Добавлен как candidate, 5/10; права РФ нет, установка промптом агенту."
+decided_at: '2026-12-14'
 type: new
 repo: rohasnagpal/legal-ai-skills
 category: tbd

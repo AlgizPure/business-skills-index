@@ -1,0 +1,52 @@
+repo: ScrapeCreators/social-media-research-skills
+category: social
+also:
+- marketing
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки, тренды, расшифровки, поиск инфлюенсеров — на данных платного API ScrapeCreators.'
+use_cases_ru:
+- Поиск взлетевших постов конкурентов
+- Разбор комментариев аудитории
+- Разбор рекламы конкурентов
+- Проверка спроса на продукт
+key_skills:
+- outlier-post-finder
+- comment-mining
+- competitor-social-research
+- ad-library-teardown
+- trend-discovery
+- audience-research
+skills_count: 13
+format: skill-md
+language: en
+install: npx skills add ScrapeCreators/social-media-research-skills; нужен ключ ScrapeCreators
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- платный API ScrapeCreators (ключ в env)
+risk_flags:
+- данные только через платный API ScrapeCreators
+- 'сбор данных с площадок: риск нарушения их ToS'
+security_ru: curl|sh нет; ключ API в переменной окружения; запросы уходят на scrapecreators.com
+stars: 9447
+last_update: '2026-12-11'
+curator:
+  score: 6
+  reviewed_at: '2026-12-14'
+  verdict_ru: Полезный слой анализа конкурентов и трендов для контент-процесса, но это витрина платного API и юридически серая зона. Близкий аналог — ScrapeAtlas.
+  evidence: Прочитаны README и список SKILL.md через git clone. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из скана 2026-12-14), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

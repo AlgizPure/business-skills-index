@@ -1,0 +1,52 @@
+repo: AgriciDaniel/claude-blog
+category: marketing
+also:
+- seo
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Писатель блога для Claude Code: исследование свежих источников, answer-first статья, SEO/GEO-проверка, оценка независимым ревьюером из 100 и пять проверок перед выдачей; HTML/PDF, обложка, локализация, аудио.'
+use_cases_ru:
+- Профессиональная статья для блога клиента
+- Рерайт и обновление старых постов
+- Факт-чек и проверка каннибализации
+- Мультиязычная публикация
+key_skills:
+- blog-write
+- blog-brief
+- blog-outline
+- blog-factcheck
+- blog-rewrite
+- blog-localize
+- blog-cannibalization
+- blog-brand
+skills_count: 33
+format: claude-plugin
+language: en
+install: /plugin marketplace add AgriciDaniel/claude-blog; см. README
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- опционально Google AI Studio/Gemini (изображения)
+- claude-seo для части проверок
+security_ru: Исходный curl|bash-установщик в blog-multilingual удалён (SKILL.md, стр. 40); скрытого промо при беглом поиске не найдено, но автор тот же, что у claude-seo с промо-ссылкой — проверять готовые тексты
+stars: 3101
+last_update: '2026-12-13'
+curator:
+  score: 7
+  reviewed_at: '2026-12-14'
+  verdict_ru: Самый живой открытый набор для статей с проверками качества. Тот же автор, что claude-seo, поэтому выход проверять на чужие ссылки.
+  evidence: Прочитаны README и SKILL.md blog-multilingual через git clone; поиск промо-футеров и установщиков. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из скана 2026-12-11 и подборки collections/content-autopilot.md), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

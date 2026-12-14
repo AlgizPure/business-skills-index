@@ -1,0 +1,59 @@
+repo: Jakeschincariol/youtube-agent-skill
+category: social
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + превью», разбор удержания из экспорта, монтажный лист, поиск Shorts в длинном видео, ниша по выбросам относительно канала.'
+use_cases_ru:
+- Сценарий и хук ролика
+- Проверка заголовка и превью
+- Разбор удержания по экспорту YouTube Studio
+- Нарезка Shorts из длинного видео
+key_skills:
+- yt-script
+- yt-package
+- yt-retention
+- yt-shorts
+- yt-viral
+- yt-seo
+- yt-plan
+- yt-edit
+skills_count: 11
+format: claude-plugin
+language: en
+install: /plugin marketplace add Jakeschincariol/youtube-agent-skill && /plugin install youtube-agent; или скопировать skills/* в ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- без API-ключей и внешних сервисов (по README)
+security_ru: Сетевых вызовов и установщиков не замечено; 169 открытых issues в основном мусорные
+stars: 9967
+last_update: '2026-09-16'
+curator:
+  score: 7
+  reviewed_at: '2026-12-14'
+  verdict_ru: 'Сильный набор того же автора, что instagram/linkedin-agent-skill: пишет, но не публикует. После создания не обновлялся, issues засорены спамом.'
+  evidence: Прочитаны README и список SKILL.md через git clone; проверены открытые issues. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из предложения сессии 2026-12-11), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: positive
+  summary_ru: Обсуждался на r/AI_Agents как находка для YouTube-авторов; независимых разборов качества нет.
+  pros_ru:
+  - Без ключей и подписок
+  - Ничего не публикует без человека
+  cons_ru:
+  - Один коммит
+  - Спам в issues
+  sources:
+  - title: 'r/AI_Agents: 11 agent skills for YouTube creators'
+    url: https://www.reddit.com/r/AI_Agents/comments/1xgsy20/a_github_find_11_agent_skills_for_youtube_creators/
+    date: null
+    type: reddit

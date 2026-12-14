@@ -1,0 +1,56 @@
+repo: rohasnagpal/legal-ai-skills
+category: legal
+also:
+- documents
+status: candidate
+type: community
+used_in: []
+purpose_ru: '~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный уклон в право Индии), проверка юрисдикции перед применением норм, data room с цитированием.'
+use_cases_ru:
+- Первичный разбор договора и претензии
+- Чек-листы комплаенса по юрисдикции
+- Черновики писем и процессуальных документов
+- Data room с цитируемым поиском
+key_skills:
+- engagement-letter-drafter
+- demand-notice-drafter
+- regulatory-change-monitor
+- procedural-order-drafter
+skills_count: 497
+format: claude-plugin
+language: en
+install: по README — попросить Claude Code/Codex «Install Legal AI Skills from <repo>» (агент ставит сам); надёжнее вручную через /plugin
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python-скрипты для data room
+risk_flags:
+- 'установка через промпт агенту: агент сам решает, что выполнять'
+security_ru: curl|sh нет; российского права нет — для РФ только как шаблоны
+stars: 235
+last_update: '2026-12-07'
+curator:
+  score: 5
+  reviewed_at: '2026-12-14'
+  verdict_ru: Большая и активно развиваемая библиотека, но объём важнее глубины, а для РФ и США применимо ограниченно. Интересна как структура для legal-ai проекта.
+  evidence: Прочитаны README и список SKILL.md через git clone. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из предложения сессии 2026-12-11), статус candidate, оценка 5/10.'
+reviews:
+  sentiment: positive
+  summary_ru: Пост на r/ClaudeAI «160 legal AI skills»; содержательных разборов юристов не найдено.
+  pros_ru:
+  - Проверка юрисдикции перед применением норм
+  cons_ru:
+  - Нет права РФ
+  - Огромный объём
+  sources:
+  - title: 'r/ClaudeAI: 160 legal AI skills for Claude'
+    url: https://www.reddit.com/r/ClaudeAI/comments/1wcbzlr/160_legal_ai_skills_for_claude/
+    date: null
+    type: reddit

@@ -1,4 +1,7 @@
 ---
+decision: rejected
+decision_note: "Нет SKILL.md: это приложение и референсная архитектура, а не набор скилов. Связанный cre-agent-skills уже в каталоге."
+decided_at: '2026-12-14'
 type: new
 repo: ahacker-1/cre-acquisition-orchestrator
 category: tbd

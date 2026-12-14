@@ -1,0 +1,51 @@
+repo: Illyism/seo-skills
+category: seo
+also:
+- marketing
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновление блога, покрытие контента, AI-SEO-отчёт, аутрич, сабмиты в каталоги.'
+use_cases_ru:
+- Технический SEO-аудит сайта в репо
+- Обновление старых статей
+- Отчёт по AI-видимости
+- Подготовка аутрича
+key_skills:
+- google-search-console
+- blog-refresher
+- content-coverage
+- ai-seo-report
+- honest-link-outreach
+- directory-submissions
+skills_count: 32
+format: skill-md
+language: en
+install: npx skills add Illyism/seo-skills [--skill <name>]
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- часть скилов — Ahrefs/DataForSEO
+risk_flags:
+- в скилах десятки ссылок на продукты автора (linkdr.com, aiseotracker.com)
+security_ru: curl|sh нет; сетевые вызовы через внешние SEO-API по ключам
+stars: 2498
+last_update: '2026-12-14'
+curator:
+  score: 6
+  reviewed_at: '2026-12-14'
+  verdict_ru: Практичный формат «результат — PR», но заметное продвижение собственных сервисов автора.
+  evidence: Прочитаны README и список SKILL.md через git clone; посчитаны внешние хосты. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из скана 2026-12-11), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

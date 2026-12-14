@@ -1,4 +1,7 @@
 ---
+decision: rejected
+decision_note: "Нет LICENSE, один скил, ★33. Вернёмся при появлении лицензии."
+decided_at: '2026-12-14'
 type: new
 repo: vagabond911/aso-auditor
 category: tbd

@@ -1,4 +1,7 @@
 ---
+decision: accepted
+decision_note: "Добавлен как candidate, оценка 7/10."
+decided_at: '2026-12-14'
 type: new
 repo: Jakeschincariol/youtube-agent-skill
 category: tbd

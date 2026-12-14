@@ -1,0 +1,45 @@
+repo: lawve-ai/awesome-legal-skills
+category: collections
+also:
+- legal
+status: candidate
+type: collection
+used_in: []
+purpose_ru: Курируемая коллекция ~650 юридических скилов от практикующих юристов и legaltech-команд по отраслям права и юрисдикциям; синхронизируется с lawve.ai.
+use_cases_ru:
+- Поиск готового юридического скила под задачу
+- Примеры структуры legal-скилов для своего проекта
+key_skills:
+- skill-security-auditor-lawve
+skills_count: 649
+format: mixed
+language: en, fr, fi, de и др.
+install: брать отдельные скилы из plugins/*/skills вручную
+agents:
+  claude-code: by-standard
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: NOASSERTION
+deps:
+- зависят от конкретного скила
+risk_flags:
+- смешанные лицензии авторов, общий LICENSE не распознан
+- часть скилов ведёт на сервисы авторов (gibcheck.com, legaled.ai)
+security_ru: Есть собственный скил-аудитор безопасности; качество отдельных скилов неоднородно
+stars: 1017
+last_update: '2026-12-12'
+curator:
+  score: 5
+  reviewed_at: '2026-12-14'
+  verdict_ru: Лучшая точка входа в открытые legal-скилы, но это сборник с разной лицензией и качеством. Для legal-ai проекта — как источник образцов.
+  evidence: Прочитаны README и структура plugins/ через git clone. В работе не запускался.
+  history:
+  - '2026-12-14: добавлен в индекс (из скана 2026-12-14), статус candidate, оценка 5/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

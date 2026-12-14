@@ -5,15 +5,15 @@
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 11 | [emotixco/claude-skills-founder](../cards/emotixco__claude-skills-founder.md) | **S** | 80.6 | 8 | — | — | Кандидат | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
-| 21 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
-| 23 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.2 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
-| 34 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
-| 35 | [whawkinsiv/solo-founder-skills](../cards/whawkinsiv__solo-founder-skills.md) | **B** | 68.8 | 7 | — | — | Кандидат | 21 скил для соло-основателя SaaS по принципу «продай до того, как строишь»: путь от валидации и первых 10 кли… |
-| 37 | [anthropics/launch-your-agent](../cards/anthropics__launch-your-agent.md) | **B** | 68.3 | 7 | — | — | Кандидат | Обучающий скил, проводящий основателя от идеи до работающего Claude Managed Agent: интервью, scope v0, запуск… |
-| 38 | [Jakeschincariol/whale-skill](../cards/Jakeschincariol__whale-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа… |
-| 60 | [ognjengt/founder-skills](../cards/ognjengt__founder-skills.md) | **C** | 54.9 | 6 | — | — | Наблюдаем | 15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообра… |
-| 61 | [MaxKmet/idea-validation-agents](../cards/MaxKmet__idea-validation-agents.md) | **C** | 54.5 | 6 | — | — | Кандидат | Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и… |
-| 63 | [shawnpang/startup-founder-skills](../cards/shawnpang__startup-founder-skills.md) | **C** | 54.1 | 6 | — | — | Кандидат | 50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и р… |
+| 24 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
+| 26 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.2 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
+| 36 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
+| 37 | [whawkinsiv/solo-founder-skills](../cards/whawkinsiv__solo-founder-skills.md) | **B** | 68.8 | 7 | — | — | Кандидат | 21 скил для соло-основателя SaaS по принципу «продай до того, как строишь»: путь от валидации и первых 10 кли… |
+| 40 | [anthropics/launch-your-agent](../cards/anthropics__launch-your-agent.md) | **B** | 68.3 | 7 | — | — | Кандидат | Обучающий скил, проводящий основателя от идеи до работающего Claude Managed Agent: интервью, scope v0, запуск… |
+| 41 | [Jakeschincariol/whale-skill](../cards/Jakeschincariol__whale-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа… |
+| 66 | [ognjengt/founder-skills](../cards/ognjengt__founder-skills.md) | **C** | 54.9 | 6 | — | — | Наблюдаем | 15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообра… |
+| 68 | [MaxKmet/idea-validation-agents](../cards/MaxKmet__idea-validation-agents.md) | **C** | 54.5 | 6 | — | — | Кандидат | Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и… |
+| 70 | [shawnpang/startup-founder-skills](../cards/shawnpang__startup-founder-skills.md) | **C** | 54.1 | 6 | — | — | Кандидат | 50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и р… |
 
 ## Кратко по каждому
 
