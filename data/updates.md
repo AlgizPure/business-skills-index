@@ -4,6 +4,13 @@
 
 ## 2026-12-21
 
+- VoltAgent/awesome-agent-skills: обновления (push 2026-12-21), звёзды 38373 → 38385
+- openaccountants/openaccountants: обновления (push 2026-12-21), звёзды 570 → 571
+- swan-gtm/gtm-skills: обновления (push 2026-12-21), звёзды 257 → 257
+- tradermonty/claude-trading-skills: обновления (push 2026-12-21), звёзды 11141 → 11144
+
+## 2026-12-21
+
 - AIDevGTM/gtm-cofounder: обновления (push 2026-12-15), звёзды 352 → 353
 - AgriciDaniel/claude-blog: новый релиз v2.4.1 (2026-12-15)
 - AgriciDaniel/claude-seo: новый релиз v3.0.0 (2026-12-14)
