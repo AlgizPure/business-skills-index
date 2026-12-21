@@ -39,11 +39,12 @@ stars: 65694
 last_update: '2026-12-11'
 curator:
   score: 9
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-21'
   verdict_ru: 'Эталон маркетинговых скилов: 53 скила, частые релизы, регрессионные evals. Для Heard & Booked и Deep & Bold подходят cro, copywriting, pricing, launch и cold-email. В README есть партнёрские ссылки; уязвимость SSRF в teardown.mjs закрыта (#1094).'
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+  - '2026-12-21: добавлен флаг: смёржен PR #1223 (https://github.com/coreyhaines31/marketingskills/pull/1223) с партнёром AdPlug, продолжается поток вендорских PR (#1205); противоречие guardrail по role-адресам в prospecting (#1227). Оценка без изменений.'
 reviews:
   sentiment: positive
   summary_ru: 'Самый популярный маркетинговый набор (≈66K звёзд): CRO, копирайтинг, SEO, email, paid, pricing и т.д. Независимый обзор aiparabellum после теста называет скиллы конкретными, короткими и честными о пробелах; на Reddit его рекомендуют маркетологам как первый выбор. SkillCritic — recommended с оговоркой прочитать раскрытие партнёрств.'
@@ -55,6 +56,7 @@ reviews:
   - Есть партнёрские/реферальные упоминания сервисов
   - Отдельные скрипты имели уязвимости (SSRF в teardown.mjs, исправлено)
   - Ориентирован на SaaS/B2B
+  - Вендорские партнёрства внутри скилов
   sources:
   - title: Corey Haines Marketing Skills for Claude Code (review)
     url: https://aiparabellum.com/corey-haines-marketing-skills-for-claude-code/
@@ -80,3 +82,13 @@ reviews:
     url: https://github.com/coreyhaines31/marketingskills/issues/931
     date: null
     type: issue
+  - title: 'PR #1223: AdPlug partner'
+    url: https://github.com/coreyhaines31/marketingskills/pull/1223
+    date: '2026-12-17'
+    type: issue
+  - title: 'Issue #1227: role-address guardrail conflict'
+    url: https://github.com/coreyhaines31/marketingskills/issues/1227
+    date: '2026-12-18'
+    type: issue
+risk_flags:
+- 'партнёрские интеграции вендоров внутри скилов (AdPlug, PR #1223) и поток промо-PR'

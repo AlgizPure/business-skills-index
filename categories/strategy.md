@@ -1,6 +1,6 @@
 # Стратегия и консалтинг
 
-Раздел: Анализ бизнеса. Позиций: 12. Обновлено: 2026-12-21.
+Раздел: Анализ бизнеса. Позиций: 13. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
@@ -10,12 +10,13 @@
 | 10 | [emotixco/claude-skills-founder](../cards/emotixco__claude-skills-founder.md) | **S** | 80.7 | 8 | — | — | Кандидат | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
 | 23 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
 | 25 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.3 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
-| 30 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.4 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
-| 54 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
-| 59 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
-| 60 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **C** | 59.8 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
-| 61 | [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) | **C** | 59.7 | 7 | — | — | Кандидат | Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (i… |
-| 75 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
+| 29 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.4 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
+| 32 | [David-Precoil/testing-business-ideas-with-claude](../cards/David-Precoil__testing-business-ideas-with-claude.md) | **B** | 69.8 | 7 | — | — | Кандидат | Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test… |
+| 57 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
+| 62 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
+| 63 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **C** | 59.8 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
+| 64 | [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) | **C** | 59.7 | 7 | — | — | Кандидат | Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (i… |
+| 79 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
 
 ## Кратко по каждому
 
@@ -95,6 +96,16 @@
 - Продажи по SPIN
 
 Вердикт куратора: Полезные выжимки книг с кейсами, без тестов. Каждый скил с examples и cases, есть роутер; вопрос авторских прав при пересказе книг.
+
+### [David-Precoil/testing-business-ideas-with-claude](../cards/David-Precoil__testing-business-ideas-with-claude.md) — B 69.8
+
+Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test — достаёт допущения из идеи или канвы, раскладывает по желательности, жизнеспособности и реализуемости, выбирает самые рискованные и предлагает эксперименты.
+
+- Проверка новой услуги или продукта до вложений
+- Разбор Business Model Canvas клиента
+- Подготовка плана экспериментов для МСБ
+
+Вердикт куратора: Авторская методика из первоисточника: строгие правила классификации допущений и спокойный тон. Узкий, но качественный инструмент для консалтинга и проверки ниш.
 
 ### [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) — B 61.1
 

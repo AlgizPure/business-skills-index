@@ -1,0 +1,41 @@
+repo: felixleezd/cold-message-writer
+category: sales
+also: []
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Скил для холодных сообщений в email, LinkedIn и X DM: хук о получателе, снятие возражения, короткий запрос, цепочка дожима и шаблоны по ситуациям.'
+use_cases_ru:
+- Холодные письма местному бизнесу США
+- Сообщения в LinkedIn для консалтинга
+- Цепочка follow-up
+key_skills:
+- cold-message-writer
+skills_count: 1
+format: skill-md
+language: en
+install: скопировать SKILL.md и references/ в ~/.claude/skills/cold-message-writer/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps: []
+security_ru: Только инструкции и шаблоны, без скриптов
+stars: 50
+last_update: '2026-12-16'
+curator:
+  score: 6
+  reviewed_at: '2026-12-21'
+  verdict_ru: Компактный и практичный скил для персонализированного аутрича; полезен как дополнение к coldoutboundskills.
+  evidence: Прочитан README через git clone. В работе не запускался.
+  history:
+  - '2026-12-21: добавлен в индекс (из скана 2026-12-21), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

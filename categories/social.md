@@ -1,15 +1,17 @@
 # Соцсети
 
-Раздел: Рост и заработок. Позиций: 6. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 8. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 19 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
+| 18 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
 | 33 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.7 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
 | 35 | [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) | **B** | 69.4 | 7 | — | — | Кандидат | 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + прев… |
 | 42 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **B** | 68.2 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
 | 43 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
 | 52 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.8 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
+| 53 | [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) | **B** | 63.7 | 6 | — | — | Кандидат | Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью,… |
+| 78 | [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) | **C** | 52.7 | 5 | — | — | Кандидат | 11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-t… |
 
 ## Кратко по каждому
 
@@ -78,4 +80,24 @@
 - Проверка спроса на продукт
 
 Вердикт куратора: Полезный слой анализа конкурентов и трендов для контент-процесса, но это витрина платного API и юридически серая зона. Близкий аналог — ScrapeAtlas.
+
+### [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) — B 63.7
+
+Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью, стратегия, Shorts, аналитика, монетизация, перепаковка в другие площадки.
+
+- Аудит YouTube-канала клиента
+- SEO-пакет ролика
+- Перепаковка видео в посты и рассылку
+
+Вердикт куратора: Добротная альтернатива youtube-agent-skill, тот же автор, что claude-seo и claude-blog. Сравнивать оба набора на одном канале.
+
+### [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) — C 52.7
+
+11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-to-DM, реклама, голосовой агент, отчёты клиентам.
+
+- White-label инструмент соцсетей для клиентов агентства
+- Comment-to-DM воронка
+- Голосовой агент на звонки
+
+Вердикт куратора: Интересен как образец white-label сборки для агентства, но работает только на Zernio. Пересекается с HighLevel, поэтому для Heard & Booked скорее как референс.
 

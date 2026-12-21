@@ -1,12 +1,13 @@
 # E-commerce и маркетплейсы
 
-Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 4. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 28 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
-| 56 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.5 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
-| 63 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.4 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
+| 27 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
+| 59 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.5 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
+| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.2 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
+| 67 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.4 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
 
 ## Кратко по каждому
 
@@ -31,6 +32,16 @@
 - Стратегия рекламы Amazon PPC
 
 Вердикт куратора: Полезный нишевый справочник без данных. Аккуратные однотипные скилы, без тестов; ценность ограничена без живых данных.
+
+### [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) — C 59.2
+
+11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.
+
+- Проверка товарной ниши
+- Разбор рекламы конкурентов
+- Расчёт маржи после комиссий
+
+Вердикт куратора: Тот же автор, что founder-skill и youtube-agent-skill; полный цикл «найти — разобрать — запустить», но молодой репозиторий и юридически скользкая идея клонирования.
 
 ### [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) — C 57.4
 

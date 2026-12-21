@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/alirezarezvani/claude-skills) · Категория: [Сборники и каталоги](../categories/collections.md) · [Стратегия и консалтинг](../categories/strategy.md) · [Маркетинг и контент](../categories/marketing.md)
 
-**Тир S · 82.4/100 · место 7 из 82** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 82.4/100 · место 7 из 87** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -57,7 +57,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-8/10, проверено 2026-12-11. Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
+8/10, проверено 2026-12-21. Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -81,6 +81,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [GitHub issue #1207: skills fabricate testimonials](https://github.com/alirezarezvani/claude-skills/issues/1207) — issue
 - [GitHub issue #1196: Windows symlinks break script paths](https://github.com/alirezarezvani/claude-skills/issues/1196) — issue
 - [GitHub issue #1001: AI Skill Shield scan report](https://github.com/alirezarezvani/claude-skills/issues/1001) — issue
+- [Issue #1218: GPU cost underestimated](https://github.com/alirezarezvani/claude-skills/issues/1218) — issue, 2026-12-15
 
 ## Отзывы сессий
 
@@ -89,4 +90,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 8/10.
+- 2026-12-21: issue #1218 (https://github.com/alirezarezvani/claude-skills/issues/1218): chief-ai-officer-advisor занижал стоимость self-hosted GPU до 4 раз, фикс в PR #1224. Оценка без изменений.
 

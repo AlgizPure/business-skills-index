@@ -1,10 +1,10 @@
 # Продажи, outbound, GTM
 
-Раздел: Рост и заработок. Позиций: 17. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 18. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
+| 2 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
 | 11 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
 | 24 | [growthenginenowoslawski/coldoutboundskills](../cards/growthenginenowoslawski__coldoutboundskills.md) | **A** | 73.4 | 7 | — | — | Кандидат | ~31 скил и 19 signal-плейбуков для холодного email: ICP, лид-магниты, стратегия, сбор лидов (Prospeo, Google… |
 | 37 | [swan-gtm/gtm-skills](../cards/swan-gtm__gtm-skills.md) | **B** | 68.7 | 7 | — | — | Наблюдаем | Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM… |
@@ -14,13 +14,14 @@
 | 45 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
 | 48 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
 | 50 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.1 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
-| 55 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
-| 59 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
-| 66 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
-| 70 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
-| 73 | [zubair-trabzada/ai-sales-team-claude](../cards/zubair-trabzada__ai-sales-team-claude.md) | **C** | 53.0 | 6 | — | — | Кандидат | 14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка… |
-| 78 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
-| 82 | [gmapsscraper/google-maps-agent-skills](../cards/gmapsscraper__google-maps-agent-skills.md) | **D** | 32.6 | 4 | — | — | Отклонён | 8 скилов для лидогенерации по Google Maps: выгрузка компаний, извлечение email, анализ отзывов и конкурентов,… |
+| 56 | [felixleezd/cold-message-writer](../cards/felixleezd__cold-message-writer.md) | **B** | 62.5 | 6 | — | — | Кандидат | Скил для холодных сообщений в email, LinkedIn и X DM: хук о получателе, снятие возражения, короткий запрос, ц… |
+| 58 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
+| 62 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
+| 70 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
+| 74 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
+| 77 | [zubair-trabzada/ai-sales-team-claude](../cards/zubair-trabzada__ai-sales-team-claude.md) | **C** | 53.0 | 6 | — | — | Кандидат | 14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка… |
+| 83 | [zubair-trabzada/ai-agency-claude](../cards/zubair-trabzada__ai-agency-claude.md) | **D** | 42.9 | 5 | — | — | Наблюдаем | Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизне… |
+| 87 | [gmapsscraper/google-maps-agent-skills](../cards/gmapsscraper__google-maps-agent-skills.md) | **D** | 32.6 | 4 | — | — | Отклонён | 8 скилов для лидогенерации по Google Maps: выгрузка компаний, извлечение email, анализ отзывов и конкурентов,… |
 
 ## Кратко по каждому
 
@@ -133,6 +134,16 @@
 - Исследование бренда и конкурентов
 
 Вердикт куратора: Богатый, но вендор-центричный и захламлённый. Масштабный, с evals и шаблоном скилов, но много legacy/retired-скилов и сильная привязка к платформе.
+
+### [felixleezd/cold-message-writer](../cards/felixleezd__cold-message-writer.md) — B 62.5
+
+Скил для холодных сообщений в email, LinkedIn и X DM: хук о получателе, снятие возражения, короткий запрос, цепочка дожима и шаблоны по ситуациям.
+
+- Холодные письма местному бизнесу США
+- Сообщения в LinkedIn для консалтинга
+- Цепочка follow-up
+
+Вердикт куратора: Компактный и практичный скил для персонализированного аутрича; полезен как дополнение к coldoutboundskills.
 
 ### [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) — B 61.1
 

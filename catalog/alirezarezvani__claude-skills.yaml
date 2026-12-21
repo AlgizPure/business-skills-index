@@ -44,11 +44,12 @@ stars: 31166
 last_update: '2026-12-05'
 curator:
   score: 8
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-21'
   verdict_ru: Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+  - '2026-12-21: issue #1218 (https://github.com/alirezarezvani/claude-skills/issues/1218): chief-ai-officer-advisor занижал стоимость self-hosted GPU до 4 раз, фикс в PR #1224. Оценка без изменений.'
 reviews:
   sentiment: mixed
   summary_ru: 'Огромная библиотека (сотни скиллов для маркетинга, C-level, PM, compliance и т.д.). SkillCritic: «широко, но неглубоко», много пересечений, установщик curl|sh и zip-бинарники. В issues — скиллы, которые выдумывают отзывы/кейсы, и поломки на Windows.'
@@ -83,4 +84,8 @@ reviews:
   - title: 'GitHub issue #1001: AI Skill Shield scan report'
     url: https://github.com/alirezarezvani/claude-skills/issues/1001
     date: null
+    type: issue
+  - title: 'Issue #1218: GPU cost underestimated'
+    url: https://github.com/alirezarezvani/claude-skills/issues/1218
+    date: '2026-12-15'
     type: issue

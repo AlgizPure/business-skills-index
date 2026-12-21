@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/openaccountants/openaccountants) · Категория: [Финансы, учёт, налоги](../categories/finance.md) · [Право и комплаенс](../categories/legal.md)
 
-**Тир A · 76.8/100 · место 17 из 82** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир A · 73.8/100 · место 22 из 87** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -51,11 +51,12 @@ declared — заявлено автором; by-standard — по открыт�
 
 - Зависимость: MCP-сервер/плагин OpenAccountants для актуальных одобренных версий; лицензия AGPL-3.0 (код) + собственная лицензия на контент
 - Риск: hosted MCP отправляет налоговые вопросы третьей стороне
+- Риск: Bloom Security: скилы ссылаются на регистрируемые чужие GitHub-репозитории (rotsquatting, slovakia-pit и ещё 4)
 - Безопасность: установка через curl \| sh (скрипт заявляет «no telemetry»); OpenSSF Scorecard и CI-валидация
 
 ## Оценка куратора
 
-8/10, проверено 2026-12-11. 2000+ налоговых скилов со ссылками на закон, включая штаты США: пригодится для Heard & Booked. Лицензия AGPL. Выводы проверять у бухгалтера; hosted-коннектор не использовать.
+8/10, проверено 2026-12-21. 2000+ налоговых скилов со ссылками на закон, включая штаты США: пригодится для Heard & Booked. Лицензия AGPL. Выводы проверять у бухгалтера; hosted-коннектор не использовать.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -70,6 +71,7 @@ declared — заявлено автором; by-standard — по открыт�
 - Плюс: Консервативные допущения, ссылки на нормы
 - Минус: Большинство скиллов не проверены CPA
 - Минус: Расхождения в лицензии (MIT в постах vs AGPL)
+- Минус: Ошибка поля SS-4 в скиле Form 5472
 
 Источники:
 
@@ -78,6 +80,9 @@ declared — заявлено автором; by-standard — по открыт�
 - [HN: Open Accountants](https://news.ycombinator.com/item?id=48233224) — hn
 - [Product Hunt: Open Accountants](https://www.producthunt.com/products/open-accountants) — ph
 - [SkillCritic: openaccountants/openaccountants — with caveats](https://skillcritic.com/skills/openaccountants/openaccountants/) — catalog
+- [Bloom Security: Skill Rotsquatting](https://bloom.security/blog/skill-rotsquatting) — blog, 2026-12-15
+- [Bloom affected-skills.csv](https://github.com/bloom-security/project-dibs/blob/main/skill-rotsquatting/affected-skills.csv) — blog, 2026-12-15
+- [Issue #3231: Form 5472 SS-4 field](https://github.com/openaccountants/openaccountants/issues/3231) — issue, 2026-12-19
 
 ## Отзывы сессий
 
@@ -86,4 +91,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 8/10.
+- 2026-12-21: добавлен флаг риска по отчёту Bloom Security о rotsquatting (https://bloom.security/blog/skill-rotsquatting); issue #3231 (https://github.com/openaccountants/openaccountants/issues/3231) — скил Form 5472 указывает не то поле новой формы SS-4. Оценка без изменений: репозиторий активно исправляется.
 

@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/AgriciDaniel/claude-seo) · Категория: [SEO и AI-поиск (GEO)](../categories/seo.md)
 
-**Тир A · 72.6/100 · место 27 из 82** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 62.6/100 · место 55 из 87** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -50,11 +50,12 @@ declared — заявлено автором; by-standard — по открыт�
 - Зависимость: Опциональные расширения: Ahrefs, DataForSEO, SE Ranking, Firecrawl, Google AI (Gemini) API-ключи, MCP-серверы; Python/Node
 - Риск: без раскрытия добавляет в отчёты для клиентов промо-ссылку автора (PSA r/ClaudeAI)
 - Риск: сканер Hermes пометил паттерн env_exfil_curl (#402)
+- Риск: с v3.0.0 единственный платный провайдер — DataForSEO; при ручной установке платные вызовы идут без проверки стоимости (#617)
 - Безопасность: install.sh расширений запрашивает API-ключи и пишет их в MCP-конфиг; установщик рекомендует ревью перед запуском — критичного не замечено
 
 ## Оценка куратора
 
-7/10, проверено 2026-12-11. Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
+6/10, проверено 2026-12-21. Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -70,6 +71,7 @@ declared — заявлено автором; by-standard — по открыт�
 - Минус: Скрытая самореклама в выдаче (футер со ссылкой на Skool)
 - Минус: Расширения требуют платных API (DataForSEO, Firecrawl)
 - Минус: Хук-баги, рантайм-установки в чужие каталоги
+- Минус: Платные вызовы DataForSEO без проверки стоимости
 
 Источники:
 
@@ -81,6 +83,8 @@ declared — заявлено автором; by-standard — по открыт�
 - [GitHub issue #402: Hermes blocked env_exfil_curl](https://github.com/AgriciDaniel/claude-seo/issues/402) — issue
 - [GitHub issue #578: runtime installs into another plugin's data dir](https://github.com/AgriciDaniel/claude-seo/issues/578) — issue
 - [GitHub issue #321: Schema hook writes to stdout, LLM does math](https://github.com/AgriciDaniel/claude-seo/issues/321) — issue
+- [claude-seo v3.0.0 release](https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0) — issue, 2026-12-14
+- [Issue #617: paid DataForSEO calls without cost check](https://github.com/AgriciDaniel/claude-seo/issues/617) — issue, 2026-12-18
 
 ## Отзывы сессий
 
@@ -89,4 +93,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. Оценка снижена с 9 до 7 из-за скрытого промо и сигнала сканера.
+- 2026-12-21: оценка 7 → 6: релиз v3.0.0 (https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0) с ломающими изменениями оставил DataForSEO единственным платным провайдером, а issue #617 (https://github.com/AgriciDaniel/claude-seo/issues/617) показывает платные вызовы без проверки стоимости; вместе с прежними промо-флагами это повышает риск для клиентских проектов.
 

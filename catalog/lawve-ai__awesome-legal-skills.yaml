@@ -27,19 +27,29 @@ deps:
 risk_flags:
 - смешанные лицензии авторов, общий LICENSE не распознан
 - часть скилов ведёт на сервисы авторов (gibcheck.com, legaled.ai)
+- 'Bloom Security: скил ktzr-polskie-umowy-gospodarcze ссылается на незанятый PyPI-пакет legal-cite (rotsquatting)'
 security_ru: Есть собственный скил-аудитор безопасности; качество отдельных скилов неоднородно
 stars: 1017
 last_update: '2026-12-12'
 curator:
   score: 5
-  reviewed_at: '2026-12-14'
+  reviewed_at: '2026-12-21'
   verdict_ru: Лучшая точка входа в открытые legal-скилы, но это сборник с разной лицензией и качеством. Для legal-ai проекта — как источник образцов.
   evidence: Прочитаны README и структура plugins/ через git clone. В работе не запускался.
   history:
   - '2026-12-14: добавлен в индекс (из скана 2026-12-14), статус candidate, оценка 5/10.'
+  - '2026-12-21: добавлен флаг риска по датасету Bloom Security (https://github.com/bloom-security/project-dibs/blob/main/skill-rotsquatting/affected-skills.csv); PR #51 (https://github.com/lawve-ai/awesome-legal-skills/pull/51) — источник санкционного списка OFSI устарел. Оценка без изменений.'
 reviews:
-  sentiment: none
-  summary_ru: Независимых отзывов не найдено.
+  sentiment: mixed
+  summary_ru: Внешних отзывов нет; есть сигналы из issues и отчётов по безопасности.
   pros_ru: []
   cons_ru: []
-  sources: []
+  sources:
+  - title: Bloom affected-skills.csv
+    url: https://github.com/bloom-security/project-dibs/blob/main/skill-rotsquatting/affected-skills.csv
+    date: '2026-12-15'
+    type: blog
+  - title: 'PR #51: OFSI sanctions source outdated'
+    url: https://github.com/lawve-ai/awesome-legal-skills/pull/51
+    date: '2026-12-14'
+    type: issue

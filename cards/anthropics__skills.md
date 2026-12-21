@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/anthropics/skills) · Категория: [Документы и коммуникации](../categories/documents.md) · [Сборники и каталоги](../categories/collections.md)
 
-**Тир S · 89.0/100 · место 4 из 82** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 89.0/100 · место 4 из 87** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -53,7 +53,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-9/10, проверено 2026-12-11. Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
+9/10, проверено 2026-12-21. Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -75,6 +75,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [SkillCritic: anthropics/skills — recommended](https://skillcritic.com/skills/anthropics/skills/) — catalog
 - [HN: What's inside the trending skills repos for Claude Code](https://news.ycombinator.com/item?id=48383438) — hn
 - [Claude: Skills](https://claude.com/skills) — blog
+- [Issue #2422: eval viewer script escape](https://github.com/anthropics/skills/issues/2422) — issue, 2026-12-19
 
 ## Отзывы сессий
 
@@ -83,4 +84,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 9/10.
+- 2026-12-21: issue #2422 (https://github.com/anthropics/skills/issues/2422): eval viewer в skill-creator не экранирует </script> в выводе модели; #2429 — осиротевшие процессы после run_eval. На бизнес-скилы не влияет, оценка без изменений.
 

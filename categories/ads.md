@@ -1,12 +1,14 @@
 # Платная реклама
 
-Раздел: Рост и заработок. Позиций: 3. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 5. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 9 | [AgriciDaniel/claude-ads](../cards/AgriciDaniel__claude-ads.md) | **S** | 81.0 | 8 | — | — | Кандидат | Плагин paid-media операций для 12 рекламных платформ: детерминированные аудиты, диагностика бюджета/MER, скор… |
 | 13 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.8 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
-| 31 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.8 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
+| 30 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.8 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
+| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.2 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
+| 78 | [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) | **C** | 52.7 | 5 | — | — | Кандидат | 11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-t… |
 
 ## Кратко по каждому
 
@@ -42,4 +44,24 @@
 - Отчёты клиентам агентства
 
 Вердикт куратора: Отличная методика, но воронка в платный MCP. Сильный единый стандарт скилов (SKILL-STANDARD.md: input contract, reconcile, пороги); навязчивое промо Ryze.
+
+### [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) — C 59.2
+
+11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.
+
+- Проверка товарной ниши
+- Разбор рекламы конкурентов
+- Расчёт маржи после комиссий
+
+Вердикт куратора: Тот же автор, что founder-skill и youtube-agent-skill; полный цикл «найти — разобрать — запустить», но молодой репозиторий и юридически скользкая идея клонирования.
+
+### [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) — C 52.7
+
+11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-to-DM, реклама, голосовой агент, отчёты клиентам.
+
+- White-label инструмент соцсетей для клиентов агентства
+- Comment-to-DM воронка
+- Голосовой агент на звонки
+
+Вердикт куратора: Интересен как образец white-label сборки для агентства, но работает только на Zernio. Пересекается с HighLevel, поэтому для Heard & Booked скорее как референс.
 

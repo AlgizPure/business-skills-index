@@ -38,11 +38,12 @@ stars: 206895
 last_update: '2026-12-04'
 curator:
   score: 9
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-21'
   verdict_ru: Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+  - '2026-12-21: issue #2422 (https://github.com/anthropics/skills/issues/2422): eval viewer в skill-creator не экранирует </script> в выводе модели; #2429 — осиротевшие процессы после run_eval. На бизнес-скилы не влияет, оценка без изменений.'
 reviews:
   sentiment: positive
   summary_ru: Эталонный репозиторий Agent Skills от Anthropic (docx/xlsx/pptx/pdf, skill-creator и др.). Широко рекомендуется как reference-реализация формата SKILL.md; SkillCritic — recommended. Бизнес-ценность — документные скиллы (Office/PDF), а не предметные методики.
@@ -67,3 +68,7 @@ reviews:
     url: https://claude.com/skills
     date: null
     type: blog
+  - title: 'Issue #2422: eval viewer script escape'
+    url: https://github.com/anthropics/skills/issues/2422
+    date: '2026-12-19'
+    type: issue

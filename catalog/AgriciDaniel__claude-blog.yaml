@@ -39,14 +39,19 @@ stars: 3101
 last_update: '2026-12-13'
 curator:
   score: 7
-  reviewed_at: '2026-12-14'
+  reviewed_at: '2026-12-21'
   verdict_ru: Самый живой открытый набор для статей с проверками качества. Тот же автор, что claude-seo, поэтому выход проверять на чужие ссылки.
   evidence: Прочитаны README и SKILL.md blog-multilingual через git clone; поиск промо-футеров и установщиков. В работе не запускался.
   history:
   - '2026-12-14: добавлен в индекс (из скана 2026-12-11 и подборки collections/content-autopilot.md), статус candidate, оценка 7/10.'
+  - '2026-12-21: релиз v2.4.1 (PR #122, https://github.com/AgriciDaniel/claude-blog/pull/122): DataForSEO оставлен единственной платной SEO-интеграцией, синхронно с claude-seo v3.0.0. Оценка без изменений.'
 reviews:
-  sentiment: none
-  summary_ru: Независимых отзывов не найдено.
+  sentiment: mixed
+  summary_ru: Внешних отзывов нет; есть сигналы из issues и отчётов по безопасности.
   pros_ru: []
   cons_ru: []
-  sources: []
+  sources:
+  - title: 'PR #122: DataForSEO only paid integration'
+    url: https://github.com/AgriciDaniel/claude-blog/pull/122
+    date: '2026-12-15'
+    type: issue

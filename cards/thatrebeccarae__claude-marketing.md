@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/thatrebeccarae/claude-marketing) · Категория: [Маркетинг и контент](../categories/marketing.md) · [Платная реклама](../categories/ads.md) · [SEO и AI-поиск (GEO)](../categories/seo.md)
 
-**Тир A · 78.8/100 · место 13 из 82** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир A · 78.8/100 · место 13 из 87** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -55,7 +55,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-8/10, проверено 2026-12-11. Глубокие скоринговые аудиты и активная поддержка. Активно развивается (v1.9.0), бенчмарки и чек-листы, интеграции для Cursor/Copilot/Gemini; хороший уровень.
+8/10, проверено 2026-12-21. Глубокие скоринговые аудиты и активная поддержка. Активно развивается (v1.9.0), бенчмарки и чек-листы, интеграции для Cursor/Copilot/Gemini; хороший уровень.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -75,6 +75,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [finds.dev: thatrebeccarae/claude-marketing review](https://finds.dev/repo/thatrebeccarae/claude-marketing) — blog
 - [The marketing expertise layer for Claude Code](https://dgtldept.substack.com/p/the-marketing-expertise-layer-for-claude-code) — blog
 - [GitHub issue #2: klaviyo scripts failed vs API](https://github.com/thatrebeccarae/claude-marketing/issues/2) — issue
+- [PR #14: Google Ads API version](https://github.com/dgtldept/claude-marketing/pull/14) — issue, 2026-12-14
 
 ## Отзывы сессий
 
@@ -83,4 +84,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 8/10.
+- 2026-12-21: репозиторий переехал в dgtldept/claude-marketing (GitHub перенаправляет; в скане 2026-12-21 появился под новым именем, дубликат не заведён). PR #14 (https://github.com/dgtldept/claude-marketing/pull/14) об устаревшей версии Google Ads API закрыт без мержа — проверить интеграцию перед использованием.
 

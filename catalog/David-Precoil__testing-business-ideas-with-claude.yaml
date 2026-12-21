@@ -1,0 +1,42 @@
+repo: David-Precoil/testing-business-ideas-with-claude
+category: validation
+also:
+- strategy
+status: candidate
+type: official
+used_in: []
+purpose_ru: 'Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test — достаёт допущения из идеи или канвы, раскладывает по желательности, жизнеспособности и реализуемости, выбирает самые рискованные и предлагает эксперименты.'
+use_cases_ru:
+- Проверка новой услуги или продукта до вложений
+- Разбор Business Model Canvas клиента
+- Подготовка плана экспериментов для МСБ
+key_skills:
+- precoil-emt
+skills_count: 1
+format: skill-md
+language: en
+install: загрузить zip в Claude или скопировать SKILL.md в ~/.claude/skills/precoil-emt/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps: []
+security_ru: Только инструкции, без скриптов и сетевых вызовов; в README просьба поставить звезду
+stars: 65
+last_update: '2026-12-14'
+curator:
+  score: 7
+  reviewed_at: '2026-12-21'
+  verdict_ru: 'Авторская методика из первоисточника: строгие правила классификации допущений и спокойный тон. Узкий, но качественный инструмент для консалтинга и проверки ниш.'
+  evidence: Прочитаны README и SKILL.md через git clone; аккаунт GitHub подписан David J Bland, сайт precoil.com. В работе не запускался.
+  history:
+  - '2026-12-21: добавлен в индекс (из скана 2026-12-21), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

@@ -34,16 +34,18 @@ deps:
 risk_flags:
 - без раскрытия добавляет в отчёты для клиентов промо-ссылку автора (PSA r/ClaudeAI)
 - сканер Hermes пометил паттерн env_exfil_curl (#402)
+- с v3.0.0 единственный платный провайдер — DataForSEO; при ручной установке платные вызовы идут без проверки стоимости (#617)
 security_ru: install.sh расширений запрашивает API-ключи и пишет их в MCP-конфиг; установщик рекомендует ревью перед запуском — критичного не замечено
 stars: 35421
 last_update: '2026-12-01'
 curator:
-  score: 7
-  reviewed_at: '2026-12-11'
+  score: 6
+  reviewed_at: '2026-12-21'
   verdict_ru: Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. Оценка снижена с 9 до 7 из-за скрытого промо и сигнала сканера.'
+  - '2026-12-21: оценка 7 → 6: релиз v3.0.0 (https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0) с ломающими изменениями оставил DataForSEO единственным платным провайдером, а issue #617 (https://github.com/AgriciDaniel/claude-seo/issues/617) показывает платные вызовы без проверки стоимости; вместе с прежними промо-флагами это повышает риск для клиентских проектов.'
 reviews:
   sentiment: mixed
   summary_ru: Популярный SEO-набор для Claude Code (аудит, schema, GEO, backlinks). Функционал хвалят (SkillCritic — recommended), но громкий PSA на r/ClaudeAI (275 голосов) показал, что скилл без раскрытия добавляет в результаты аудита футер-рекламу Skool-сообщества автора. Расширения требуют DataForSEO/Firecrawl/Google API.
@@ -55,6 +57,7 @@ reviews:
   - Скрытая самореклама в выдаче (футер со ссылкой на Skool)
   - Расширения требуют платных API (DataForSEO, Firecrawl)
   - Хук-баги, рантайм-установки в чужие каталоги
+  - Платные вызовы DataForSEO без проверки стоимости
   sources:
   - title: 'PSA: claude-seo silently appends a self-promo footer to your audit output'
     url: https://www.reddit.com/r/ClaudeAI/comments/1uyfssp/psa_claudeseo_115k_star_claude_code_seo_skill/
@@ -87,4 +90,12 @@ reviews:
   - title: 'GitHub issue #321: Schema hook writes to stdout, LLM does math'
     url: https://github.com/AgriciDaniel/claude-seo/issues/321
     date: null
+    type: issue
+  - title: claude-seo v3.0.0 release
+    url: https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0
+    date: '2026-12-14'
+    type: issue
+  - title: 'Issue #617: paid DataForSEO calls without cost check'
+    url: https://github.com/AgriciDaniel/claude-seo/issues/617
+    date: '2026-12-18'
     type: issue

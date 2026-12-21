@@ -36,16 +36,18 @@ deps:
 - MCP-сервер/плагин OpenAccountants для актуальных одобренных версий; лицензия AGPL-3.0 (код) + собственная лицензия на контент
 risk_flags:
 - hosted MCP отправляет налоговые вопросы третьей стороне
+- 'Bloom Security: скилы ссылаются на регистрируемые чужие GitHub-репозитории (rotsquatting, slovakia-pit и ещё 4)'
 security_ru: установка через curl | sh (скрипт заявляет «no telemetry»); OpenSSF Scorecard и CI-валидация
 stars: 549
 last_update: '2026-12-11'
 curator:
   score: 8
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-21'
   verdict_ru: '2000+ налоговых скилов со ссылками на закон, включая штаты США: пригодится для Heard & Booked. Лицензия AGPL. Выводы проверять у бухгалтера; hosted-коннектор не использовать.'
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+  - '2026-12-21: добавлен флаг риска по отчёту Bloom Security о rotsquatting (https://bloom.security/blog/skill-rotsquatting); issue #3231 (https://github.com/openaccountants/openaccountants/issues/3231) — скил Form 5472 указывает не то поле новой формы SS-4. Оценка без изменений: репозиторий активно исправляется.'
 reviews:
   sentiment: mixed
   summary_ru: 'Библиотека налоговых/бухгалтерских скиллов для 130–172 юрисдикций с консервативными допущениями и ссылками на статуты. На Reddit отзывы позитивные (пользователи импортируют скиллы), есть HN и Product Hunt; SkillCritic — с оговорками: большинство скиллов не проверены бухгалтерами, хостинговый коннектор отправляет вопросы третьей стороне, лицензия AGPL (хотя посты заявляли MIT).'
@@ -56,6 +58,7 @@ reviews:
   cons_ru:
   - Большинство скиллов не проверены CPA
   - Расхождения в лицензии (MIT в постах vs AGPL)
+  - Ошибка поля SS-4 в скиле Form 5472
   sources:
   - title: Claude Skills covering tax computation across 172 jurisdictions
     url: https://www.reddit.com/r/ClaudeAI/comments/1slyiog/
@@ -77,3 +80,15 @@ reviews:
     url: https://skillcritic.com/skills/openaccountants/openaccountants/
     date: null
     type: catalog
+  - title: 'Bloom Security: Skill Rotsquatting'
+    url: https://bloom.security/blog/skill-rotsquatting
+    date: '2026-12-15'
+    type: blog
+  - title: Bloom affected-skills.csv
+    url: https://github.com/bloom-security/project-dibs/blob/main/skill-rotsquatting/affected-skills.csv
+    date: '2026-12-15'
+    type: blog
+  - title: 'Issue #3231: Form 5472 SS-4 field'
+    url: https://github.com/openaccountants/openaccountants/issues/3231
+    date: '2026-12-19'
+    type: issue

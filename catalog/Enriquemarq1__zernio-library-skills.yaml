@@ -1,0 +1,51 @@
+repo: Enriquemarq1/zernio-library-skills
+category: social
+also:
+- ads
+- operations
+status: candidate
+type: vendor
+used_in: []
+purpose_ru: '11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-to-DM, реклама, голосовой агент, отчёты клиентам.'
+use_cases_ru:
+- White-label инструмент соцсетей для клиентов агентства
+- Comment-to-DM воронка
+- Голосовой агент на звонки
+key_skills:
+- zernio-publish
+- zernio-inbox-integration
+- zernio-comment-to-dm
+- zernio-voice-agent
+- white-label-client-report
+- meta-ads-launch
+skills_count: 11
+format: skill-md
+language: en
+install: клонировать репозиторий; скилы в .claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- платный API Zernio
+risk_flags:
+- полная привязка к платному API Zernio
+security_ru: curl|sh нет; около 31 файла читают ключи; данные клиентов идут через Zernio
+stars: 61
+last_update: '2026-12-18'
+curator:
+  score: 5
+  reviewed_at: '2026-12-21'
+  verdict_ru: Интересен как образец white-label сборки для агентства, но работает только на Zernio. Пересекается с HighLevel, поэтому для Heard & Booked скорее как референс.
+  evidence: Прочитаны README и список скилов через git clone. В работе не запускался.
+  history:
+  - '2026-12-21: добавлен в индекс (из скана 2026-12-21), статус candidate, оценка 5/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

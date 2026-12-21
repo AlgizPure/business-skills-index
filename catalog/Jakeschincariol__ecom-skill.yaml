@@ -1,0 +1,52 @@
+repo: Jakeschincariol/ecom-skill
+category: ecommerce
+also:
+- ads
+status: candidate
+type: community
+used_in: []
+purpose_ru: '11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.'
+use_cases_ru:
+- Проверка товарной ниши
+- Разбор рекламы конкурентов
+- Расчёт маржи после комиссий
+key_skills:
+- ecom-scout
+- ecom-spy
+- ecom-source
+- ecom-price
+- ecom-build
+- ecom-ads
+- ecom-growth
+skills_count: 11
+format: skill-md
+language: en
+install: скопировать папки ecom-* в ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python
+- опционально PostHog MCP и Stripe
+risk_flags:
+- 'копирование чужого магазина: риск по товарным знакам и авторским правам'
+security_ru: curl|sh нет; скрипты читают публичные страницы и рекламные библиотеки
+stars: 41
+last_update: '2026-12-06'
+curator:
+  score: 6
+  reviewed_at: '2026-12-21'
+  verdict_ru: Тот же автор, что founder-skill и youtube-agent-skill; полный цикл «найти — разобрать — запустить», но молодой репозиторий и юридически скользкая идея клонирования.
+  evidence: Прочитаны README и структура через git clone. В работе не запускался.
+  history:
+  - '2026-12-21: добавлен в индекс (из скана 2026-12-21), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

@@ -12,7 +12,7 @@
 Пока у набора нет отзывов сессий, его оценка — это мнение куратора: он прочитал README и SKILL.md и собрал внешние отзывы. Это не проверка в работе. Колонка «Практика» заполняется только из отзывов сессий.
 
 <!-- BEGIN:GENERATED -->
-Обновлено: 2026-12-21 · позиций в индексе: 82 · отзывов сессий: 0
+Обновлено: 2026-12-21 · позиций в индексе: 87 · отзывов сессий: 0
 ### Используем и пробуем
 Пока ничего не переведено в статус «Используем» или «В пробе».
 
@@ -20,9 +20,9 @@
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Категория | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|---|
-| 1 | [coreyhaines31/marketingskills](cards/coreyhaines31__marketingskills.md) | **S** | 93.0 | 9 | — | — | Кандидат | Маркетинг и контент | Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, за… |
-| 2 | [anthropics/financial-services](cards/anthropics__financial-services.md) | **S** | 92.8 | 9 | — | — | Кандидат | Финансы, учёт, налоги | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
-| 3 | [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Операции и управление | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
+| 1 | [anthropics/financial-services](cards/anthropics__financial-services.md) | **S** | 92.8 | 9 | — | — | Кандидат | Финансы, учёт, налоги | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
+| 2 | [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Операции и управление | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
+| 3 | [coreyhaines31/marketingskills](cards/coreyhaines31__marketingskills.md) | **S** | 90.0 | 9 | — | — | Кандидат | Маркетинг и контент | Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, за… |
 | 4 | [anthropics/skills](cards/anthropics__skills.md) | **S** | 89.0 | 9 | — | — | Кандидат | Документы и коммуникации | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
 | 5 | [tradermonty/claude-trading-skills](cards/tradermonty__claude-trading-skills.md) | **S** | 83.9 | 8 | — | — | Кандидат | Инвестиции и анализ компаний | ~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скрине… |
 | 6 | [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Продукт и исследования | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
@@ -36,10 +36,10 @@
 | 14 | [VoltAgent/awesome-agent-skills](cards/VoltAgent__awesome-agent-skills.md) | **A** | 78.6 | 7 | — | — | Кандидат | Сборники и каталоги | Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей у… |
 | 15 | [ahacker-1/cre-agent-skills](cards/ahacker-1__cre-agent-skills.md) | **A** | 78.1 | 8 | — | — | Кандидат | Недвижимость | 14 пакетов (~90 саб-скилов) для коммерческой недвижимости: андеррайтинг, due diligence, финансирование, броке… |
 | 16 | [boringmarketer/boring-marketing-skills](cards/boringmarketer__boring-marketing-skills.md) | **A** | 77.7 | 8 | — | — | Кандидат | Маркетинг и контент | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
-| 17 | [openaccountants/openaccountants](cards/openaccountants__openaccountants.md) | **A** | 76.8 | 8 | — | — | Кандидат | Финансы, учёт, налоги | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
-| 18 | [CosmoBlk/email-marketing-bible](cards/CosmoBlk__email-marketing-bible.md) | **A** | 76.3 | 8 | — | — | Кандидат | Маркетинг и контент | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
-| 19 | [sergebulaev/linkedin-skills](cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | Соцсети | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
-| 20 | [smixs/humanizer-ru](cards/smixs__humanizer-ru.md) | **A** | 75.7 | 8 | — | — | Кандидат | Документы и коммуникации | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
+| 17 | [CosmoBlk/email-marketing-bible](cards/CosmoBlk__email-marketing-bible.md) | **A** | 76.3 | 8 | — | — | Кандидат | Маркетинг и контент | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
+| 18 | [sergebulaev/linkedin-skills](cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | Соцсети | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
+| 19 | [smixs/humanizer-ru](cards/smixs__humanizer-ru.md) | **A** | 75.7 | 8 | — | — | Кандидат | Документы и коммуникации | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
+| 20 | [AgriciDaniel/claude-blog](cards/AgriciDaniel__claude-blog.md) | **A** | 75.2 | 7 | — | — | Кандидат | Маркетинг и контент | Писатель блога для Claude Code: исследование свежих источников, answer-first статья, SEO/GEO-проверка, оценка… |
 
 Полный список — [RATING.md](RATING.md).
 
@@ -47,26 +47,26 @@
 
 **Анализ бизнеса**
 
-- [Стратегия и консалтинг](categories/strategy.md) — 12; лидер: [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) (S 83.5)
-- [Проверка идей и стартап](categories/validation.md) — 10; лидер: [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) (S 80.7)
+- [Стратегия и консалтинг](categories/strategy.md) — 13; лидер: [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) (S 83.5)
+- [Проверка идей и стартап](categories/validation.md) — 11; лидер: [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) (S 80.7)
 - [Продукт и исследования](categories/product.md) — 3; лидер: [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) (S 83.5)
 - [Инвестиции и анализ компаний](categories/investing.md) — 3; лидер: [anthropics/financial-services](cards/anthropics__financial-services.md) (S 92.8)
 
 **Ведение бизнеса**
 
-- [Операции и управление](categories/operations.md) — 8; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
+- [Операции и управление](categories/operations.md) — 9; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
 - [Финансы, учёт, налоги](categories/finance.md) — 6; лидер: [anthropics/financial-services](cards/anthropics__financial-services.md) (S 92.8)
 - [Право и комплаенс](categories/legal.md) — 6; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
 - [Документы и коммуникации](categories/documents.md) — 5; лидер: [anthropics/skills](cards/anthropics__skills.md) (S 89.0)
 
 **Рост и заработок**
 
-- [Маркетинг и контент](categories/marketing.md) — 27; лидер: [coreyhaines31/marketingskills](cards/coreyhaines31__marketingskills.md) (S 93.0)
-- [SEO и AI-поиск (GEO)](categories/seo.md) — 11; лидер: [coreyhaines31/marketingskills](cards/coreyhaines31__marketingskills.md) (S 93.0)
-- [Платная реклама](categories/ads.md) — 3; лидер: [AgriciDaniel/claude-ads](cards/AgriciDaniel__claude-ads.md) (S 81.0)
-- [Соцсети](categories/social.md) — 6; лидер: [sergebulaev/linkedin-skills](cards/sergebulaev__linkedin-skills.md) (A 76.2)
-- [Продажи, outbound, GTM](categories/sales.md) — 17; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
-- [E-commerce и маркетплейсы](categories/ecommerce.md) — 3; лидер: [appeeky/aso-skills](cards/appeeky__aso-skills.md) (A 71.8)
+- [Маркетинг и контент](categories/marketing.md) — 28; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
+- [SEO и AI-поиск (GEO)](categories/seo.md) — 11; лидер: [coreyhaines31/marketingskills](cards/coreyhaines31__marketingskills.md) (S 90.0)
+- [Платная реклама](categories/ads.md) — 5; лидер: [AgriciDaniel/claude-ads](cards/AgriciDaniel__claude-ads.md) (S 81.0)
+- [Соцсети](categories/social.md) — 8; лидер: [sergebulaev/linkedin-skills](cards/sergebulaev__linkedin-skills.md) (A 76.2)
+- [Продажи, outbound, GTM](categories/sales.md) — 18; лидер: [anthropics/knowledge-work-plugins](cards/anthropics__knowledge-work-plugins.md) (S 92.6)
+- [E-commerce и маркетплейсы](categories/ecommerce.md) — 4; лидер: [appeeky/aso-skills](cards/appeeky__aso-skills.md) (A 71.8)
 - [Заработок и запуск продукта](categories/monetization.md) — 4; лидер: [iamzifei/show-me-the-money](cards/iamzifei__show-me-the-money.md) (B 69.8)
 
 **Прочее**
