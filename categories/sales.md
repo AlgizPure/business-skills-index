@@ -1,21 +1,21 @@
 # Продажи, outbound, GTM
 
-Раздел: Рост и заработок. Позиций: 17. Обновлено: 2026-12-14.
+Раздел: Рост и заработок. Позиций: 17. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
-| 12 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
-| 25 | [growthenginenowoslawski/coldoutboundskills](../cards/growthenginenowoslawski__coldoutboundskills.md) | **A** | 73.4 | 7 | — | — | Кандидат | ~31 скил и 19 signal-плейбуков для холодного email: ICP, лид-магниты, стратегия, сбор лидов (Prospeo, Google… |
-| 38 | [swan-gtm/gtm-skills](../cards/swan-gtm__gtm-skills.md) | **B** | 68.7 | 7 | — | — | Наблюдаем | Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM… |
-| 41 | [Jakeschincariol/whale-skill](../cards/Jakeschincariol__whale-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа… |
-| 42 | [Jakeschincariol/closer-skill](../cards/Jakeschincariol__closer-skill.md) | **B** | 68.2 | 7 | — | — | Кандидат | 11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонк… |
+| 11 | [AIDevGTM/gtm-cofounder](../cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
+| 24 | [growthenginenowoslawski/coldoutboundskills](../cards/growthenginenowoslawski__coldoutboundskills.md) | **A** | 73.4 | 7 | — | — | Кандидат | ~31 скил и 19 signal-плейбуков для холодного email: ICP, лид-магниты, стратегия, сбор лидов (Prospeo, Google… |
+| 37 | [swan-gtm/gtm-skills](../cards/swan-gtm__gtm-skills.md) | **B** | 68.7 | 7 | — | — | Наблюдаем | Комьюнити-библиотека ~420 GTM-скилов от практиков (по авторам): prospecting, research, outreach, signals, ABM… |
+| 40 | [Jakeschincariol/whale-skill](../cards/Jakeschincariol__whale-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для B2B-предпродаж до запуска: исследование болей, демо, поиск ЛПР, оффер, цена, предоплата, работа… |
+| 41 | [Jakeschincariol/closer-skill](../cards/Jakeschincariol__closer-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонк… |
 | 44 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.6 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
 | 45 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
 | 48 | [zapier/gtm-cheat-codes](../cards/zapier__gtm-cheat-codes.md) | **B** | 64.7 | 7 | — | — | Кандидат | Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, т… |
-| 51 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.0 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
-| 57 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
-| 61 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.0 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
+| 50 | [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) | **B** | 64.1 | 6 | — | — | Наблюдаем | Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген,… |
+| 55 | [Firmable/firmable-mcp-gtm-skills](../cards/Firmable__firmable-mcp-gtm-skills.md) | **B** | 61.1 | 6 | — | — | Наблюдаем | 22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike… |
+| 59 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
 | 66 | [Cold-IQ/ColdIQ-s-GTM-Skills](../cards/Cold-IQ__ColdIQ-s-GTM-Skills.md) | **C** | 55.1 | 6 | — | — | Наблюдаем | Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров,… |
 | 70 | [gtmagents/gtm-agents](../cards/gtmagents__gtm-agents.md) | **C** | 54.3 | 6 | — | — | Кандидат | Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success… |
 | 73 | [zubair-trabzada/ai-sales-team-claude](../cards/zubair-trabzada__ai-sales-team-claude.md) | **C** | 53.0 | 6 | — | — | Кандидат | 14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка… |
@@ -79,7 +79,7 @@
 
 Вердикт куратора: Хорошая методика pre-sale с тестами. Unit-тесты к скриптам, понятная связка через board.py; репо молодой.
 
-### [Jakeschincariol/closer-skill](../cards/Jakeschincariol__closer-skill.md) — B 68.2
+### [Jakeschincariol/closer-skill](../cards/Jakeschincariol__closer-skill.md) — B 68.3
 
 11 скилов, заменяющих отдел продаж: лог активностей, поиск лидов, холодный outreach, follow-up, коучинг звонков, предложения, договоры и прогноз пайплайна.
 
@@ -123,7 +123,7 @@
 
 Вердикт куратора: Зрелые enterprise-паттерны от Zapier, но привязка к Zapier. Ориентирован на governance и реальные бизнес-процессы; тестов нет, обновлялся в июне 2026.
 
-### [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) — B 64.0
+### [gooseworks-ai/goose-skills](../cards/gooseworks-ai__goose-skills.md) — B 64.1
 
 Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген, SEO и сбор данных через API GooseWorks.
 
@@ -145,7 +145,7 @@
 
 Вердикт куратора: Качественно, но полностью привязано к платному Firmable. Аккуратно оформленный вендорский маркетплейс с таблицей, что трогает каждый скил; без Firmable бесполезен.
 
-### [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) — B 60.0
+### [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) — B 60.1
 
 ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/call, discovery, контент, инвойсы, договоры.
 

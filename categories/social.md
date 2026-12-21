@@ -1,15 +1,15 @@
 # Соцсети
 
-Раздел: Рост и заработок. Позиций: 6. Обновлено: 2026-12-14.
+Раздел: Рост и заработок. Позиций: 6. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 19 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
-| 23 | [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) | **A** | 73.8 | 7 | — | — | Кандидат | 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + прев… |
-| 27 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **A** | 72.7 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
-| 34 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.7 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
+| 33 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.7 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
+| 35 | [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) | **B** | 69.4 | 7 | — | — | Кандидат | 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + прев… |
+| 42 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **B** | 68.2 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
 | 43 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
-| 53 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.7 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
+| 52 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.8 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
 
 ## Кратко по каждому
 
@@ -24,28 +24,6 @@
 
 Вердикт куратора: Аккуратный набор с одобрением перед публикацией и семейством под X, Instagram, TikTok. Сравнить с linkedin-agent-skill Jake Schincariol.
 
-### [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) — A 73.8
-
-11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + превью», разбор удержания из экспорта, монтажный лист, поиск Shorts в длинном видео, ниша по выбросам относительно канала.
-
-- Сценарий и хук ролика
-- Проверка заголовка и превью
-- Разбор удержания по экспорту YouTube Studio
-- Нарезка Shorts из длинного видео
-
-Вердикт куратора: Сильный набор того же автора, что instagram/linkedin-agent-skill: пишет, но не публикует. После создания не обновлялся, issues засорены спамом.
-
-### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — A 72.7
-
-11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.
-
-- Личный бренд основателя в LinkedIn
-- Контент-план и карусели
-- Комментирование для охвата
-- Аудит профиля
-
-Вердикт куратора: Конкретный и применимый B2B-SMM-набор. Аналог Instagram-набора, хорошо структурирован, без тестов; одна версия v1.0.
-
 ### [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) — B 69.7
 
 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.
@@ -56,6 +34,28 @@
 - Ответы на комментарии и DM
 
 Вердикт куратора: Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.
+
+### [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) — B 69.4
+
+11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + превью», разбор удержания из экспорта, монтажный лист, поиск Shorts в длинном видео, ниша по выбросам относительно канала.
+
+- Сценарий и хук ролика
+- Проверка заголовка и превью
+- Разбор удержания по экспорту YouTube Studio
+- Нарезка Shorts из длинного видео
+
+Вердикт куратора: Сильный набор того же автора, что instagram/linkedin-agent-skill: пишет, но не публикует. После создания не обновлялся, issues засорены спамом.
+
+### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — B 68.2
+
+11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.
+
+- Личный бренд основателя в LinkedIn
+- Контент-план и карусели
+- Комментирование для охвата
+- Аудит профиля
+
+Вердикт куратора: Конкретный и применимый B2B-SMM-набор. Аналог Instagram-набора, хорошо структурирован, без тестов; одна версия v1.0.
 
 ### [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) — B 66.8
 
@@ -68,7 +68,7 @@
 
 Вердикт куратора: Широкий, методичный, но фрагментирован по репозиториям. Явное разделение фактов и допущений, но часть скилов — заглушки-указатели «moved»; много мелких скилов.
 
-### [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) — B 63.7
+### [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) — B 63.8
 
 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки, тренды, расшифровки, поиск инфлюенсеров — на данных платного API ScrapeCreators.
 

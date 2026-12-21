@@ -2,6 +2,27 @@
 
 Новые записи сверху. Файл пишет scripts/metrics.py.
 
+## 2026-12-21
+
+- AIDevGTM/gtm-cofounder: обновления (push 2026-12-15), звёзды 352 → 353
+- AgriciDaniel/claude-blog: новый релиз v2.4.1 (2026-12-15)
+- AgriciDaniel/claude-seo: новый релиз v3.0.0 (2026-12-14)
+- Illyism/seo-skills: обновления (push 2026-12-15), звёзды 2565 → 2650
+- LeoYeAI/agent-master-skills: новый релиз v0.22.19 (2026-12-19)
+- VoltAgent/awesome-agent-skills: обновления (push 2026-12-15), звёзды 38093 → 38373
+- anthropics/knowledge-work-plugins: обновления (push 2026-12-18), звёзды 38070 → 38501
+- anthropics/skills: обновления (push 2026-12-17), звёзды 208048 → 210336
+- coreyhaines31/marketingskills: новый релиз v2.14.64 (2026-12-17)
+- emotixco/claude-skills-founder: обновления (push 2026-12-17), звёзды 1050 → 1075
+- lawve-ai/awesome-legal-skills: обновления (push 2026-12-20), звёзды 1017 → 1041
+- openaccountants/openaccountants: обновления (push 2026-12-20), звёзды 560 → 570
+- openai/plugins: обновления (push 2026-12-18), звёзды 8781 → 12511
+- sergebulaev/linkedin-skills: обновления (push 2026-12-15), звёзды 6602 → 6703
+- thatrebeccarae/claude-marketing: новый релиз v1.9.1 (2026-12-15)
+- tradermonty/claude-trading-skills: обновления (push 2026-12-21), звёзды 10964 → 11141
+- wondelai/skills: новый релиз v1.9.0 (2026-12-19)
+- zubair-trabzada/geo-seo-claude: обновления (push 2026-12-21), звёзды 12315 → 12417
+
 ## 2026-12-14
 
 - anthropics/knowledge-work-plugins: обновления (push 2026-12-14), звёзды 38040 → 38070

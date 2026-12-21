@@ -1,12 +1,12 @@
 # Продукт и исследования
 
-Раздел: Анализ бизнеса. Позиций: 3. Обновлено: 2026-12-14.
+Раздел: Анализ бизнеса. Позиций: 3. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 6 | [deanpeters/Product-Manager-Skills](../cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
-| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
-| 56 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
+| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 54 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
 
 ## Кратко по каждому
 
@@ -21,7 +21,7 @@
 
 Вердикт куратора: Лучший набор по продакт-менеджменту: discovery, стратегия, метрики. Лицензия некоммерческая: для внутренней работы подходит, перепродавать нельзя.
 
-### [wondelai/skills](../cards/wondelai__skills.md) — S 82.3
+### [wondelai/skills](../cards/wondelai__skills.md) — S 82.4
 
 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
 

@@ -12,7 +12,7 @@
 Пока у набора нет отзывов сессий, его оценка — это мнение куратора: он прочитал README и SKILL.md и собрал внешние отзывы. Это не проверка в работе. Колонка «Практика» заполняется только из отзывов сессий.
 
 <!-- BEGIN:GENERATED -->
-Обновлено: 2026-12-14 · позиций в индексе: 82 · отзывов сессий: 0
+Обновлено: 2026-12-21 · позиций в индексе: 82 · отзывов сессий: 0
 ### Используем и пробуем
 Пока ничего не переведено в статус «Используем» или «В пробе».
 
@@ -26,20 +26,20 @@
 | 4 | [anthropics/skills](cards/anthropics__skills.md) | **S** | 89.0 | 9 | — | — | Кандидат | Документы и коммуникации | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
 | 5 | [tradermonty/claude-trading-skills](cards/tradermonty__claude-trading-skills.md) | **S** | 83.9 | 8 | — | — | Кандидат | Инвестиции и анализ компаний | ~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скрине… |
 | 6 | [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Продукт и исследования | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
-| 7 | [alirezarezvani/claude-skills](cards/alirezarezvani__claude-skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | Сборники и каталоги | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
-| 8 | [wondelai/skills](cards/wondelai__skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | Стратегия и консалтинг | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 7 | [alirezarezvani/claude-skills](cards/alirezarezvani__claude-skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | Сборники и каталоги | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
+| 8 | [wondelai/skills](cards/wondelai__skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | Стратегия и консалтинг | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
 | 9 | [AgriciDaniel/claude-ads](cards/AgriciDaniel__claude-ads.md) | **S** | 81.0 | 8 | — | — | Кандидат | Платная реклама | Плагин paid-media операций для 12 рекламных платформ: детерминированные аудиты, диагностика бюджета/MER, скор… |
-| 10 | [boringmarketer/boring-marketing-skills](cards/boringmarketer__boring-marketing-skills.md) | **S** | 80.7 | 8 | — | — | Кандидат | Маркетинг и контент | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
-| 11 | [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) | **S** | 80.6 | 8 | — | — | Кандидат | Проверка идей и стартап | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
-| 12 | [AIDevGTM/gtm-cofounder](cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | Продажи, outbound, GTM | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
-| 13 | [JoelLewis/finance_skills](cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | Финансы, учёт, налоги | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
-| 14 | [thatrebeccarae/claude-marketing](cards/thatrebeccarae__claude-marketing.md) | **A** | 78.7 | 8 | — | — | Кандидат | Маркетинг и контент | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
-| 15 | [VoltAgent/awesome-agent-skills](cards/VoltAgent__awesome-agent-skills.md) | **A** | 78.6 | 7 | — | — | Кандидат | Сборники и каталоги | Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей у… |
-| 16 | [ahacker-1/cre-agent-skills](cards/ahacker-1__cre-agent-skills.md) | **A** | 78.0 | 8 | — | — | Кандидат | Недвижимость | 14 пакетов (~90 саб-скилов) для коммерческой недвижимости: андеррайтинг, due diligence, финансирование, броке… |
+| 10 | [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) | **S** | 80.7 | 8 | — | — | Кандидат | Проверка идей и стартап | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
+| 11 | [AIDevGTM/gtm-cofounder](cards/AIDevGTM__gtm-cofounder.md) | **A** | 79.1 | 8 | — | — | Кандидат | Продажи, outbound, GTM | 20 последовательных GTM-скилов для devtools и AI-продуктов: ICP, позиционирование, value prop, первая сотня п… |
+| 12 | [JoelLewis/finance_skills](cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | Финансы, учёт, налоги | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
+| 13 | [thatrebeccarae/claude-marketing](cards/thatrebeccarae__claude-marketing.md) | **A** | 78.8 | 8 | — | — | Кандидат | Маркетинг и контент | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
+| 14 | [VoltAgent/awesome-agent-skills](cards/VoltAgent__awesome-agent-skills.md) | **A** | 78.6 | 7 | — | — | Кандидат | Сборники и каталоги | Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей у… |
+| 15 | [ahacker-1/cre-agent-skills](cards/ahacker-1__cre-agent-skills.md) | **A** | 78.1 | 8 | — | — | Кандидат | Недвижимость | 14 пакетов (~90 саб-скилов) для коммерческой недвижимости: андеррайтинг, due diligence, финансирование, броке… |
+| 16 | [boringmarketer/boring-marketing-skills](cards/boringmarketer__boring-marketing-skills.md) | **A** | 77.7 | 8 | — | — | Кандидат | Маркетинг и контент | 32 маркетинговых скила из реальных кампаний: исследование, позиционирование, копирайтинг, лендинги, SEO, AI-п… |
 | 17 | [openaccountants/openaccountants](cards/openaccountants__openaccountants.md) | **A** | 76.8 | 8 | — | — | Кандидат | Финансы, учёт, налоги | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
 | 18 | [CosmoBlk/email-marketing-bible](cards/CosmoBlk__email-marketing-bible.md) | **A** | 76.3 | 8 | — | — | Кандидат | Маркетинг и контент | Операционный мануал по email-маркетингу от основателя SmartrMail: планирование, написание, дизайн, аудит и от… |
 | 19 | [sergebulaev/linkedin-skills](cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | Соцсети | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
-| 20 | [smixs/humanizer-ru](cards/smixs__humanizer-ru.md) | **A** | 75.6 | 8 | — | — | Кандидат | Документы и коммуникации | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
+| 20 | [smixs/humanizer-ru](cards/smixs__humanizer-ru.md) | **A** | 75.7 | 8 | — | — | Кандидат | Документы и коммуникации | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
 
 Полный список — [RATING.md](RATING.md).
 
@@ -48,7 +48,7 @@
 **Анализ бизнеса**
 
 - [Стратегия и консалтинг](categories/strategy.md) — 12; лидер: [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) (S 83.5)
-- [Проверка идей и стартап](categories/validation.md) — 10; лидер: [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) (S 80.6)
+- [Проверка идей и стартап](categories/validation.md) — 10; лидер: [emotixco/claude-skills-founder](cards/emotixco__claude-skills-founder.md) (S 80.7)
 - [Продукт и исследования](categories/product.md) — 3; лидер: [deanpeters/Product-Manager-Skills](cards/deanpeters__Product-Manager-Skills.md) (S 83.5)
 - [Инвестиции и анализ компаний](categories/investing.md) — 3; лидер: [anthropics/financial-services](cards/anthropics__financial-services.md) (S 92.8)
 
@@ -71,7 +71,7 @@
 
 **Прочее**
 
-- [Недвижимость](categories/realestate.md) — 2; лидер: [ahacker-1/cre-agent-skills](cards/ahacker-1__cre-agent-skills.md) (A 78.0)
+- [Недвижимость](categories/realestate.md) — 2; лидер: [ahacker-1/cre-agent-skills](cards/ahacker-1__cre-agent-skills.md) (A 78.1)
 - [Сборники и каталоги](categories/collections.md) — 11; лидер: [anthropics/skills](cards/anthropics__skills.md) (S 89.0)
 
 <!-- END:GENERATED -->

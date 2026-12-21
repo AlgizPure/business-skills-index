@@ -129,3 +129,8 @@ date,repo,old_score,new_score,old_tier,new_tier,feedback_n
 2026-12-14,rohasnagpal/legal-ai-skills,,54.6,,C,0
 2026-12-14,lawve-ai/awesome-legal-skills,,49.6,,C,0
 2026-12-14,w95/awesome-claude-corporate-skills,43.9,55.2,D,C,0
+2026-12-21,boringmarketer/boring-marketing-skills,80.7,77.7,S,A,0
+2026-12-21,Jakeschincariol/youtube-agent-skill,73.8,69.4,A,B,0
+2026-12-21,Jakeschincariol/linkedin-agent-skill,72.7,68.2,A,B,0
+2026-12-21,DogInfantry/claude-skill-management-consultant-B1,64.2,59.8,B,C,0
+2026-12-21,ComposioHQ/awesome-claude-skills,62.0,57.5,B,C,0

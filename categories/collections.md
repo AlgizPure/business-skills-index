@@ -1,16 +1,16 @@
 # Сборники и каталоги
 
-Раздел: Прочее. Позиций: 11. Обновлено: 2026-12-14.
+Раздел: Прочее. Позиций: 11. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 4 | [anthropics/skills](../cards/anthropics__skills.md) | **S** | 89.0 | 9 | — | — | Кандидат | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
-| 7 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.3 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
-| 15 | [VoltAgent/awesome-agent-skills](../cards/VoltAgent__awesome-agent-skills.md) | **A** | 78.6 | 7 | — | — | Кандидат | Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей у… |
-| 28 | [openai/plugins](../cards/openai__plugins.md) | **A** | 72.6 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
+| 7 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
+| 14 | [VoltAgent/awesome-agent-skills](../cards/VoltAgent__awesome-agent-skills.md) | **A** | 78.6 | 7 | — | — | Кандидат | Курируемый awesome-список из 1000+ скилов от официальных команд разработчиков и сообщества с таблицей путей у… |
+| 26 | [openai/plugins](../cards/openai__plugins.md) | **A** | 73.1 | 7 | — | — | Кандидат | Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills. |
 | 44 | [OneWave-AI/claude-skills](../cards/OneWave-AI__claude-skills.md) | **B** | 65.6 | 6 | — | — | Наблюдаем | ~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и раз… |
-| 52 | [borghei/Claude-Skills](../cards/borghei__Claude-Skills.md) | **B** | 64.0 | 7 | — | — | Наблюдаем | 411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг,… |
-| 55 | [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) | **B** | 62.0 | 6 | — | — | Наблюдаем | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
+| 51 | [borghei/Claude-Skills](../cards/borghei__Claude-Skills.md) | **B** | 64.0 | 7 | — | — | Наблюдаем | 411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг,… |
+| 62 | [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) | **C** | 57.5 | 6 | — | — | Наблюдаем | Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app… |
 | 65 | [w95/awesome-claude-corporate-skills](../cards/w95__awesome-claude-corporate-skills.md) | **C** | 55.2 | 5 | — | — | Наблюдаем | Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, за… |
 | 74 | [lawve-ai/awesome-legal-skills](../cards/lawve-ai__awesome-legal-skills.md) | **C** | 49.6 | 5 | — | — | Кандидат | Курируемая коллекция ~650 юридических скилов от практикующих юристов и legaltech-команд по отраслям права и ю… |
 | 80 | [openai/skills](../cards/openai__skills.md) | **D** | 40 | 4 | — | — | Отклонён | Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безоп… |
@@ -29,7 +29,7 @@
 
 Вердикт куратора: Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
 
-### [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) — S 82.3
+### [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) — S 82.4
 
 Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, комплаенса, финансов и C-level-советников, с агентами и командами.
 
@@ -50,7 +50,7 @@
 
 Вердикт куратора: Лучший навигатор экосистемы, но не набор скилов. Хорошо курируемый и часто обновляемый список, акцент на официальные скилы; сам не содержит скилов.
 
-### [openai/plugins](../cards/openai__plugins.md) — A 72.6
+### [openai/plugins](../cards/openai__plugins.md) — A 73.1
 
 Официальный каталог плагинов и скилов OpenAI для Codex: пришёл на смену openai/skills.
 
@@ -78,7 +78,7 @@
 
 Вердикт куратора: Огромный охват с инструментами, но пересекается с другим репо и неоднороден. Похож по структуре на alirezarezvani/claude-skills (вероятно форк/параллельная ветка); много references и релизов, но объём ведёт к неоднородности.
 
-### [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) — B 62.0
+### [ComposioHQ/awesome-claude-skills](../cards/ComposioHQ__awesome-claude-skills.md) — C 57.5
 
 Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.
 

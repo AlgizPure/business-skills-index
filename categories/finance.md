@@ -1,14 +1,14 @@
 # Финансы, учёт, налоги
 
-Раздел: Ведение бизнеса. Позиций: 6. Обновлено: 2026-12-14.
+Раздел: Ведение бизнеса. Позиций: 6. Обновлено: 2026-12-21.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 2 | [anthropics/financial-services](../cards/anthropics__financial-services.md) | **S** | 92.8 | 9 | — | — | Кандидат | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
 | 3 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
-| 13 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
+| 12 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 78.9 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
 | 17 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.8 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
-| 36 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.3 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
+| 34 | [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) | **B** | 69.6 | 7 | — | — | Наблюдаем | 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных,… |
 | 76 | [openaccountant/skills](../cards/openaccountant__skills.md) | **C** | 45.8 | 5 | — | — | Кандидат | 44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, run… |
 
 ## Кратко по каждому
@@ -57,7 +57,7 @@
 
 Вердикт куратора: 2000+ налоговых скилов со ссылками на закон, включая штаты США: пригодится для Heard & Booked. Лицензия AGPL. Выводы проверять у бухгалтера; hosted-коннектор не использовать.
 
-### [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) — B 69.3
+### [Jakeschincariol/seed-skill](../cards/Jakeschincariol__seed-skill.md) — B 69.6
 
 11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных, бизнес-план, финмодель, дек, data room, term sheet и outreach.
 
