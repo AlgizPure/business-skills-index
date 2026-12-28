@@ -78,7 +78,14 @@ def main():
         for f in sorted(lst, key=lambda x: -x["stars"]):
             lines.append(f"- [ ] [{f['repo']}](https://github.com/{f['repo']}) — ★{f['stars']}, создан {f['created']}, push {f['pushed']}, {f['license']}. {f['desc']}")
     out = ROOT / f"inbox/scan/{today}.md"
-    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    if out.exists():
+        # Второй запуск за день: сохраняем пометки куратора и только дописываем новое.
+        body = out.read_text(encoding="utf-8")
+        extra = [ln for ln in lines if ln.startswith("- [ ] [") and ln.split("](", 1)[0][len("- [ ] "):] + "](" not in body]
+        if extra:
+            out.write_text(body.rstrip("\n") + "\n\n## Повторный скан\n\n" + "\n".join(extra) + "\n", encoding="utf-8")
+    else:
+        out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"scan: новых {len(fresh)}, выросли {len(grown)} → {out.relative_to(ROOT)}")
 
 
