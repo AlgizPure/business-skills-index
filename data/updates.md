@@ -4,6 +4,13 @@
 
 ## 2026-12-28
 
+- DogInfantry/claude-skill-management-consultant-B1: обновления (push 2026-12-28), звёзды 195 → 195
+- openaccountants/openaccountants: обновления (push 2026-12-28), звёзды 578 → 579
+- swan-gtm/gtm-skills: обновления (push 2026-12-28), звёзды 261 → 262
+- tradermonty/claude-trading-skills: обновления (push 2026-12-28), звёзды 11333 → 11346
+
+## 2026-12-28
+
 - AIDevGTM/gtm-cofounder: обновления (push 2026-12-21), звёзды 353 → 358
 - AgriciDaniel/claude-seo: новый релиз v3.0.1 (2026-12-24)
 - AgriciDaniel/claude-youtube: обновления (push 2026-12-24), звёзды 1109 → 1209
