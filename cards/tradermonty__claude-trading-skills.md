@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/tradermonty/claude-trading-skills) · Категория: [Инвестиции и анализ компаний](../categories/investing.md)
 
-**Тир S · 83.9/100 · место 5 из 87** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 83.9/100 · место 4 из 94** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -53,7 +53,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-8/10, проверено 2026-12-11. Лучший набор для частного инвестора, но для бизнес-задач вторичен. Нужны платные FMP и FINVIZ.
+8/10, проверено 2026-12-28. Лучший набор для частного инвестора, но для бизнес-задач вторичен. Нужны платные FMP и FINVIZ.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -74,6 +74,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 - [Tradermonty Claude Trading Skills: An Honest Review](https://www.moneyflock.com/contents/articles/tradermonty-claude-trading-skills-review) — blog, 2026-11-29
 - [SkillCritic: tradermonty/claude-trading-skills — with caveats](https://skillcritic.com/skills/tradermonty/claude-trading-skills/) — catalog
+- [Issue #1285: total loss dropped from win rate](https://github.com/tradermonty/claude-trading-skills/issues/1285) — issue, 2026-12-25
 
 ## Отзывы сессий
 
@@ -82,4 +83,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 8/10.
+- 2026-12-28: исправлено завышение доли прибыльных сделок при полной потере (https://github.com/tradermonty/claude-trading-skills/pull/1286); открыт баг перезаписи пакетных разборов (https://github.com/tradermonty/claude-trading-skills/issues/1347). Оценка без изменений.
 

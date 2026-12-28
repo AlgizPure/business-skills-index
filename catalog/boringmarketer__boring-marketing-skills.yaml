@@ -37,14 +37,21 @@ stars: 1034
 last_update: '2026-11-17'
 curator:
   score: 8
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-28'
   verdict_ru: Практичный, протестированный маркетинговый набор. 116 references, Python-тесты с фикстурами, версии; очень практичный контент.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+  - '2026-12-28: маркетинговый пак вошёл в слепой тест MOIC (https://www.moicdigital.com/blog/claude-marketing-skills-test): явного выигрыша перед Claude без скилов нет. Вывод общий по пяти пакам, оценка без изменений.'
 reviews:
   sentiment: none
   summary_ru: 32 бесплатных маркетинговых скилла (research, позиционирование, копирайтинг, SEO, AI-поиск, реклама, email). Репозиторий создан в ноябре 2026; найдены только листинги в каталогах, отзывов нет.
   cons_ru:
   - Очень новый
   - Нет внешних отзывов
+  sources:
+  - title: 'MOIC: We Tested Five Popular Marketing Skills for Claude'
+    url: https://www.moicdigital.com/blog/claude-marketing-skills-test
+    date: '2026-12-22'
+    type: blog
+  pros_ru: []

@@ -1,12 +1,13 @@
 # Продукт и исследования
 
-Раздел: Анализ бизнеса. Позиций: 3. Обновлено: 2026-12-28.
+Раздел: Анализ бизнеса. Позиций: 4. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 6 | [deanpeters/Product-Manager-Skills](../cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
+| 5 | [deanpeters/Product-Manager-Skills](../cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
 | 7 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.6 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
-| 58 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
+| 61 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
+| 69 | [eFounders/10X-method-skills](../cards/eFounders__10X-method-skills.md) | **C** | 59.1 | 6 | — | — | Кандидат | 33 скила венчур-студии Hexa (бывшая eFounders) по её книге The 10x Method: категоризация и проверка идеи, ICP… |
 
 ## Кратко по каждому
 
@@ -42,4 +43,15 @@
 - GTM-стратегия и диагностика продукта
 
 Вердикт куратора: Русскоязычная школа Замесина: JTBD, ценностные предложения, PRD и GTM. Связан с платной школой автора, но скилы самодостаточны. Лицензия неясна.
+
+### [eFounders/10X-method-skills](../cards/eFounders__10X-method-skills.md) — C 59.1
+
+33 скила венчур-студии Hexa (бывшая eFounders) по её книге The 10x Method: категоризация и проверка идеи, ICP, проверка объёма MVP, BANT, аутрич, питч-дек, раунд, найм, ритуалы команды.
+
+- Проверка объёма MVP
+- ICP и квалификация лидов
+- Питч-дек и data room
+- Найм первых сотрудников
+
+Вердикт куратора: Первоисточник: чек-листы цитируются из книги с номерами страниц. Сильный материал для изучения, но лицензия закрывает платную работу с клиентами.
 

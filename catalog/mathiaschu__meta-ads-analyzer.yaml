@@ -1,0 +1,45 @@
+repo: mathiaschu/meta-ads-analyzer
+category: ads
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'Диагностика кампаний Meta Ads: эффект разбивки (breakdown effect), фаза обучения, пересечение аукционов, темп расхода, усталость креатива. Работает с выгрузками CSV и скриншотами, по желанию — с живыми данными через MCP.'
+use_cases_ru:
+- Разбор рекламного кабинета клиента
+- Объяснение, почему Meta тратит бюджет на «дорогой» сегмент
+- Отчёт с рекомендациями
+key_skills:
+- meta-ads-analyzer
+skills_count: 1
+format: skill-md
+language: en
+install: скопировать папку skill/ в ~/.claude/skills/meta-ads-analyzer/; MCP необязателен
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- опционально MCP-сервер meta-ads-mcp и токен Meta
+risk_flags:
+- MCP-шаблон запускает npx -y meta-ads-mcp без закреплённой версии и хранит токен Meta и app secret в .mcp.json
+security_ru: curl|sh нет; для выгрузок CSV ключи не нужны; при подключении MCP закрепить версию пакета и не коммитить .mcp.json
+stars: 487
+last_update: '2026-12-24'
+curator:
+  score: 7
+  reviewed_at: '2026-12-28'
+  verdict_ru: 'Узкий и содержательный скил: запрещает отключать сегменты только по средней цене и требует доказательств для каждого вывода. Начинать с CSV, без MCP.'
+  evidence: Прочитаны README, SKILL.md и шаблон MCP через git clone. В работе не запускался.
+  history:
+  - '2026-12-28: добавлен в индекс (из скана 2026-12-28), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

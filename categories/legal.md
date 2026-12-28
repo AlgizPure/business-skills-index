@@ -4,12 +4,12 @@
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 2 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
-| 21 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 73.8 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
-| 46 | [evolsb/claude-legal-skill](../cards/evolsb__claude-legal-skill.md) | **B** | 65.2 | 7 | — | — | Кандидат | Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными станда… |
-| 72 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 54.7 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
-| 80 | [lawve-ai/awesome-legal-skills](../cards/lawve-ai__awesome-legal-skills.md) | **C** | 46.7 | 5 | — | — | Кандидат | Курируемая коллекция ~650 юридических скилов от практикующих юристов и legaltech-команд по отраслям права и ю… |
-| 84 | [zubair-trabzada/ai-legal-claude](../cards/zubair-trabzada__ai-legal-claude.md) | **D** | 42.2 | 5 | — | — | Наблюдаем | 14 юридических скилов и 5 параллельных агентов: ревью договоров со скором безопасности, риски, сравнение верс… |
+| 1 | [anthropics/knowledge-work-plugins](../cards/anthropics__knowledge-work-plugins.md) | **S** | 92.6 | 9 | — | — | Кандидат | Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс па… |
+| 17 | [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) | **A** | 76.8 | 8 | — | — | Кандидат | Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лиценз… |
+| 48 | [evolsb/claude-legal-skill](../cards/evolsb__claude-legal-skill.md) | **B** | 65.2 | 7 | — | — | Кандидат | Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными станда… |
+| 85 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 51.7 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
+| 87 | [lawve-ai/awesome-legal-skills](../cards/lawve-ai__awesome-legal-skills.md) | **C** | 46.7 | 5 | — | — | Кандидат | Курируемая коллекция ~650 юридических скилов от практикующих юристов и legaltech-команд по отраслям права и ю… |
+| 91 | [zubair-trabzada/ai-legal-claude](../cards/zubair-trabzada__ai-legal-claude.md) | **D** | 42.2 | 5 | — | — | Наблюдаем | 14 юридических скилов и 5 параллельных агентов: ревью договоров со скором безопасности, риски, сравнение верс… |
 
 ## Кратко по каждому
 
@@ -24,7 +24,7 @@
 
 Вердикт куратора: Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.
 
-### [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) — A 73.8
+### [openaccountants/openaccountants](../cards/openaccountants__openaccountants.md) — A 76.8
 
 Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лицензированными бухгалтерами, плюс калькуляторы и MCP-сервер.
 
@@ -46,11 +46,11 @@
 
 Вердикт куратора: Методически сильный юридический скил. Хорошо обоснованная методика (CUAD, бенчмарки), файл назван skill.md в нижнем регистре; тестов нет.
 
-### [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) — C 54.7
+### [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) — C 51.7
 
 ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный уклон в право Индии), проверка юрисдикции перед применением норм, data room с цитированием.
 
-- Первичный разбор договора и претензии
+- Разбор претензии и спора
 - Чек-листы комплаенса по юрисдикции
 - Черновики писем и процессуальных документов
 - Data room с цитируемым поиском

@@ -1,14 +1,16 @@
 # Платная реклама
 
-Раздел: Рост и заработок. Позиций: 5. Обновлено: 2026-12-28.
+Раздел: Рост и заработок. Позиций: 7. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 9 | [AgriciDaniel/claude-ads](../cards/AgriciDaniel__claude-ads.md) | **S** | 81.0 | 8 | — | — | Кандидат | Плагин paid-media операций для 12 рекламных платформ: детерминированные аудиты, диагностика бюджета/MER, скор… |
 | 13 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.8 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
 | 32 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.8 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
-| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.7 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
-| 78 | [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) | **C** | 52.7 | 5 | — | — | Кандидат | 11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-t… |
+| 35 | [mathiaschu/meta-ads-analyzer](../cards/mathiaschu__meta-ads-analyzer.md) | **B** | 69.6 | 7 | — | — | Кандидат | Диагностика кампаний Meta Ads: эффект разбивки (breakdown effect), фаза обучения, пересечение аукционов, темп… |
+| 68 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.7 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
+| 74 | [coleschaffer/dtc-copywriting-skills](../cards/coleschaffer__dtc-copywriting-skills.md) | **C** | 56.1 | 6 | — | — | Кандидат | 44 скила прямого отклика по методу RMBC Стефана Джорджи (Research → Mechanism → Brief → Copy): офферы, реклам… |
+| 84 | [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) | **C** | 52.7 | 5 | — | — | Кандидат | 11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-t… |
 
 ## Кратко по каждому
 
@@ -45,6 +47,16 @@
 
 Вердикт куратора: Отличная методика, но воронка в платный MCP. Сильный единый стандарт скилов (SKILL-STANDARD.md: input contract, reconcile, пороги); навязчивое промо Ryze.
 
+### [mathiaschu/meta-ads-analyzer](../cards/mathiaschu__meta-ads-analyzer.md) — B 69.6
+
+Диагностика кампаний Meta Ads: эффект разбивки (breakdown effect), фаза обучения, пересечение аукционов, темп расхода, усталость креатива. Работает с выгрузками CSV и скриншотами, по желанию — с живыми данными через MCP.
+
+- Разбор рекламного кабинета клиента
+- Объяснение, почему Meta тратит бюджет на «дорогой» сегмент
+- Отчёт с рекомендациями
+
+Вердикт куратора: Узкий и содержательный скил: запрещает отключать сегменты только по средней цене и требует доказательств для каждого вывода. Начинать с CSV, без MCP.
+
 ### [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) — C 59.7
 
 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.
@@ -54,6 +66,17 @@
 - Расчёт маржи после комиссий
 
 Вердикт куратора: Тот же автор, что founder-skill и youtube-agent-skill; полный цикл «найти — разобрать — запустить», но молодой репозиторий и юридически скользкая идея клонирования.
+
+### [coleschaffer/dtc-copywriting-skills](../cards/coleschaffer__dtc-copywriting-skills.md) — C 56.1
+
+44 скила прямого отклика по методу RMBC Стефана Джорджи (Research → Mechanism → Brief → Copy): офферы, рекламные углы и хуки, VSL, лендинги, письма, апселлы, проверка текста.
+
+- Рекламные углы и хуки для DTC-бренда
+- Скрипт VSL
+- Цепочка писем и брошенная корзина
+- Аудит креатива
+
+Вердикт куратора: Полный конвейер текстов по известной методике, полезен креативному агентству. Мешают служебная преамбула и реклама автора методики.
 
 ### [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) — C 52.7
 

@@ -1,0 +1,49 @@
+repo: oathdriven/rymac-skills
+category: marketing
+also:
+- sales
+- validation
+status: candidate
+type: community
+used_in: []
+purpose_ru: '14 скилов практика для агентств и услуг: проверка ниши, продающие страницы, VSL, SEO/AEO-статьи, калькулятор потерь, серия писем и call-funnel — схема «чат, SMS и голосовой агент → запись на звонок» с эскалацией экстренных обращений человеку.'
+use_cases_ru:
+- Схема приёма обращений и записи для местного бизнеса
+- Проверка ниши до запуска
+- Калькулятор упущенной выручки на лендинг
+- Продающая страница и VSL
+key_skills:
+- rymac-call-funnel
+- rymac-niche-research
+- rymac-profit-calculator
+- rymac-sales-page-builder
+- rymac-relationship-sequence
+- rymac-aeo-blog-writer
+skills_count: 14
+format: skill-md
+language: en
+install: скопировать нужные папки skills/rymac-* в ~/.claude/skills/
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: by-standard
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps: []
+security_ru: Инструкции без установщика и исполняемых скриптов; call-funnel описывает подключение внешних сервисов (Twilio, Vapi, CRM)
+stars: 40
+last_update: '2026-11-18'
+curator:
+  score: 7
+  reviewed_at: '2026-12-28'
+  verdict_ru: 'Редкий набор с готовой логикой приёма обращений: ключевые слова экстренности, передача человеку, нерабочие часы, единый календарь. Аудитория маленькая, обновлений с ноября нет.'
+  evidence: Прочитаны README и SKILL.md rymac-call-funnel через git clone. В работе не запускался.
+  history:
+  - '2026-12-28: добавлен в индекс (из скана 2026-12-28), статус candidate, оценка 7/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

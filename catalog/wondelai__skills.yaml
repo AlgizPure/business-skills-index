@@ -31,7 +31,7 @@ agents:
   codex: declared
   cursor: declared
   claude-ai: declared
-  antigravity: by-standard
+  antigravity: declared
   kimi: by-standard
 license: MIT
 deps:
@@ -41,11 +41,12 @@ stars: 3315
 last_update: '2026-11-30'
 curator:
   score: 8
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-28'
   verdict_ru: Глубокие книжные фреймворки с метаскилами. Более 1000 references, плагины по спецификации Agent Plugins, релизы; много дублей под разные агенты.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+  - '2026-12-28: v1.11.0 (https://github.com/wondelai/skills/releases/tag/v1.11.0) — исправлена установка в Codex, добавлены инструкции для Antigravity и Gemini CLI, партнёрские метки убраны из ссылок на книги в плагинах. Оценка без изменений.'
 reviews:
   sentiment: mixed
   summary_ru: 'Скиллы на основе ~50 известных бизнес-книг (продукт, маркетинг, продажи). Substack-обзор восторженный («кто-то превратил 50 лучших книг в скиллы»), SkillCritic — с оговорками: в основном текст промптов, нет тестов.'

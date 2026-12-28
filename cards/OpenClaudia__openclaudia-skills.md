@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/OpenClaudia/openclaudia-skills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [SEO и AI-поиск (GEO)](../categories/seo.md)
 
-**Тир B · 63.2/100 · место 55 из 87** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 63.2/100 · место 58 из 94** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -53,7 +53,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-6/10, проверено 2026-12-11. Широко, но неравномерно по глубине. Широкий охват, часть скилов — тонкие обёртки над API; без тестов и релизов.
+6/10, проверено 2026-12-28. Широко, но неравномерно по глубине. Широкий охват, часть скилов — тонкие обёртки над API; без тестов и релизов.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -73,6 +73,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [OpenClaudia Skills: 34 or 78, and the API Key Bill](https://hysenlabs.com/projects/openclaudia-openclaudia-skills) — blog
 - [seoagent skill-grader: openclaudia-skills graded C](https://seoagent.com/skill-grader/OpenClaudia/openclaudia-skills) — catalog
 - [aigrowthrank: OpenClaudia Skills security review](https://aigrowthrank.com/en/skills/openclaudia-skills/) — catalog
+- [MOIC: We Tested Five Popular Marketing Skills for Claude](https://www.moicdigital.com/blog/claude-marketing-skills-test) — blog, 2026-12-22
 
 ## Отзывы сессий
 
@@ -81,4 +82,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 6/10.
+- 2026-12-28: маркетинговый пак вошёл в слепой тест MOIC (https://www.moicdigital.com/blog/claude-marketing-skills-test): явного выигрыша перед Claude без скилов нет. Вывод общий по пяти пакам, оценка без изменений.
 

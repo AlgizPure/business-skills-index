@@ -4,13 +4,13 @@
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 1 | [anthropics/financial-services](../cards/anthropics__financial-services.md) | **S** | 92.8 | 9 | — | — | Кандидат | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
-| 5 | [tradermonty/claude-trading-skills](../cards/tradermonty__claude-trading-skills.md) | **S** | 83.9 | 8 | — | — | Кандидат | ~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скрине… |
+| 2 | [anthropics/financial-services](../cards/anthropics__financial-services.md) | **S** | 89.8 | 9 | — | — | Кандидат | Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth… |
+| 4 | [tradermonty/claude-trading-skills](../cards/tradermonty__claude-trading-skills.md) | **S** | 83.9 | 8 | — | — | Кандидат | ~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скрине… |
 | 12 | [JoelLewis/finance_skills](../cards/JoelLewis__finance_skills.md) | **A** | 79.0 | 8 | — | — | Кандидат | 91 скил в 7 плагинах для финансовых услуг (США): математика доходности, управление активами, комплаенс (AML,… |
 
 ## Кратко по каждому
 
-### [anthropics/financial-services](../cards/anthropics__financial-services.md) — S 92.8
+### [anthropics/financial-services](../cards/anthropics__financial-services.md) — S 89.8
 
 Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth management (DCF, LBO, comps, KYC, сверки).
 

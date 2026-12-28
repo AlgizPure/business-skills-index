@@ -37,11 +37,12 @@ stars: 10574
 last_update: '2026-12-11'
 curator:
   score: 8
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-28'
   verdict_ru: Лучший набор для частного инвестора, но для бизнес-задач вторичен. Нужны платные FMP и FINVIZ.
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
+  - '2026-12-28: исправлено завышение доли прибыльных сделок при полной потере (https://github.com/tradermonty/claude-trading-skills/pull/1286); открыт баг перезаписи пакетных разборов (https://github.com/tradermonty/claude-trading-skills/issues/1347). Оценка без изменений.'
 reviews:
   sentiment: positive
   summary_ru: '74–77 трейдинговых скиллов (режим рынка, скринеры VCP/CANSLIM, position sizing, журнал сделок). Подробный честный обзор MoneyFlock: «мастерская, а не робот», активно поддерживается (1500 коммитов, 41 контрибьютор), индекс честно показывает непроверенные скиллы. SkillCritic: требует платных FMP/FINVIZ, Alpaca.'
@@ -62,3 +63,7 @@ reviews:
     url: https://skillcritic.com/skills/tradermonty/claude-trading-skills/
     date: null
     type: catalog
+  - title: 'Issue #1285: total loss dropped from win rate'
+    url: https://github.com/tradermonty/claude-trading-skills/issues/1285
+    date: '2026-12-25'
+    type: issue

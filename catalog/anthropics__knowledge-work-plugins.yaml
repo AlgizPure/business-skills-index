@@ -42,11 +42,12 @@ stars: 37868
 last_update: '2026-12-10'
 curator:
   score: 9
-  reviewed_at: '2026-12-11'
+  reviewed_at: '2026-12-28'
   verdict_ru: 'Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.'
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 9/10. '
+  - '2026-12-28: маркетинговый пак вошёл в слепой тест MOIC (https://www.moicdigital.com/blog/claude-marketing-skills-test): явного выигрыша перед Claude без скилов нет. Вывод общий по пяти пакам, оценка без изменений.'
 reviews:
   sentiment: positive
   summary_ru: Официальные плагины Anthropic для Claude Cowork/Code по функциям (sales, finance, legal, marketing, PM, data и др.). В обзорах и на Reddit Data Analysis, Productivity и Sales называют самыми полезными «из коробки», остальным нужна настройка под компанию; ценность сильно зависит от подключённых коннекторов (CRM, хранилища данных).
@@ -83,3 +84,7 @@ reviews:
     url: https://github.com/anthropics/knowledge-work-plugins/issues/1470
     date: null
     type: issue
+  - title: 'MOIC: We Tested Five Popular Marketing Skills for Claude'
+    url: https://www.moicdigital.com/blog/claude-marketing-skills-test
+    date: '2026-12-22'
+    type: blog

@@ -1,13 +1,15 @@
 # E-commerce и маркетплейсы
 
-Раздел: Рост и заработок. Позиций: 4. Обновлено: 2026-12-28.
+Раздел: Рост и заработок. Позиций: 6. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 25 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
-| 60 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.6 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
-| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.7 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
-| 67 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.5 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
+| 63 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.6 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
+| 68 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.7 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
+| 71 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.5 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
+| 74 | [coleschaffer/dtc-copywriting-skills](../cards/coleschaffer__dtc-copywriting-skills.md) | **C** | 56.1 | 6 | — | — | Кандидат | 44 скила прямого отклика по методу RMBC Стефана Джорджи (Research → Mechanism → Brief → Copy): офферы, реклам… |
+| 83 | [maverickmaltin/marketplace-skill](../cards/maverickmaltin__marketplace-skill.md) | **C** | 52.8 | 5 | — | — | Кандидат | 13 скилов для перепродажи вещей на Facebook Marketplace: объявление по фото, цена по реальным продажам, ответ… |
 
 ## Кратко по каждому
 
@@ -53,4 +55,25 @@
 - Защита бренда от контрафакта
 
 Вердикт куратора: Широко, но нарушения формата и шаблонность. Часть SKILL.md без YAML-frontmatter (не соответствует стандарту), качество неоднородное; есть отдельные тесты.
+
+### [coleschaffer/dtc-copywriting-skills](../cards/coleschaffer__dtc-copywriting-skills.md) — C 56.1
+
+44 скила прямого отклика по методу RMBC Стефана Джорджи (Research → Mechanism → Brief → Copy): офферы, рекламные углы и хуки, VSL, лендинги, письма, апселлы, проверка текста.
+
+- Рекламные углы и хуки для DTC-бренда
+- Скрипт VSL
+- Цепочка писем и брошенная корзина
+- Аудит креатива
+
+Вердикт куратора: Полный конвейер текстов по известной методике, полезен креативному агентству. Мешают служебная преамбула и реклама автора методики.
+
+### [maverickmaltin/marketplace-skill](../cards/maverickmaltin__marketplace-skill.md) — C 52.8
+
+13 скилов для перепродажи вещей на Facebook Marketplace: объявление по фото, цена по реальным продажам, ответы покупателям, торг, поиск вещей для перепродажи, учёт продаж.
+
+- Перепродажа вещей в США
+- Оценка цены по проданным лотам
+- Учёт маржи перепродажи
+
+Вердикт куратора: Прямой, но мелкий заработок для жителя США. Репозиторию полторы недели.
 

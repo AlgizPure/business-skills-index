@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/anthropics/knowledge-work-plugins) · Категория: [Операции и управление](../categories/operations.md) · [Продажи, outbound, GTM](../categories/sales.md) · [Финансы, учёт, налоги](../categories/finance.md) · [Маркетинг и контент](../categories/marketing.md) · [Право и комплаенс](../categories/legal.md)
 
-**Тир S · 92.6/100 · место 2 из 87** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 92.6/100 · место 1 из 94** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -54,7 +54,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-9/10, проверено 2026-12-11. Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.
+9/10, проверено 2026-12-28. Лучшая отправная точка для ведения бизнеса. Это официальные плагины Anthropic по ролям: small-business, sales, finance, marketing, operations, legal, product-management. Полную пользу дают с подключёнными CRM и таблицами. Для Heard & Booked и клиник сначала смотреть small-business, sales и operations.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -79,6 +79,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [Claude World: Anthropic Knowledge Work Plugins overview](https://claude-world.com/articles/anthropic-knowledge-work-plugins-overview/) — blog
 - [HN: Anthropic – Legal Productivity Plugin](https://news.ycombinator.com/item?id=46883133) — hn
 - [GitHub issue #1470: invoice-chase sends reminders on disputed invoices](https://github.com/anthropics/knowledge-work-plugins/issues/1470) — issue
+- [MOIC: We Tested Five Popular Marketing Skills for Claude](https://www.moicdigital.com/blog/claude-marketing-skills-test) — blog, 2026-12-22
 
 ## Отзывы сессий
 
@@ -87,4 +88,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 9/10.
+- 2026-12-28: маркетинговый пак вошёл в слепой тест MOIC (https://www.moicdigital.com/blog/claude-marketing-skills-test): явного выигрыша перед Claude без скилов нет. Вывод общий по пяти пакам, оценка без изменений.
 

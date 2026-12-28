@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/AgriciDaniel/claude-seo) · Категория: [SEO и AI-поиск (GEO)](../categories/seo.md)
 
-**Тир B · 62.6/100 · место 56 из 87** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 62.6/100 · место 59 из 94** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -55,7 +55,7 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-6/10, проверено 2026-12-21. Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
+6/10, проверено 2026-12-28. Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -85,6 +85,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [GitHub issue #321: Schema hook writes to stdout, LLM does math](https://github.com/AgriciDaniel/claude-seo/issues/321) — issue
 - [claude-seo v3.0.0 release](https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0) — issue, 2026-12-14
 - [Issue #617: paid DataForSEO calls without cost check](https://github.com/AgriciDaniel/claude-seo/issues/617) — issue, 2026-12-18
+- [PR #624: claude-seo 4.0.0 approval gate](https://github.com/AgriciDaniel/claude-seo/pull/624) — issue, 2026-12-23
 
 ## Отзывы сессий
 
@@ -94,4 +95,5 @@ declared — заявлено автором; by-standard — по открыт�
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 7/10. Оценка снижена с 9 до 7 из-за скрытого промо и сигнала сканера.
 - 2026-12-21: оценка 7 → 6: релиз v3.0.0 (https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.0) с ломающими изменениями оставил DataForSEO единственным платным провайдером, а issue #617 (https://github.com/AgriciDaniel/claude-seo/issues/617) показывает платные вызовы без проверки стоимости; вместе с прежними промо-флагами это повышает риск для клиентских проектов.
+- 2026-12-28: v3.0.1 (https://github.com/AgriciDaniel/claude-seo/releases/tag/v3.0.1) исправила расчёт цен DataForSEO: 3.0.0 показывала вдвое меньше. #617 не закрыт; версия 4.0.0 с обязательным подтверждением платных запросов пока в открытом PR #624 (https://github.com/AgriciDaniel/claude-seo/pull/624). Оценка без изменений.
 

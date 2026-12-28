@@ -148,3 +148,17 @@ date,repo,old_score,new_score,old_tier,new_tier,feedback_n
 2026-12-28,growthenginenowoslawski/coldoutboundskills,73.4,70.4,A,A,0
 2026-12-28,DogInfantry/claude-skill-management-consultant-B1,59.8,67.3,C,B,0
 2026-12-28,anthropics/launch-your-agent,68.4,63.9,B,B,0
+2026-12-28,anthropics/financial-services,92.8,89.8,S,S,0
+2026-12-28,anthropics/skills,89.0,86.0,S,S,0
+2026-12-28,coreyhaines31/marketingskills,90.0,83.0,S,S,0
+2026-12-28,openaccountants/openaccountants,73.8,76.8,A,A,0
+2026-12-28,sergebulaev/linkedin-skills,76.5,73.5,A,A,0
+2026-12-28,mathiaschu/meta-ads-analyzer,,69.6,,B,0
+2026-12-28,David-Precoil/testing-business-ideas-with-claude,69.8,66.8,B,B,0
+2026-12-28,oathdriven/rymac-skills,,66.1,,B,0
+2026-12-28,mykpono/ultimate-seo-geo,,63.7,,B,0
+2026-12-28,eFounders/10X-method-skills,,59.1,,C,0
+2026-12-28,AbdullaAlzarooni/ultimate-real-estate-calculator,,56.2,,C,0
+2026-12-28,coleschaffer/dtc-copywriting-skills,,56.1,,C,0
+2026-12-28,maverickmaltin/marketplace-skill,,52.8,,C,0
+2026-12-28,rohasnagpal/legal-ai-skills,54.7,51.7,C,C,0

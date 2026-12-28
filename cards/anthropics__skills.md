@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/anthropics/skills) · Категория: [Документы и коммуникации](../categories/documents.md) · [Сборники и каталоги](../categories/collections.md)
 
-**Тир S · 89.0/100 · место 4 из 87** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 86.0/100 · место 3 из 94** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -49,11 +49,12 @@ declared — заявлено автором; by-standard — по открыт�
 ## Зависимости и риски
 
 - Зависимость: Python-скрипты (LibreOffice, openpyxl и т.п.), Anthropic API для claude-api
+- Риск: docx: LibreOffice загружает библиотеку по фиксированному пути в /tmp, другой вредоносный скил может подменить её (Poisoned Pair, не исправлено)
 - Безопасность: не замечено (сетевые вызовы только к api.anthropic.com в claude-api)
 
 ## Оценка куратора
 
-9/10, проверено 2026-12-21. Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
+9/10, проверено 2026-12-28. Эталон формата SKILL.md. Для бизнеса полезны документные скилы docx, xlsx, pptx и pdf. У документных скилов не-OSS лицензия; для внутренней работы это неважно.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -76,6 +77,7 @@ declared — заявлено автором; by-standard — по открыт�
 - [HN: What's inside the trending skills repos for Claude Code](https://news.ycombinator.com/item?id=48383438) — hn
 - [Claude: Skills](https://claude.com/skills) — blog
 - [Issue #2422: eval viewer script escape](https://github.com/anthropics/skills/issues/2422) — issue, 2026-12-19
+- [AIR: Poisoned Pair](https://www.air.security/blog-posts/poisoned-pair) — blog, 2026-12-21
 
 ## Отзывы сессий
 
@@ -85,4 +87,5 @@ declared — заявлено автором; by-standard — по открыт�
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 9/10.
 - 2026-12-21: issue #2422 (https://github.com/anthropics/skills/issues/2422): eval viewer в skill-creator не экранирует </script> в выводе модели; #2429 — осиротевшие процессы после run_eval. На бизнес-скилы не влияет, оценка без изменений.
+- 2026-12-28: добавлен флаг риска по исследованию AIR Poisoned Pair (https://www.air.security/blog-posts/poisoned-pair). Нужны Linux с запретом Unix-сокетов и уже установленный вредоносный скил; об атаках не сообщается; PR с исправлением открыт (https://github.com/anthropics/skills/pull/2460). Оценка куратора без изменений.
 

@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/anthropics/financial-services) · Категория: [Финансы, учёт, налоги](../categories/finance.md) · [Инвестиции и анализ компаний](../categories/investing.md)
 
-**Тир S · 92.8/100 · место 1 из 87** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 89.8/100 · место 2 из 94** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -49,11 +49,12 @@ declared — заявлено автором; by-standard — по открыт�
 ## Зависимости и риски
 
 - Зависимость: Платные дата-коннекторы MCP (FactSet, S&P, PitchBook и др. по желанию), Microsoft 365 add-in, Claude Managed Agents API
+- Риск: kyc-screener 0.1.0 может выдать «clear» при пробелах в проверке (#434); до исправления не использовать для решений
 - Безопасность: не замечено; админ-скрипты MS365 работают с Azure-ключами (ожидаемо)
 
 ## Оценка куратора
 
-9/10, проверено 2026-12-11. Официальный эталон для финансового анализа: модели, DCF, отчёты, due diligence. Ориентирован на инвестбанкинг и PE. Для МСБ берите отдельные скилы анализа и моделей. Платные дата-провайдеры через MCP нужны только для рыночных данных.
+9/10, проверено 2026-12-28. Официальный эталон для финансового анализа: модели, DCF, отчёты, due diligence. Ориентирован на инвестбанкинг и PE. Для МСБ берите отдельные скилы анализа и моделей. Платные дата-провайдеры через MCP нужны только для рыночных данных.
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
@@ -68,6 +69,7 @@ declared — заявлено автором; by-standard — по открыт�
 - Минус: Коннекторы рассчитаны на платные дата-провайдеры (FactSet, S&P, PitchBook и т.п.)
 - Минус: Дублирующиеся скиллы, черновое качество
 - Минус: Wealth-management плагин удалён (issue #367)
+- Минус: Открытые ошибки в kyc-screener, dcf-model и 3-statement-model
 
 Источники:
 
@@ -75,6 +77,8 @@ declared — заявлено автором; by-standard — по открыт�
 - [Anthropic Financial Services Plugins Review 2026](https://consultance.ai/blog/anthropic-financial-services-plugins-review-2026) — blog
 - [HN discussion: financial-services](https://news.ycombinator.com/item?id=48023533) — hn
 - [GitHub issue #367: wealth-management plugin removed](https://github.com/anthropics/financial-services/issues/367) — issue
+- [Issue #434: kyc-screener gaps become clear](https://github.com/anthropics/financial-services/issues/434) — issue, 2026-12-24
+- [PR #431: dcf-model exit multiple discounting](https://github.com/anthropics/financial-services/pull/431) — issue, 2026-12-23
 
 ## Отзывы сессий
 
@@ -83,4 +87,5 @@ declared — заявлено автором; by-standard — по открыт�
 ## История решений куратора
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 9/10.
+- 2026-12-28: добавлен флаг риска: в ~160 синтетических прогонах kyc-screener скилы не загружались, а пробелы превращались в «clear» (https://github.com/anthropics/financial-services/issues/434); открыт PR об ошибке dcf-model, завышение терминальной стоимости на 4,9% в примере (https://github.com/anthropics/financial-services/pull/431). Оценка куратора без изменений.
 

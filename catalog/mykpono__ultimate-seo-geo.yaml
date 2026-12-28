@@ -1,0 +1,44 @@
+repo: mykpono/ultimate-seo-geo
+category: seo
+also:
+- marketing
+status: candidate
+type: community
+used_in: []
+purpose_ru: 'SEO и GEO-агент: аудит сайта с баллами, видимость в AI-ответах, Schema.org, локальное SEO, отслеживание изменений. Проверки делают Python-скрипты, а не только модель.'
+use_cases_ru:
+- Технический аудит сайта клиента
+- Проверка видимости в AI-поиске
+- Локальное SEO для местного бизнеса
+key_skills:
+- ultimate-seo-geo
+skills_count: 1
+format: claude-plugin
+language: en
+install: /plugin marketplace add mykpono/ultimate-seo-geo && /plugin install ultimate-seo-geo@ultimate-seo-geo; pip install -r requirements.txt
+agents:
+  claude-code: declared
+  claude-ai: by-standard
+  codex: declared
+  antigravity: by-standard
+  kimi: by-standard
+license: MIT
+deps:
+- Python, requests, beautifulsoup4
+- опционально Playwright
+security_ru: curl|sh нет; скрипты обращаются к проверяемому сайту; платный провайдер данных не обязателен
+stars: 122
+last_update: '2026-12-23'
+curator:
+  score: 6
+  reviewed_at: '2026-12-28'
+  verdict_ru: 'Кандидат на замену claude-seo там, где не нужен платный DataForSEO: измеряет скриптами и отделяет измеренное от оценочного.'
+  evidence: Прочитаны README, SKILL.md и requirements.txt через git clone. В работе не запускался.
+  history:
+  - '2026-12-28: добавлен в индекс (из скана 2026-12-28), статус candidate, оценка 6/10.'
+reviews:
+  sentiment: none
+  summary_ru: Независимых отзывов не найдено.
+  pros_ru: []
+  cons_ru: []
+  sources: []

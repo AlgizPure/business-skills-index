@@ -2,29 +2,6 @@
  "generated": "2026-12-28",
  "rows": [
   {
-   "repo": "anthropics/financial-services",
-   "id": "anthropics__financial-services",
-   "category": "finance",
-   "status": "candidate",
-   "score": 92.8,
-   "tier": "S",
-   "curator": 9,
-   "field": 9.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 42323,
-   "pushed_at": "2026-11-30",
-   "license": "Apache-2.0",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 112,
-   "purpose_ru": "Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth management (DCF, LBO, comps, KYC, сверки).",
-   "rank": 1
-  },
-  {
    "repo": "anthropics/knowledge-work-plugins",
    "id": "anthropics__knowledge-work-plugins",
    "category": "operations",
@@ -45,14 +22,14 @@
    "agents_ok": [],
    "skills_count": 256,
    "purpose_ru": "Официальные плагины Anthropic по ролям (sales, finance, legal, HR, marketing, data, ops, engineering) плюс партнёрские (Slack, Zoom, Carta и др.) для Cowork.",
-   "rank": 2
+   "rank": 1
   },
   {
-   "repo": "coreyhaines31/marketingskills",
-   "id": "coreyhaines31__marketingskills",
-   "category": "marketing",
+   "repo": "anthropics/financial-services",
+   "id": "anthropics__financial-services",
+   "category": "finance",
    "status": "candidate",
-   "score": 90.0,
+   "score": 89.8,
    "tier": "S",
    "curator": 9,
    "field": 9.0,
@@ -61,21 +38,21 @@
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 68898,
-   "pushed_at": "2026-12-25",
-   "license": "MIT",
+   "stars": 42323,
+   "pushed_at": "2026-11-30",
+   "license": "Apache-2.0",
    "used_in": [],
    "agents_ok": [],
-   "skills_count": 53,
-   "purpose_ru": "Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, запуски.",
-   "rank": 3
+   "skills_count": 112,
+   "purpose_ru": "Официальные референсные агенты, скилы и коннекторы Anthropic для инвестбанкинга, equity research, PE и wealth management (DCF, LBO, comps, KYC, сверки).",
+   "rank": 2
   },
   {
    "repo": "anthropics/skills",
    "id": "anthropics__skills",
    "category": "documents",
    "status": "candidate",
-   "score": 89.0,
+   "score": 86.0,
    "tier": "S",
    "curator": 9,
    "field": 9.0,
@@ -91,7 +68,7 @@
    "agents_ok": [],
    "skills_count": 20,
    "purpose_ru": "Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, skill-creator и др.",
-   "rank": 4
+   "rank": 3
   },
   {
    "repo": "tradermonty/claude-trading-skills",
@@ -114,7 +91,7 @@
    "agents_ok": [],
    "skills_count": 177,
    "purpose_ru": "~80 скилов (с дублями в плагинах) для частного инвестора и свинг-трейдера: анализ рынка, ширина рынка, скринеры (CANSLIM, дивиденды), бэктест, риск-менеджмент и журнал сделок.",
-   "rank": 5
+   "rank": 4
   },
   {
    "repo": "deanpeters/Product-Manager-Skills",
@@ -137,6 +114,29 @@
    "agents_ok": [],
    "skills_count": 235,
    "purpose_ru": "Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery, PRD, приоритизация, ценообразование, EOL, карьера PM.",
+   "rank": 5
+  },
+  {
+   "repo": "coreyhaines31/marketingskills",
+   "id": "coreyhaines31__marketingskills",
+   "category": "marketing",
+   "status": "candidate",
+   "score": 83.0,
+   "tier": "S",
+   "curator": 8,
+   "field": 8.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 68898,
+   "pushed_at": "2026-12-25",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 53,
+   "purpose_ru": "Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, запуски.",
    "rank": 6
   },
   {
@@ -370,26 +370,26 @@
    "rank": 16
   },
   {
-   "repo": "sergebulaev/linkedin-skills",
-   "id": "sergebulaev__linkedin-skills",
-   "category": "social",
+   "repo": "openaccountants/openaccountants",
+   "id": "openaccountants__openaccountants",
+   "category": "finance",
    "status": "candidate",
-   "score": 76.5,
+   "score": 76.8,
    "tier": "A",
-   "curator": 7,
-   "field": 7.0,
+   "curator": 8,
+   "field": 8.0,
    "feedback_n": 0,
    "confidence": "нет отзывов",
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 8318,
-   "pushed_at": "2026-12-23",
-   "license": "MIT",
+   "stars": 578,
+   "pushed_at": "2026-12-27",
+   "license": "AGPL-3.0",
    "used_in": [],
    "agents_ok": [],
-   "skills_count": 12,
-   "purpose_ru": "12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee advocacy; снимают признаки AI и ждут одобрения перед публикацией.",
+   "skills_count": 2619,
+   "purpose_ru": "Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лицензированными бухгалтерами, плюс калькуляторы и MCP-сервер.",
    "rank": 17
   },
   {
@@ -462,26 +462,26 @@
    "rank": 20
   },
   {
-   "repo": "openaccountants/openaccountants",
-   "id": "openaccountants__openaccountants",
-   "category": "finance",
+   "repo": "sergebulaev/linkedin-skills",
+   "id": "sergebulaev__linkedin-skills",
+   "category": "social",
    "status": "candidate",
-   "score": 73.8,
+   "score": 73.5,
    "tier": "A",
-   "curator": 8,
-   "field": 8.0,
+   "curator": 7,
+   "field": 7.0,
    "feedback_n": 0,
    "confidence": "нет отзывов",
    "worked": 0,
    "partial": 0,
    "failed": 0,
-   "stars": 578,
-   "pushed_at": "2026-12-27",
-   "license": "AGPL-3.0",
+   "stars": 8318,
+   "pushed_at": "2026-12-23",
+   "license": "MIT",
    "used_in": [],
    "agents_ok": [],
-   "skills_count": 2619,
-   "purpose_ru": "Более 2000 налоговых скилов по 190+ странам и штатам, каждая цифра со ссылкой на закон; часть одобрена лицензированными бухгалтерами, плюс калькуляторы и MCP-сервер.",
+   "skills_count": 12,
+   "purpose_ru": "12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee advocacy; снимают признаки AI и ждут одобрения перед публикацией.",
    "rank": 21
   },
   {
@@ -761,29 +761,6 @@
    "rank": 33
   },
   {
-   "repo": "David-Precoil/testing-business-ideas-with-claude",
-   "id": "David-Precoil__testing-business-ideas-with-claude",
-   "category": "validation",
-   "status": "candidate",
-   "score": 69.8,
-   "tier": "B",
-   "curator": 7,
-   "field": 7.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 65,
-   "pushed_at": "2026-12-14",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 1,
-   "purpose_ru": "Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test — достаёт допущения из идеи или канвы, раскладывает по желательности, жизнеспособности и реализуемости, выбирает самые рискованные и предлагает эксперименты.",
-   "rank": 34
-  },
-  {
    "repo": "Jakeschincariol/seed-skill",
    "id": "Jakeschincariol__seed-skill",
    "category": "validation",
@@ -804,6 +781,29 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для привлечения seed-раунда: конкурентный анализ по отзывам, подбор инвесторов из публичных данных, бизнес-план, финмодель, дек, data room, term sheet и outreach.",
+   "rank": 34
+  },
+  {
+   "repo": "mathiaschu/meta-ads-analyzer",
+   "id": "mathiaschu__meta-ads-analyzer",
+   "category": "ads",
+   "status": "candidate",
+   "score": 69.6,
+   "tier": "B",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 487,
+   "pushed_at": "2026-12-24",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 1,
+   "purpose_ru": "Диагностика кампаний Meta Ads: эффект разбивки (breakdown effect), фаза обучения, пересечение аукционов, темп расхода, усталость креатива. Работает с выгрузками CSV и скриншотами, по желанию — с живыми данными через MCP.",
    "rank": 35
   },
   {
@@ -991,6 +991,52 @@
    "rank": 43
   },
   {
+   "repo": "David-Precoil/testing-business-ideas-with-claude",
+   "id": "David-Precoil__testing-business-ideas-with-claude",
+   "category": "validation",
+   "status": "candidate",
+   "score": 66.8,
+   "tier": "B",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 65,
+   "pushed_at": "2026-12-14",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 1,
+   "purpose_ru": "Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test — достаёт допущения из идеи или канвы, раскладывает по желательности, жизнеспособности и реализуемости, выбирает самые рискованные и предлагает эксперименты.",
+   "rank": 44
+  },
+  {
+   "repo": "oathdriven/rymac-skills",
+   "id": "oathdriven__rymac-skills",
+   "category": "marketing",
+   "status": "candidate",
+   "score": 66.1,
+   "tier": "B",
+   "curator": 7,
+   "field": 7.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 40,
+   "pushed_at": "2026-11-18",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 14,
+   "purpose_ru": "14 скилов практика для агентств и услуг: проверка ниши, продающие страницы, VSL, SEO/AEO-статьи, калькулятор потерь, серия писем и call-funnel — схема «чат, SMS и голосовой агент → запись на звонок» с эскалацией экстренных обращений человеку.",
+   "rank": 45
+  },
+  {
    "repo": "OneWave-AI/claude-skills",
    "id": "OneWave-AI__claude-skills",
    "category": "collections",
@@ -1011,7 +1057,7 @@
    "agents_ok": [],
    "skills_count": 233,
    "purpose_ru": "~230 однофайловых скилов агентства OneWave AI: продажи, маркетинг, консалтинг, операции, личные финансы и разработка, плюс оркестрация мультиагентных «армий».",
-   "rank": 44
+   "rank": 46
   },
   {
    "repo": "ericosiu/ai-marketing-skills",
@@ -1034,7 +1080,7 @@
    "agents_ok": [],
    "skills_count": 55,
    "purpose_ru": "55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-магниты ManyChat, sales playbook, growth-эксперименты.",
-   "rank": 45
+   "rank": 47
   },
   {
    "repo": "evolsb/claude-legal-skill",
@@ -1057,7 +1103,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил ревью договоров с детекцией рисков по таксономии CUAD (41 категория), сравнением с рыночными стандартами и redline-правками для юристов.",
-   "rank": 46
+   "rank": 48
   },
   {
    "repo": "Illyism/seo-skills",
@@ -1080,7 +1126,7 @@
    "agents_ok": [],
    "skills_count": 32,
    "purpose_ru": "32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновление блога, покрытие контента, AI-SEO-отчёт, аутрич, сабмиты в каталоги.",
-   "rank": 47
+   "rank": 49
   },
   {
    "repo": "zapier/gtm-cheat-codes",
@@ -1103,7 +1149,7 @@
    "agents_ok": [],
    "skills_count": 21,
    "purpose_ru": "Полевое руководство GTM-команд Zapier: 21 скил для планирования кампаний, CRM-контекста, клиентских кейсов, триажа входящих и проверяемых агентных воркфлоу с одобрением.",
-   "rank": 48
+   "rank": 50
   },
   {
    "repo": "zubair-trabzada/geo-seo-claude",
@@ -1126,7 +1172,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры, llms.txt, бренд-упоминания, schema и PDF-отчёты.",
-   "rank": 49
+   "rank": 51
   },
   {
    "repo": "borghei/Claude-Skills",
@@ -1149,7 +1195,7 @@
    "agents_ok": [],
    "skills_count": 420,
    "purpose_ru": "411 скилов, 16 агентов и ~1100 stdlib-Python-инструментов для всех функций: инженерия, дизайн, PM, маркетинг, C-level, комплаенс, бизнес-операции, юр. и финансы.",
-   "rank": 50
+   "rank": 52
   },
   {
    "repo": "gooseworks-ai/goose-skills",
@@ -1172,7 +1218,7 @@
    "agents_ok": [],
    "skills_count": 185,
    "purpose_ru": "Каталог ~185 growth/GTM-скилов: 14 маркетинговых плейбуков, видео-реклама (рендер, мокапы, озвучка), лидоген, SEO и сбор данных через API GooseWorks.",
-   "rank": 51
+   "rank": 53
   },
   {
    "repo": "anthropics/launch-your-agent",
@@ -1195,7 +1241,7 @@
    "agents_ok": [],
    "skills_count": 2,
    "purpose_ru": "Обучающий скил, проводящий основателя от идеи до работающего Claude Managed Agent: интервью, scope v0, запуск, оценка, итерации и расписание.",
-   "rank": 52
+   "rank": 54
   },
   {
    "repo": "ScrapeCreators/social-media-research-skills",
@@ -1218,7 +1264,7 @@
    "agents_ok": [],
    "skills_count": 13,
    "purpose_ru": "13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки, тренды, расшифровки, поиск инфлюенсеров — на данных платного API ScrapeCreators.",
-   "rank": 53
+   "rank": 55
   },
   {
    "repo": "AgriciDaniel/claude-youtube",
@@ -1241,7 +1287,30 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью, стратегия, Shorts, аналитика, монетизация, перепаковка в другие площадки.",
-   "rank": 54
+   "rank": 56
+  },
+  {
+   "repo": "mykpono/ultimate-seo-geo",
+   "id": "mykpono__ultimate-seo-geo",
+   "category": "seo",
+   "status": "candidate",
+   "score": 63.7,
+   "tier": "B",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 122,
+   "pushed_at": "2026-12-23",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 1,
+   "purpose_ru": "SEO и GEO-агент: аудит сайта с баллами, видимость в AI-ответах, Schema.org, локальное SEO, отслеживание изменений. Проверки делают Python-скрипты, а не только модель.",
+   "rank": 57
   },
   {
    "repo": "OpenClaudia/openclaudia-skills",
@@ -1264,7 +1333,7 @@
    "agents_ok": [],
    "skills_count": 78,
    "purpose_ru": "78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo, Ahrefs, GSC).",
-   "rank": 55
+   "rank": 58
   },
   {
    "repo": "AgriciDaniel/claude-seo",
@@ -1287,7 +1356,7 @@
    "agents_ok": [],
    "skills_count": 40,
    "purpose_ru": "Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-commerce SEO, отчёты) плюс 11 расширений для живых данных.",
-   "rank": 56
+   "rank": 59
   },
   {
    "repo": "felixleezd/cold-message-writer",
@@ -1310,7 +1379,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Скил для холодных сообщений в email, LinkedIn и X DM: хук о получателе, снятие возражения, короткий запрос, цепочка дожима и шаблоны по ситуациям.",
-   "rank": 57
+   "rank": 60
   },
   {
    "repo": "zamesin/Next-Move-Theory-Canon-and-Skills",
@@ -1333,7 +1402,7 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.",
-   "rank": 58
+   "rank": 61
   },
   {
    "repo": "Firmable/firmable-mcp-gtm-skills",
@@ -1356,7 +1425,7 @@
    "agents_ok": [],
    "skills_count": 22,
    "purpose_ru": "22 GTM-скила поверх Firmable MCP (B2B-данные о компаниях, преимущественно АНЗ): брифы по аккаунтам, lookalike, гигиена CRM, оценка TAM.",
-   "rank": 59
+   "rank": 62
   },
   {
    "repo": "nexscope-ai/Amazon-Skills",
@@ -1379,7 +1448,7 @@
    "agents_ok": [],
    "skills_count": 52,
    "purpose_ru": "52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.",
-   "rank": 60
+   "rank": 63
   },
   {
    "repo": "Affitor/affiliate-skills",
@@ -1402,7 +1471,7 @@
    "agents_ok": [],
    "skills_count": 55,
    "purpose_ru": "~52 скила для аффилиат-маркетинга по воронке: поиск программ, контент, блог, лендинги, деплой, аналитика с замкнутым циклом оптимизации.",
-   "rank": 61
+   "rank": 64
   },
   {
    "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -1425,7 +1494,7 @@
    "agents_ok": [],
    "skills_count": 8,
    "purpose_ru": "8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4 через Ryze MCP.",
-   "rank": 62
+   "rank": 65
   },
   {
    "repo": "TheCraigHewitt/skills",
@@ -1448,7 +1517,7 @@
    "agents_ok": [],
    "skills_count": 66,
    "purpose_ru": "~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/call, discovery, контент, инвойсы, договоры.",
-   "rank": 63
+   "rank": 66
   },
   {
    "repo": "gcamilo/management-consulting",
@@ -1471,7 +1540,7 @@
    "agents_ok": [],
    "skills_count": 1,
    "purpose_ru": "Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (issue trees, canvases).",
-   "rank": 64
+   "rank": 67
   },
   {
    "repo": "Jakeschincariol/ecom-skill",
@@ -1494,7 +1563,30 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.",
-   "rank": 65
+   "rank": 68
+  },
+  {
+   "repo": "eFounders/10X-method-skills",
+   "id": "eFounders__10X-method-skills",
+   "category": "validation",
+   "status": "candidate",
+   "score": 59.1,
+   "tier": "C",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 40,
+   "pushed_at": "2026-12-04",
+   "license": "CC-BY-NC-4.0",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 33,
+   "purpose_ru": "33 скила венчур-студии Hexa (бывшая eFounders) по её книге The 10x Method: категоризация и проверка идеи, ICP, проверка объёма MVP, BANT, аутрич, питч-дек, раунд, найм, ритуалы команды.",
+   "rank": 69
   },
   {
    "repo": "ComposioHQ/awesome-claude-skills",
@@ -1517,7 +1609,7 @@
    "agents_ok": [],
    "skills_count": 864,
    "purpose_ru": "Awesome-список 1000+ скилов плюс ~860 собственных SKILL.md, большинство из которых — автогенерированные «<app>-automation» обёртки над MCP-шлюзом Composio, и плагин connect-apps.",
-   "rank": 66
+   "rank": 70
   },
   {
    "repo": "nexscope-ai/eCommerce-Skills",
@@ -1540,7 +1632,7 @@
    "agents_ok": [],
    "skills_count": 162,
    "purpose_ru": "~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценообразование, маркетинг, цепочки поставок, защита бренда.",
-   "rank": 67
+   "rank": 71
   },
   {
    "repo": "hewi333/Mom-n-Pop-Skills",
@@ -1563,7 +1655,53 @@
    "agents_ok": [],
    "skills_count": 16,
    "purpose_ru": "Референсные скилы для малого сервисного бизнеса (HVAC, стройка, клининг): от лида до оплаты по паттерну «агент готовит — владелец одобряет — агент исполняет».",
-   "rank": 68
+   "rank": 72
+  },
+  {
+   "repo": "AbdullaAlzarooni/ultimate-real-estate-calculator",
+   "id": "AbdullaAlzarooni__ultimate-real-estate-calculator",
+   "category": "realestate",
+   "status": "candidate",
+   "score": 56.2,
+   "tier": "C",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 41,
+   "pushed_at": "2026-12-12",
+   "license": "proprietary (source-available)",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 7,
+   "purpose_ru": "7 калькуляторов для сделок с недвижимостью в ОАЭ (Дубай и Абу-Даби): off-plan, рассрочка после сдачи, готовое жильё, Airbnb, сравнение юнитов, вилл и коммерческих районов. Результат — отчёт HTML и PDF для клиента.",
+   "rank": 73
+  },
+  {
+   "repo": "coleschaffer/dtc-copywriting-skills",
+   "id": "coleschaffer__dtc-copywriting-skills",
+   "category": "marketing",
+   "status": "candidate",
+   "score": 56.1,
+   "tier": "C",
+   "curator": 6,
+   "field": 6.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 40,
+   "pushed_at": "2026-12-04",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 44,
+   "purpose_ru": "44 скила прямого отклика по методу RMBC Стефана Джорджи (Research → Mechanism → Brief → Copy): офферы, рекламные углы и хуки, VSL, лендинги, письма, апселлы, проверка текста.",
+   "rank": 74
   },
   {
    "repo": "w95/awesome-claude-corporate-skills",
@@ -1586,7 +1724,7 @@
    "agents_ok": [],
    "skills_count": 166,
    "purpose_ru": "Сборка 166 скилов по корпоративным ролям (руководство, финансы, HR, маркетинг, продажи, юридика, операции, закупки, документы), в основном переупакованных из официальных и комьюнити-репозиториев.",
-   "rank": 69
+   "rank": 75
   },
   {
    "repo": "Cold-IQ/ColdIQ-s-GTM-Skills",
@@ -1609,7 +1747,7 @@
    "agents_ok": [],
    "skills_count": 98,
    "purpose_ru": "Библиотека GTM-скилов агентства ColdIQ: 6 мастер-скилов (43 саб-скила) и 31 справочный — 137 sales-триггеров, 34 шаблона писем, ICP, ABM, Clay-обогащение.",
-   "rank": 70
+   "rank": 76
   },
   {
    "repo": "ognjengt/founder-skills",
@@ -1632,30 +1770,7 @@
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 скилов для основателей и маркетологов: копирайтинг, CRO, GTM, лид-магниты, LinkedIn/X-посты, PRD, ценообразование, SOP, запуск на Product Hunt.",
-   "rank": 71
-  },
-  {
-   "repo": "rohasnagpal/legal-ai-skills",
-   "id": "rohasnagpal__legal-ai-skills",
-   "category": "legal",
-   "status": "candidate",
-   "score": 54.7,
-   "tier": "C",
-   "curator": 5,
-   "field": 5.0,
-   "feedback_n": 0,
-   "confidence": "нет отзывов",
-   "worked": 0,
-   "partial": 0,
-   "failed": 0,
-   "stars": 257,
-   "pushed_at": "2026-12-26",
-   "license": "MIT",
-   "used_in": [],
-   "agents_ok": [],
-   "skills_count": 497,
-   "purpose_ru": "~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный уклон в право Индии), проверка юрисдикции перед применением норм, data room с цитированием.",
-   "rank": 72
+   "rank": 77
   },
   {
    "repo": "MaxKmet/idea-validation-agents",
@@ -1678,7 +1793,7 @@
    "agents_ok": [],
    "skills_count": 45,
    "purpose_ru": "Проектный агент-венчурный аналитик из 15 скилов (продублированы под .claude/.codex/.cursor): от поиска идеи и трендов до TAM/SAM/SOM, CAC/LTV, pivot и decision memo.",
-   "rank": 73
+   "rank": 78
   },
   {
    "repo": "gtmagents/gtm-agents",
@@ -1701,7 +1816,7 @@
    "agents_ok": [],
    "skills_count": 245,
    "purpose_ru": "Маркетплейс из десятков GTM-плагинов (~200 скилов, агенты и команды) для продаж, маркетинга, customer success и RevOps.",
-   "rank": 74
+   "rank": 79
   },
   {
    "repo": "shawnpang/startup-founder-skills",
@@ -1724,7 +1839,7 @@
    "agents_ok": [],
    "skills_count": 50,
    "purpose_ru": "50 скилов для основателя tech-стартапа: фандрайзинг, продажи, продукт, найм, инженерия, юридика, операции и рост; вдохновлён marketingskills.",
-   "rank": 75
+   "rank": 80
   },
   {
    "repo": "zubair-trabzada/ai-marketing-claude",
@@ -1747,7 +1862,7 @@
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 маркетинговых скилов с параллельными субагентами: аудит сайта, копирайтинг, email-цепочки, реклама, контент-календарь, конкуренты и PDF-отчёты для клиентов.",
-   "rank": 76
+   "rank": 81
   },
   {
    "repo": "zubair-trabzada/ai-sales-team-claude",
@@ -1770,7 +1885,30 @@
    "agents_ok": [],
    "skills_count": 14,
    "purpose_ru": "14 sales-скилов и 5 агентов: исследование компании, квалификация BANT/MEDDIC, поиск ЛПР, outreach, подготовка к встрече, КП и PDF-отчёт по пайплайну.",
-   "rank": 77
+   "rank": 82
+  },
+  {
+   "repo": "maverickmaltin/marketplace-skill",
+   "id": "maverickmaltin__marketplace-skill",
+   "category": "monetization",
+   "status": "candidate",
+   "score": 52.8,
+   "tier": "C",
+   "curator": 5,
+   "field": 5.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 65,
+   "pushed_at": "2026-12-27",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 13,
+   "purpose_ru": "13 скилов для перепродажи вещей на Facebook Marketplace: объявление по фото, цена по реальным продажам, ответы покупателям, торг, поиск вещей для перепродажи, учёт продаж.",
+   "rank": 83
   },
   {
    "repo": "Enriquemarq1/zernio-library-skills",
@@ -1793,7 +1931,30 @@
    "agents_ok": [],
    "skills_count": 11,
    "purpose_ru": "11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-to-DM, реклама, голосовой агент, отчёты клиентам.",
-   "rank": 78
+   "rank": 84
+  },
+  {
+   "repo": "rohasnagpal/legal-ai-skills",
+   "id": "rohasnagpal__legal-ai-skills",
+   "category": "legal",
+   "status": "candidate",
+   "score": 51.7,
+   "tier": "C",
+   "curator": 5,
+   "field": 5.0,
+   "feedback_n": 0,
+   "confidence": "нет отзывов",
+   "worked": 0,
+   "partial": 0,
+   "failed": 0,
+   "stars": 257,
+   "pushed_at": "2026-12-26",
+   "license": "MIT",
+   "used_in": [],
+   "agents_ok": [],
+   "skills_count": 441,
+   "purpose_ru": "~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный уклон в право Индии), проверка юрисдикции перед применением норм, data room с цитированием.",
+   "rank": 85
   },
   {
    "repo": "aapersh/strategy-skills-for-claude",
@@ -1816,7 +1977,7 @@
    "agents_ok": [],
    "skills_count": 0,
    "purpose_ru": "21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная модель, риски, коммуникация) в стиле MBB.",
-   "rank": 79
+   "rank": 86
   },
   {
    "repo": "lawve-ai/awesome-legal-skills",
@@ -1839,7 +2000,7 @@
    "agents_ok": [],
    "skills_count": 649,
    "purpose_ru": "Курируемая коллекция ~650 юридических скилов от практикующих юристов и legaltech-команд по отраслям права и юрисдикциям; синхронизируется с lawve.ai.",
-   "rank": 80
+   "rank": 87
   },
   {
    "repo": "openaccountant/skills",
@@ -1862,7 +2023,7 @@
    "agents_ok": [],
    "skills_count": 44,
    "purpose_ru": "44 финансовых скила для бизнеса и личных финансов: P&L, бюджет, cash flow, налоги (США), закрытие месяца, runway, долги, чистая стоимость активов.",
-   "rank": 81
+   "rank": 88
   },
   {
    "repo": "zubair-trabzada/ai-realestate-claude",
@@ -1885,7 +2046,7 @@
    "agents_ok": [],
    "skills_count": 15,
    "purpose_ru": "15 скилов и 5 агентов для анализа недвижимости (США): comps, арендный доход, район, инвестсценарии (BRRRR, flip), коммерческая недвижимость и PDF-отчёты.",
-   "rank": 82
+   "rank": 89
   },
   {
    "repo": "zubair-trabzada/ai-agency-claude",
@@ -1908,7 +2069,7 @@
    "agents_ok": [],
    "skills_count": 9,
    "purpose_ru": "Оркестратор над 5 наборами автора (маркетинг, продажи, юридика, репутация, GEO/SEO): параллельный аудит бизнеса, композитный скор, коммерческое предложение и PDF-отчёт.",
-   "rank": 83
+   "rank": 90
   },
   {
    "repo": "zubair-trabzada/ai-legal-claude",
@@ -1931,7 +2092,7 @@
    "agents_ok": [],
    "skills_count": 14,
    "purpose_ru": "14 юридических скилов и 5 параллельных агентов: ревью договоров со скором безопасности, риски, сравнение версий, генерация NDA, комплаенс, privacy policy и переговорная стратегия.",
-   "rank": 84
+   "rank": 91
   },
   {
    "repo": "openai/skills",
@@ -1954,7 +2115,7 @@
    "agents_ok": [],
    "skills_count": 44,
    "purpose_ru": "Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безопасность; сейчас помечен как deprecated.",
-   "rank": 85
+   "rank": 92
   },
   {
    "repo": "LeoYeAI/agent-master-skills",
@@ -1977,7 +2138,7 @@
    "agents_ok": [],
    "skills_count": 3469,
    "purpose_ru": "Автоматически пополняемое зеркало 3000+ скилов из экосистемы (в основном ClawHub) по всем темам — от AI и кода до финансов и крипты; продвигает MyClaw.ai.",
-   "rank": 86
+   "rank": 93
   },
   {
    "repo": "gmapsscraper/google-maps-agent-skills",
@@ -2000,7 +2161,7 @@
    "agents_ok": [],
    "skills_count": 8,
    "purpose_ru": "8 скилов для лидогенерации по Google Maps: выгрузка компаний, извлечение email, анализ отзывов и конкурентов, холодные письма — через платный API gmapsscraper.io.",
-   "rank": 87
+   "rank": 94
   }
  ]
 }

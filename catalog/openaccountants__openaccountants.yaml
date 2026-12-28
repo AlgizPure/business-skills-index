@@ -36,18 +36,18 @@ deps:
 - MCP-сервер/плагин OpenAccountants для актуальных одобренных версий; лицензия AGPL-3.0 (код) + собственная лицензия на контент
 risk_flags:
 - hosted MCP отправляет налоговые вопросы третьей стороне
-- 'Bloom Security: скилы ссылаются на регистрируемые чужие GitHub-репозитории (rotsquatting, slovakia-pit и ещё 4)'
-security_ru: установка через curl | sh (скрипт заявляет «no telemetry»); OpenSSF Scorecard и CI-валидация
+security_ru: установка через curl | sh (скрипт заявляет «no telemetry»); OpenSSF Scorecard и CI-валидация. В датасете Bloom Security свободно одно имя (GitHub priznanie-digital в slovakia-pit), и это ссылка на источник, а не команда установки.
 stars: 549
 last_update: '2026-12-11'
 curator:
   score: 8
-  reviewed_at: '2026-12-21'
+  reviewed_at: '2026-12-28'
   verdict_ru: '2000+ налоговых скилов со ссылками на закон, включая штаты США: пригодится для Heard & Booked. Лицензия AGPL. Выводы проверять у бухгалтера; hosted-коннектор не использовать.'
   evidence: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
   history:
   - '2026-12-11: добавлен в индекс, статус candidate, оценка 8/10. '
   - '2026-12-21: добавлен флаг риска по отчёту Bloom Security о rotsquatting (https://bloom.security/blog/skill-rotsquatting); issue #3231 (https://github.com/openaccountants/openaccountants/issues/3231) — скил Form 5472 указывает не то поле новой формы SS-4. Оценка без изменений: репозиторий активно исправляется.'
+  - '2026-12-28: снят флаг rotsquatting, поставленный 2026-12-21: он был завышен. В датасете Bloom свободно только одно имя, остальные четыре ссылки под контролем владельцев, и это ссылки на источник, а не установка (https://github.com/bloom-security/project-dibs/tree/main/skill-rotsquatting). Ошибка SS-4 (#3231) не исправлена: PR #3306 закрыт без слияния (https://github.com/openaccountants/openaccountants/pull/3306).'
 reviews:
   sentiment: mixed
   summary_ru: 'Библиотека налоговых/бухгалтерских скиллов для 130–172 юрисдикций с консервативными допущениями и ссылками на статуты. На Reddit отзывы позитивные (пользователи импортируют скиллы), есть HN и Product Hunt; SkillCritic — с оговорками: большинство скиллов не проверены бухгалтерами, хостинговый коннектор отправляет вопросы третьей стороне, лицензия AGPL (хотя посты заявляли MIT).'

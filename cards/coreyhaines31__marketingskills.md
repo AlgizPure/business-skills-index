@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/coreyhaines31/marketingskills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [SEO и AI-поиск (GEO)](../categories/seo.md)
 
-**Тир S · 90.0/100 · место 3 из 87** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 83.0/100 · место 6 из 94** · статус: Кандидат · куратор 8/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
@@ -55,23 +55,25 @@ declared — заявлено автором; by-standard — по открыт�
 
 ## Оценка куратора
 
-9/10, проверено 2026-12-21. Эталон маркетинговых скилов: 53 скила, частые релизы, регрессионные evals. Для Heard & Booked и Deep & Bold подходят cro, copywriting, pricing, launch и cold-email. В README есть партнёрские ссылки; уязвимость SSRF в teardown.mjs закрыта (#1094).
+8/10, проверено 2026-12-28. Эталон маркетинговых скилов: 53 скила, частые релизы, регрессионные evals. Для Heard & Booked и Deep & Bold подходят cro, copywriting, pricing, launch и cold-email. В README есть партнёрские ссылки; уязвимость SSRF в teardown.mjs закрыта (#1094).
 
 Основание: Прочитаны README и SKILL.md через GitHub API; собраны внешние отзывы. В работе не запускался.
 
 ## Внешние отзывы
 
-Тональность: positive.
+Тональность: mixed.
 
-Самый популярный маркетинговый набор (≈66K звёзд): CRO, копирайтинг, SEO, email, paid, pricing и т.д. Независимый обзор aiparabellum после теста называет скиллы конкретными, короткими и честными о пробелах; на Reddit его рекомендуют маркетологам как первый выбор. SkillCritic — recommended с оговоркой прочитать раскрытие партнёрств.
+Самый популярный маркетинговый набор (≈66K звёзд): CRO, копирайтинг, SEO, email, paid, pricing и т.д. Независимый обзор aiparabellum после теста называет скиллы конкретными, короткими и честными о пробелах; на Reddit его рекомендуют маркетологам как первый выбор. SkillCritic — recommended с оговоркой прочитать раскрытие партнёрств. В декабре 2026 два небольших слепых теста (PPC.io и MOIC) не нашли явного выигрыша перед Claude без скилов.
 
 - Плюс: Конкретные, хорошо структурированные скиллы под маркетинг SaaS
 - Плюс: Активное сопровождение, CI с проверкой скрытого контента
 - Плюс: Широкое признание сообщества
+- Плюс: PPC.io советует ставить 5 из 10 проверенных: ai-seo, cold-email, content-strategy, copywriting, programmatic-seo
 - Минус: Есть партнёрские/реферальные упоминания сервисов
 - Минус: Отдельные скрипты имели уязвимости (SSRF в teardown.mjs, исправлено)
 - Минус: Ориентирован на SaaS/B2B
 - Минус: Вендорские партнёрства внутри скилов
+- Минус: В двух небольших слепых тестах нет явного выигрыша перед Claude без скилов
 
 Источники:
 
@@ -83,6 +85,9 @@ declared — заявлено автором; by-standard — по открыт�
 - [GitHub issue #931: CI: fail on hidden content in skill files](https://github.com/coreyhaines31/marketingskills/issues/931) — issue
 - [PR #1223: AdPlug partner](https://github.com/coreyhaines31/marketingskills/pull/1223) — issue, 2026-12-17
 - [Issue #1227: role-address guardrail conflict](https://github.com/coreyhaines31/marketingskills/issues/1227) — issue, 2026-12-18
+- [PPC.io: I Tested 10 Claude Marketing Skills](https://ppc.io/blog/claude-marketing-skills) — blog, 2026-12-25
+- [MOIC: We Tested Five Popular Marketing Skills for Claude](https://www.moicdigital.com/blog/claude-marketing-skills-test) — blog, 2026-12-22
+- [PR #1100: SSRF guard closed unmerged](https://github.com/coreyhaines31/marketingskills/pull/1100) — issue, 2026-12-22
 
 ## Отзывы сессий
 
@@ -92,4 +97,5 @@ declared — заявлено автором; by-standard — по открыт�
 
 - 2026-12-11: добавлен в индекс, статус candidate, оценка 9/10.
 - 2026-12-21: добавлен флаг: смёржен PR #1223 (https://github.com/coreyhaines31/marketingskills/pull/1223) с партнёром AdPlug, продолжается поток вендорских PR (#1205); противоречие guardrail по role-адресам в prospecting (#1227). Оценка без изменений.
+- 2026-12-28: оценка 9 → 8: два слепых теста не показали явного выигрыша от скилов — PPC.io, 18 из 40 побед со скилом (https://ppc.io/blog/claude-marketing-skills), и MOIC, 5 паков, 120 текстов (https://www.moicdigital.com/blog/claude-marketing-skills-test); защита от SSRF закрыта без слияния (https://github.com/coreyhaines31/marketingskills/pull/1100), смёржено продолжение платного партнёрства AdPlug (PR #1245). Тесты маленькие, PPC.io раздаёт свои скилы.
 

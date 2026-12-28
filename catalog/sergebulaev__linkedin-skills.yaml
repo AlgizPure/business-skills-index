@@ -35,14 +35,21 @@ stars: 6586
 last_update: '2026-12-08'
 curator:
   score: 7
-  reviewed_at: '2026-12-14'
+  reviewed_at: '2026-12-28'
   verdict_ru: Аккуратный набор с одобрением перед публикацией и семейством под X, Instagram, TikTok. Сравнить с linkedin-agent-skill Jake Schincariol.
   evidence: Прочитаны README и список SKILL.md через git clone. В работе не запускался.
   history:
   - '2026-12-14: добавлен в индекс (из подборки collections/content-autopilot.md), статус candidate, оценка 7/10.'
+  - '2026-12-28: добавлен флаг риска: повторная отправка комментариев и неверный статус черновиков (https://github.com/sergebulaev/linkedin-skills/pull/110). Оценка куратора без изменений.'
 reviews:
-  sentiment: none
-  summary_ru: Независимых отзывов не найдено.
+  sentiment: mixed
+  summary_ru: Внешних отзывов нет; есть сигналы из issues и PR.
   pros_ru: []
   cons_ru: []
-  sources: []
+  sources:
+  - title: 'PR #110: do not resend comments'
+    url: https://github.com/sergebulaev/linkedin-skills/pull/110
+    date: '2026-12-26'
+    type: issue
+risk_flags:
+- 'после тайм-аута комментарий может опубликоваться дважды (PR #110, не исправлено): публиковать вручную'

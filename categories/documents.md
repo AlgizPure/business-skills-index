@@ -4,15 +4,15 @@
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 4 | [anthropics/skills](../cards/anthropics__skills.md) | **S** | 89.0 | 9 | — | — | Кандидат | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
+| 3 | [anthropics/skills](../cards/anthropics__skills.md) | **S** | 86.0 | 9 | — | — | Кандидат | Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, ski… |
 | 20 | [anildash/better-documents](../cards/anildash__better-documents.md) | **A** | 75.2 | 8 | — | — | Кандидат | Скил Анила Дэша, применяющий принципы деловой коммуникации к генерации и ревью документов, презентаций и писе… |
 | 27 | [smixs/humanizer-ru](../cards/smixs__humanizer-ru.md) | **A** | 71.3 | 8 | — | — | Кандидат | Редактор русского текста, убирающий 38 паттернов AI-генерации (канцелярит, штампы, длинные тире) с детерминир… |
-| 72 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 54.7 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
-| 85 | [openai/skills](../cards/openai__skills.md) | **D** | 40 | 4 | — | — | Отклонён | Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безоп… |
+| 85 | [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) | **C** | 51.7 | 5 | — | — | Кандидат | ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный… |
+| 92 | [openai/skills](../cards/openai__skills.md) | **D** | 40 | 4 | — | — | Отклонён | Официальный каталог скилов OpenAI для Codex (44 скила): Figma, Notion, Linear, деплой, PDF, Playwright, безоп… |
 
 ## Кратко по каждому
 
-### [anthropics/skills](../cards/anthropics__skills.md) — S 89.0
+### [anthropics/skills](../cards/anthropics__skills.md) — S 86.0
 
 Официальный репозиторий примеров Agent Skills: работа с docx/xlsx/pptx/pdf, frontend-дизайн, MCP-builder, skill-creator и др.
 
@@ -45,11 +45,11 @@
 
 Вердикт куратора: Лучший русскоязычный скил: убирает признаки AI-текста. Полезен для статей «Так устроено» и клиник.
 
-### [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) — C 54.7
+### [rohasnagpal/legal-ai-skills](../cards/rohasnagpal__legal-ai-skills.md) — C 51.7
 
 ~500 юридических скилов в виде «юрфирмы»: управляющий партнёр, 18 профильных юристов, 15 юрисдикций (сильный уклон в право Индии), проверка юрисдикции перед применением норм, data room с цитированием.
 
-- Первичный разбор договора и претензии
+- Разбор претензии и спора
 - Чек-листы комплаенса по юрисдикции
 - Черновики писем и процессуальных документов
 - Data room с цитируемым поиском
