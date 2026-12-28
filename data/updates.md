@@ -2,6 +2,33 @@
 
 Новые записи сверху. Файл пишет scripts/metrics.py.
 
+## 2026-12-28
+
+- AIDevGTM/gtm-cofounder: обновления (push 2026-12-21), звёзды 353 → 358
+- AgriciDaniel/claude-seo: новый релиз v3.0.1 (2026-12-24)
+- AgriciDaniel/claude-youtube: обновления (push 2026-12-24), звёзды 1109 → 1209
+- DogInfantry/claude-skill-management-consultant-B1: новый релиз v3.0.0 (2026-12-27)
+- JoelLewis/finance_skills: обновления (push 2026-12-25), звёзды 306 → 316
+- LeoYeAI/agent-master-skills: новый релиз v0.22.20 (2026-12-24)
+- OpenClaudia/openclaudia-skills: обновления (push 2026-12-27), звёзды 777 → 782
+- Ryze-AI-Adgent/marketing-engineering-skills: обновления (push 2026-12-23), звёзды 10105 → 10241
+- VoltAgent/awesome-agent-skills: обновления (push 2026-12-27), звёзды 38385 → 38657
+- ahacker-1/cre-agent-skills: новый релиз v1.9.1 (2026-12-24)
+- anthropics/skills: обновления (push 2026-12-22), звёзды 210404 → 212906
+- coreyhaines31/marketingskills: новый релиз v2.14.65 (2026-12-22)
+- emotixco/claude-skills-founder: обновления (push 2026-12-22), звёзды 1076 → 1102
+- ericosiu/ai-marketing-skills: обновления (push 2026-12-27), звёзды 3980 → 4030
+- lawve-ai/awesome-legal-skills: обновления (push 2026-12-27), звёзды 1041 → 1054
+- openaccountants/openaccountants: обновления (push 2026-12-27), звёзды 571 → 578
+- openai/plugins: обновления (push 2026-12-23), звёзды 12546 → 13372
+- rohasnagpal/legal-ai-skills: новый релиз v5.0.1 (2026-12-26)
+- sergebulaev/linkedin-skills: новый релиз v1.1.33 (2026-12-23)
+- swan-gtm/gtm-skills: обновления (push 2026-12-27), звёзды 257 → 261
+- tradermonty/claude-trading-skills: обновления (push 2026-12-28), звёзды 11144 → 11333
+- whawkinsiv/solo-founder-skills: обновления (push 2026-12-25), звёзды 279 → 280
+- wondelai/skills: новый релиз v1.11.0 (2026-12-25)
+- zubair-trabzada/geo-seo-claude: обновления (push 2026-12-28), звёзды 12421 → 12545
+
 ## 2026-12-21
 
 - VoltAgent/awesome-agent-skills: обновления (push 2026-12-21), звёзды 38373 → 38385

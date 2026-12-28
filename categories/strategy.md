@@ -1,20 +1,20 @@
 # Стратегия и консалтинг
 
-Раздел: Анализ бизнеса. Позиций: 13. Обновлено: 2026-12-21.
+Раздел: Анализ бизнеса. Позиций: 13. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 6 | [deanpeters/Product-Manager-Skills](../cards/deanpeters__Product-Manager-Skills.md) | **S** | 83.5 | 9 | — | — | Кандидат | Фреймворк из ~100+ PM-скилов (с дублированием в плагинах) по жизненному циклу продукта: стратегия, discovery,… |
-| 7 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
-| 8 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 7 | [wondelai/skills](../cards/wondelai__skills.md) | **S** | 82.6 | 8 | — | — | Кандидат | 52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 ме… |
+| 8 | [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) | **S** | 82.4 | 8 | — | — | Кандидат | Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, ком… |
 | 10 | [emotixco/claude-skills-founder](../cards/emotixco__claude-skills-founder.md) | **S** | 80.7 | 8 | — | — | Кандидат | 14 скилов для основателя: валидация идеи, бриф продукта, конкурентная матрица, персоны, ценообразование, питч… |
-| 23 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
-| 25 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.3 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
-| 29 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.4 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
-| 32 | [David-Precoil/testing-business-ideas-with-claude](../cards/David-Precoil__testing-business-ideas-with-claude.md) | **B** | 69.8 | 7 | — | — | Кандидат | Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test… |
-| 57 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
-| 62 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
-| 63 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **C** | 59.8 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
+| 22 | [ferdinandobons/startup-skill](../cards/ferdinandobons__startup-skill.md) | **A** | 73.5 | 8 | — | — | Кандидат | 4 глубоких скила для стартап-стратегии: полный дизайн стартапа (8 фаз, 30+ артефактов), конкурентная разведка… |
+| 23 | [Jakeschincariol/founder-skill](../cards/Jakeschincariol__founder-skill.md) | **A** | 73.3 | 7 | — | — | Кандидат | 11 скилов для проверки бизнеса до запуска: «совет директоров» (Hormozi/Thiel/Jobs), маркетинг-директор, CFO,… |
+| 30 | [getagentseal/founder-playbook](../cards/getagentseal__founder-playbook.md) | **A** | 70.4 | 7 | — | — | Кандидат | 15 бизнес-книг (Mom Test, Lean Startup, $100M Offers, Crossing the Chasm, SPIN Selling и др.) в виде скилов п… |
+| 34 | [David-Precoil/testing-business-ideas-with-claude](../cards/David-Precoil__testing-business-ideas-with-claude.md) | **B** | 69.8 | 7 | — | — | Кандидат | Официальный скил Дэвида Бланда (соавтор книги Testing Business Ideas, Precoil): система Extract → Map → Test… |
+| 42 | [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) | **B** | 67.3 | 7 | — | — | Наблюдаем | Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A,… |
+| 58 | [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) | **B** | 61.1 | 7 | — | — | Кандидат | Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): а… |
+| 63 | [TheCraigHewitt/skills](../cards/TheCraigHewitt__skills.md) | **B** | 60.1 | 7 | — | — | Кандидат | ~47 уникальных скилов для основателей, продаж, YouTube-авторов и Cowork: стратегический спарринг, cold email/… |
 | 64 | [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) | **C** | 59.7 | 7 | — | — | Кандидат | Один скил-консультант с 42 фреймворками, тремя режимами глубины, quality gates и визуальными деливераблами (i… |
 | 79 | [aapersh/strategy-skills-for-claude](../cards/aapersh__strategy-skills-for-claude.md) | **C** | 46.8 | 5 | — | — | Кандидат | 21 отдельный промпт-воркфлоу для стратегического консалтинга (диагностика, рынок, экономика, операционная мод… |
 
@@ -31,6 +31,17 @@
 
 Вердикт куратора: Лучший набор по продакт-менеджменту: discovery, стратегия, метрики. Лицензия некоммерческая: для внутренней работы подходит, перепродавать нельзя.
 
+### [wondelai/skills](../cards/wondelai__skills.md) — S 82.6
+
+52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
+
+- Разработка оффера и позиционирования по книжным фреймворкам
+- CRO и маркетинговые сообщения (StoryBrand, Contagious)
+- UX-аудит по Refactoring UI и эвристикам
+- Пошаговый путь create/grow business
+
+Вердикт куратора: Глубокие книжные фреймворки с метаскилами. Более 1000 references, плагины по спецификации Agent Plugins, релизы; много дублей под разные агенты.
+
 ### [alirezarezvani/claude-skills](../cards/alirezarezvani__claude-skills.md) — S 82.4
 
 Крупнейшая сборка (~435 уникальных скилов, дубли под .gemini/.codex) для инженерии, продукта, маркетинга, комплаенса, финансов и C-level-советников, с агентами и командами.
@@ -41,17 +52,6 @@
 - Инженерные ревью, changelog, архитектура облака
 
 Вердикт куратора: Большой сборник ролей C-level, маркетинга и продукта. Брать точечно; тексты с отзывами клиентов и цифрами проверять вручную.
-
-### [wondelai/skills](../cards/wondelai__skills.md) — S 82.4
-
-52 фреймворка из бестселлеров (JTBD, Mom Test, StoryBrand, Blue Ocean, $100M Offers, Clean Code, DDD) и 14 метаскилов-путешествий для создания и роста бизнеса, сайта или приложения.
-
-- Разработка оффера и позиционирования по книжным фреймворкам
-- CRO и маркетинговые сообщения (StoryBrand, Contagious)
-- UX-аудит по Refactoring UI и эвристикам
-- Пошаговый путь create/grow business
-
-Вердикт куратора: Глубокие книжные фреймворки с метаскилами. Более 1000 references, плагины по спецификации Agent Plugins, релизы; много дублей под разные агенты.
 
 ### [emotixco/claude-skills-founder](../cards/emotixco__claude-skills-founder.md) — S 80.7
 
@@ -107,6 +107,17 @@
 
 Вердикт куратора: Авторская методика из первоисточника: строгие правила классификации допущений и спокойный тон. Узкий, но качественный инструмент для консалтинга и проверки ниш.
 
+### [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) — B 67.3
+
+Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.
+
+- Подготовка к кейс-интервью
+- Оценка размера рынка
+- Структурирование стратегической проблемы для правления
+- Due diligence при M&A
+
+Вердикт куратора: Богатая база знаний, но один монолитный скил. Очень объёмная база знаний в references, EVALS.md; лицензия NOASSERTION (в README — Apache-2.0), содержание местами энциклопедично.
+
 ### [zamesin/Next-Move-Theory-Canon-and-Skills](../cards/zamesin__Next-Move-Theory-Canon-and-Skills.md) — B 61.1
 
 Канон методологии Next Move Theory (на базе Advanced JTBD Ивана Замесина) и 8 скилов (×2 для Claude/Codex): анализ интервью, сегментация, value proposition, PRD, GTM и продуктовый советник.
@@ -128,17 +139,6 @@
 - Стратегия YouTube-канала и контент-календарь
 
 Вердикт куратора: Практичные скилы для основателя с evals. Аккуратные скилы, в cowork/ есть evals.json; не обновлялся с мая 2026.
-
-### [DogInfantry/claude-skill-management-consultant-B1](../cards/DogInfantry__claude-skill-management-consultant-B1.md) — C 59.8
-
-Один скил «консультант уровня MBB» с 138 reference-модулями: case interview, фреймворки, market sizing, M&A, ценообразование, оргдизайн.
-
-- Подготовка к кейс-интервью
-- Оценка размера рынка
-- Структурирование стратегической проблемы для правления
-- Due diligence при M&A
-
-Вердикт куратора: Богатая база знаний, но один монолитный скил. Очень объёмная база знаний в references, EVALS.md; лицензия NOASSERTION (в README — Apache-2.0), содержание местами энциклопедично.
 
 ### [gcamilo/management-consulting](../cards/gcamilo__management-consulting.md) — C 59.7
 

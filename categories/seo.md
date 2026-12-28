@@ -1,20 +1,20 @@
 # SEO и AI-поиск (GEO)
 
-Раздел: Рост и заработок. Позиций: 11. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 11. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
 | 3 | [coreyhaines31/marketingskills](../cards/coreyhaines31__marketingskills.md) | **S** | 90.0 | 9 | — | — | Кандидат | Популярная коллекция из 53 маркетинговых скилов: CRO, копирайтинг, SEO, аналитика, ценообразование, email, за… |
 | 13 | [thatrebeccarae/claude-marketing](../cards/thatrebeccarae__claude-marketing.md) | **A** | 78.8 | 8 | — | — | Кандидат | 57 маркетинговых скилов, агентов и workflow со скоринговыми аудитами Google Ads, Meta Ads, Klaviyo, GA4, Shop… |
-| 20 | [AgriciDaniel/claude-blog](../cards/AgriciDaniel__claude-blog.md) | **A** | 75.2 | 7 | — | — | Кандидат | Писатель блога для Claude Code: исследование свежих источников, answer-first статья, SEO/GEO-проверка, оценка… |
-| 30 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.8 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
+| 19 | [AgriciDaniel/claude-blog](../cards/AgriciDaniel__claude-blog.md) | **A** | 75.2 | 7 | — | — | Кандидат | Писатель блога для Claude Code: исследование свежих источников, answer-first статья, SEO/GEO-проверка, оценка… |
+| 32 | [Ryze-AI-Adgent/marketing-engineering-skills](../cards/Ryze-AI-Adgent__marketing-engineering-skills.md) | **B** | 69.8 | 7 | — | — | Наблюдаем | 49 детерминированных скилов для платной рекламы (Google/Meta/TikTok/LinkedIn и др.), SEO и AI-видимости с фик… |
 | 43 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
 | 45 | [ericosiu/ai-marketing-skills](../cards/ericosiu__ai-marketing-skills.md) | **B** | 65.5 | 6 | — | — | Кандидат | 55 скилов маркетингового агентства Single Grain: AEO/SEO-операции, контент- и видео-движки, short-form, лид-м… |
-| 47 | [Illyism/seo-skills](../cards/Illyism__seo-skills.md) | **B** | 64.9 | 6 | — | — | Кандидат | 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновлени… |
+| 47 | [Illyism/seo-skills](../cards/Illyism__seo-skills.md) | **B** | 65.0 | 6 | — | — | Кандидат | 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновлени… |
 | 49 | [zubair-trabzada/geo-seo-claude](../cards/zubair-trabzada__geo-seo-claude.md) | **B** | 64.1 | 6 | — | — | Кандидат | GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, Perplexity, AI Overviews) — citability, AI-краулеры,… |
-| 54 | [OpenClaudia/openclaudia-skills](../cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
-| 55 | [AgriciDaniel/claude-seo](../cards/AgriciDaniel__claude-seo.md) | **B** | 62.6 | 6 | — | — | Кандидат | Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-c… |
-| 61 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../cards/Ryze-AI-Adgent__open-seo-mcp-claude-skills.md) | **B** | 60.1 | 5 | — | — | Наблюдаем | 8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4… |
+| 55 | [OpenClaudia/openclaudia-skills](../cards/OpenClaudia__openclaudia-skills.md) | **B** | 63.2 | 6 | — | — | Кандидат | 78 маркетинговых скилов: SEO, GEO, контент, email, реклама, аналитика, соцсети и интеграции (HubSpot, Apollo,… |
+| 56 | [AgriciDaniel/claude-seo](../cards/AgriciDaniel__claude-seo.md) | **B** | 62.6 | 6 | — | — | Кандидат | Комплексный SEO-плагин: 29 скилов и 20 субагентов (техническое SEO, E-E-A-T, schema, GEO/AEO, локальное и e-c… |
+| 62 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../cards/Ryze-AI-Adgent__open-seo-mcp-claude-skills.md) | **B** | 60.2 | 5 | — | — | Наблюдаем | 8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4… |
 
 ## Кратко по каждому
 
@@ -84,7 +84,7 @@
 
 Вердикт куратора: Широкий практический стек агентства, но часть скилов — воронка в платный шлюз Single Brain. Брать отдельные скилы, проверять сетевые вызовы.
 
-### [Illyism/seo-skills](../cards/Illyism__seo-skills.md) — B 64.9
+### [Illyism/seo-skills](../cards/Illyism__seo-skills.md) — B 65.0
 
 32 SEO-скила, которые заканчиваются PR или файлом в репозитории: технический аудит, Search Console, обновление блога, покрытие контента, AI-SEO-отчёт, аутрич, сабмиты в каталоги.
 
@@ -128,7 +128,7 @@ GEO-first SEO: оптимизация сайта под AI-поиск (ChatGPT, 
 
 Вердикт куратора: Самый полный SEO-аудит, но перед отправкой отчёта клиенту вычищать промо-футер. Скрипты прогонять в изоляции. Платные DataForSEO и Firecrawl нужны только для расширений.
 
-### [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../cards/Ryze-AI-Adgent__open-seo-mcp-claude-skills.md) — B 60.1
+### [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../cards/Ryze-AI-Adgent__open-seo-mcp-claude-skills.md) — B 60.2
 
 8 SEO-скилов (аудит, ключи, позиции, бэклинки, контент-брифы, AI-видимость) поверх данных Search Console/GA4 через Ryze MCP.
 

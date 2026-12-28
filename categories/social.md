@@ -1,21 +1,21 @@
 # Соцсети
 
-Раздел: Рост и заработок. Позиций: 8. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 8. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 18 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.2 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
-| 33 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.7 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
-| 35 | [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) | **B** | 69.4 | 7 | — | — | Кандидат | 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + прев… |
-| 42 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **B** | 68.2 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
+| 17 | [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) | **A** | 76.5 | 7 | — | — | Кандидат | 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee a… |
+| 31 | [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) | **B** | 69.8 | 7 | — | — | Кандидат | 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, ау… |
+| 36 | [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) | **B** | 69.5 | 7 | — | — | Кандидат | 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + прев… |
+| 41 | [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) | **B** | 68.3 | 7 | — | — | Кандидат | 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюм… |
 | 43 | [kostja94/marketing-skills](../cards/kostja94__marketing-skills.md) | **B** | 66.8 | 6 | — | — | Кандидат | Библиотека ~160+ маркетинговых и SEO-воркфлоу: техническое SEO, 40+ типов страниц, контент, каналы, реклама,… |
-| 52 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.8 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
-| 53 | [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) | **B** | 63.7 | 6 | — | — | Кандидат | Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью,… |
+| 53 | [ScrapeCreators/social-media-research-skills](../cards/ScrapeCreators__social-media-research-skills.md) | **B** | 63.8 | 6 | — | — | Кандидат | 13 исследовательских скилов по соцсетям: посты-выбросы, разбор комментариев, конкуренты, рекламные библиотеки… |
+| 54 | [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) | **B** | 63.8 | 6 | — | — | Кандидат | Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью,… |
 | 78 | [Enriquemarq1/zernio-library-skills](../cards/Enriquemarq1__zernio-library-skills.md) | **C** | 52.7 | 5 | — | — | Кандидат | 11 скилов и рабочее white-label-приложение на API Zernio: публикация в 15+ соцсетях, единый инбокс, comment-t… |
 
 ## Кратко по каждому
 
-### [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) — A 76.2
+### [sergebulaev/linkedin-skills](../cards/sergebulaev__linkedin-skills.md) — A 76.5
 
 12 скилов для LinkedIn «вашим голосом»: посты, комментарии, ответы, профиль, аналитика вовлечения, employee advocacy; снимают признаки AI и ждут одобрения перед публикацией.
 
@@ -26,7 +26,7 @@
 
 Вердикт куратора: Аккуратный набор с одобрением перед публикацией и семейством под X, Instagram, TikTok. Сравнить с linkedin-agent-skill Jake Schincariol.
 
-### [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) — B 69.7
+### [Jakeschincariol/instagram-agent-skill](../cards/Jakeschincariol__instagram-agent-skill.md) — B 69.8
 
 13 скилов для ведения Instagram: Reels по 26 hook-формулам, поиск вирусного контента, подписи, сторис, DM, аудит профиля и «хьюманайзер» текста.
 
@@ -37,7 +37,7 @@
 
 Вердикт куратора: Практичный SMM-набор с конкретикой. Чёткие скилы с конкретными формулами и линтером подписей; тестов нет.
 
-### [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) — B 69.4
+### [Jakeschincariol/youtube-agent-skill](../cards/Jakeschincariol__youtube-agent-skill.md) — B 69.5
 
 11 скилов для ведения YouTube-канала: сценарии по 21 hook-формуле с оценкой хука, линт пары «заголовок + превью», разбор удержания из экспорта, монтажный лист, поиск Shorts в длинном видео, ниша по выбросам относительно канала.
 
@@ -48,7 +48,7 @@
 
 Вердикт куратора: Сильный набор того же автора, что instagram/linkedin-agent-skill: пишет, но не публикует. После создания не обновлялся, issues засорены спамом.
 
-### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — B 68.2
+### [Jakeschincariol/linkedin-agent-skill](../cards/Jakeschincariol__linkedin-agent-skill.md) — B 68.3
 
 11 скилов для LinkedIn: посты по 21 hook-формуле, комментарии, ответы, DM, оценка профиля, план недели и хьюманайзер.
 
@@ -81,7 +81,7 @@
 
 Вердикт куратора: Полезный слой анализа конкурентов и трендов для контент-процесса, но это витрина платного API и юридически серая зона. Близкий аналог — ScrapeAtlas.
 
-### [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) — B 63.7
+### [AgriciDaniel/claude-youtube](../cards/AgriciDaniel__claude-youtube.md) — B 63.8
 
 Один крупный скил с 14 командами для YouTube: аудит канала, SEO ролика, сценарии на удержание, хуки, превью, стратегия, Shorts, аналитика, монетизация, перепаковка в другие площадки.
 

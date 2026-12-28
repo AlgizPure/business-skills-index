@@ -1,13 +1,13 @@
 # E-commerce и маркетплейсы
 
-Раздел: Рост и заработок. Позиций: 4. Обновлено: 2026-12-21.
+Раздел: Рост и заработок. Позиций: 4. Обновлено: 2026-12-28.
 
 | # | Репозиторий | Тир | Балл | Куратор | Практика | Отзывы | Статус | Назначение |
 |---:|---|:---:|---:|---:|---:|---:|---|---|
-| 27 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
-| 59 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.5 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
-| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.2 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
-| 67 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.4 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
+| 25 | [appeeky/aso-skills](../cards/appeeky__aso-skills.md) | **A** | 71.8 | 7 | — | — | Кандидат | 40 скилов для App Store Optimization и маркетинга мобильных приложений: ключи, метаданные, конкуренты, A/B-те… |
+| 60 | [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) | **B** | 60.6 | 6 | — | — | Кандидат | 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-рег… |
+| 65 | [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) | **C** | 59.7 | 6 | — | — | Кандидат | 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, п… |
+| 67 | [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) | **C** | 57.5 | 5 | — | — | Кандидат | ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценоо… |
 
 ## Кратко по каждому
 
@@ -22,7 +22,7 @@
 
 Вердикт куратора: Лучший ASO-набор, но завязан на Appeeky. Хорошо структурирован, есть роутер aso-router и reference-документация; данные — через платный API.
 
-### [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) — B 60.5
+### [nexscope-ai/Amazon-Skills](../cards/nexscope-ai__Amazon-Skills.md) — B 60.6
 
 52 скила для продавцов Amazon: ключевые слова, листинги, A+ контент, FBA-калькулятор, PPC, Buy Box, бренд-регистрация, глобальные продажи.
 
@@ -33,7 +33,7 @@
 
 Вердикт куратора: Полезный нишевый справочник без данных. Аккуратные однотипные скилы, без тестов; ценность ограничена без живых данных.
 
-### [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) — C 59.2
+### [Jakeschincariol/ecom-skill](../cards/Jakeschincariol__ecom-skill.md) — C 59.7
 
 11 скилов для e-commerce: поиск взлетевших магазинов, разбор их офферов и рекламы по публичным библиотекам, поиск поставщика с реальной маржой, сборка собственного магазина, цены, поддержка, рост через PostHog.
 
@@ -43,7 +43,7 @@
 
 Вердикт куратора: Тот же автор, что founder-skill и youtube-agent-skill; полный цикл «найти — разобрать — запустить», но молодой репозиторий и юридически скользкая идея клонирования.
 
-### [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) — C 57.4
+### [nexscope-ai/eCommerce-Skills](../cards/nexscope-ai__eCommerce-Skills.md) — C 57.5
 
 ~160 скилов для e-commerce на Amazon, Shopify, eBay, Etsy, TikTok Shop и Walmart: исследование товаров, ценообразование, маркетинг, цепочки поставок, защита бренда.
 
