@@ -1,7 +1,6 @@
 repo: anthropics/launch-your-agent
-category: monetization
-also:
-- validation
+category: automation
+also: []
 status: candidate
 type: official
 used_in: []

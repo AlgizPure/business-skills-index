@@ -1,8 +1,8 @@
 # Enriquemarq1/zernio-library-skills
 
-[GitHub](https://github.com/Enriquemarq1/zernio-library-skills) · Категория: [Соцсети](../categories/social.md) · [Платная реклама](../categories/ads.md) · [Операции и управление](../categories/operations.md)
+[GitHub](https://github.com/Enriquemarq1/zernio-library-skills) · Категория: [Соцсети](../categories/social.md) · [Платная реклама](../categories/ads.md) · [Обработка лидов и обслуживание клиентов](../categories/operations.md)
 
-**Тир C · 52.7/100 · место 84 из 94** · статус: Кандидат · куратор 5/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир C · 52.7/100 · место 45 из 46** · статус: Кандидат · куратор 5/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

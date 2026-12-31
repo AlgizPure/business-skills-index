@@ -1,8 +1,8 @@
 # TheCraigHewitt/skills
 
-[GitHub](https://github.com/TheCraigHewitt/skills) · Категория: [Продажи, outbound, GTM](../categories/sales.md) · [Стратегия и консалтинг](../categories/strategy.md)
+[GitHub](https://github.com/TheCraigHewitt/skills) · Категория: [Продажи, outbound, GTM](../categories/sales.md)
 
-**Тир B · 60.1/100 · место 66 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 60.1/100 · место 36 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

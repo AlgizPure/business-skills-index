@@ -1,11 +1,11 @@
 ---
 name: business-skills-index
-description: Use when a task involves business analysis, strategy, idea validation, marketing, SEO, ads, sales/outbound, finance, accounting, legal, e-commerce or running a business and you want a vetted agent skill for it; also use after applying any third-party skill to log how it went. Looks up the private AlgizPure/business-skills-index rating and records session feedback.
+description: Use when a task involves HighLevel setup, Conversation AI, Voice AI, workflows and customer care, marketing and lead generation for US local businesses, local SEO, ads, social content, copywriting, CRO, sales/outbound, brand, design, websites, n8n/MCP automation or development of business automations and you want a vetted agent skill for it; also use after applying any third-party skill to log how it went. Looks up Algiz's personal AlgizPure/business-skills-index library and records session feedback.
 ---
 
-# Business skills index
+# Algiz's personal skills library
 
-Private index of vetted business skills with ratings and field feedback from other sessions.
+Personal library of vetted skills selected for Algiz's businesses, with ratings and field feedback from other sessions.
 
 ## Find a skill
 
@@ -24,7 +24,7 @@ Prefer tier S/A with status in-use or trial. Read "Зависимости и р�
 ```bash
 cd ~/business-skills-index
 python3 scripts/bsi.py feedback --skill <owner/repo> --sub-skill <name> --agent <claude-code|codex|antigravity|kimi|...> \
-  --model <model> --project <heard-and-booked|deep-and-bold|clinics|consulting|owner-diary|legal-ai|general> \
+  --model <model> --project <heard-and-booked|deep-and-bold|general> \
   --session "<session url or id>" --task "<one line>" --outcome <worked|partial|failed|not-run> --score <1-5>
 # edit the created file: what worked / what failed / advice (facts: commands, files, errors)
 python3 scripts/build.py --check && git add feedback && git commit -m "feedback: <repo> — <outcome>" && git pull --rebase && git push

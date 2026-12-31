@@ -1,8 +1,8 @@
 # zubair-trabzada/ai-agency-claude
 
-[GitHub](https://github.com/zubair-trabzada/ai-agency-claude) · Категория: [Операции и управление](../categories/operations.md) · [Маркетинг и контент](../categories/marketing.md) · [Продажи, outbound, GTM](../categories/sales.md)
+[GitHub](https://github.com/zubair-trabzada/ai-agency-claude) · Категория: [Продажи, outbound, GTM](../categories/sales.md) · [Маркетинг и контент](../categories/marketing.md)
 
-**Тир D · 42.9/100 · место 90 из 94** · статус: Наблюдаем · куратор 5/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир D · 42.9/100 · место 46 из 46** · статус: Наблюдаем · куратор 5/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

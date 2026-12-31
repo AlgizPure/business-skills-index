@@ -1,8 +1,8 @@
 # oathdriven/rymac-skills
 
-[GitHub](https://github.com/oathdriven/rymac-skills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [Продажи, outbound, GTM](../categories/sales.md) · [Проверка идей и стартап](../categories/validation.md)
+[GitHub](https://github.com/oathdriven/rymac-skills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [Продажи, outbound, GTM](../categories/sales.md)
 
-**Тир B · 66.1/100 · место 45 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 66.1/100 · место 22 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

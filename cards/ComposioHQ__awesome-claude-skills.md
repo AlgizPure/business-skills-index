@@ -1,8 +1,8 @@
 # ComposioHQ/awesome-claude-skills
 
-[GitHub](https://github.com/ComposioHQ/awesome-claude-skills) · Категория: [Сборники и каталоги](../categories/collections.md)
+[GitHub](https://github.com/ComposioHQ/awesome-claude-skills) · Категория: [Автоматизация (n8n, MCP) и разработка](../categories/automation.md)
 
-**Тир C · 57.5/100 · место 70 из 94** · статус: Наблюдаем · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир C · 57.5/100 · место 37 из 46** · статус: Наблюдаем · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

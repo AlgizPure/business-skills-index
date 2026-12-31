@@ -1,7 +1,7 @@
 repo: anthropics/skills
-category: documents
+category: automation
 also:
-- collections
+- design
 status: candidate
 type: official
 used_in: []

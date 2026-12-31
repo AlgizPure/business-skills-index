@@ -1,8 +1,8 @@
 # Jakeschincariol/whale-skill
 
-[GitHub](https://github.com/Jakeschincariol/whale-skill) · Категория: [Продажи, outbound, GTM](../categories/sales.md) · [Проверка идей и стартап](../categories/validation.md)
+[GitHub](https://github.com/Jakeschincariol/whale-skill) · Категория: [Продажи, outbound, GTM](../categories/sales.md)
 
-**Тир B · 68.4/100 · место 39 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 68.4/100 · место 18 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

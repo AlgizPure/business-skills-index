@@ -2,9 +2,7 @@ repo: anthropics/knowledge-work-plugins
 category: operations
 also:
 - sales
-- finance
 - marketing
-- legal
 status: candidate
 type: official
 used_in: []
