@@ -263,13 +263,23 @@ def fix_links(md: str, prefix: str) -> str:
     return md.replace("](cards/", f"]({prefix}cards/")
 
 
+def stale_generated(tax, catalog):
+    keep_cards = {repo_id(repo) + ".md" for repo in catalog}
+    keep_cats = {cid + ".md" for cid in tax["categories"]}
+    stale = [p for p in sorted((ROOT / "cards").glob("*.md")) if p.name not in keep_cards]
+    stale += [p for p in sorted((ROOT / "categories").glob("*.md")) if p.name not in keep_cats]
+    return stale
+
+
 def render(tax, catalog, rows, by_skill, feedback):
+    for p in stale_generated(tax, catalog):
+        p.unlink()
     cats = tax["categories"]
     groups = tax["groups"]
     stamp = TODAY.isoformat()
 
     # RATING.md
-    rating = [f"# Полный рейтинг бизнес-скилов\n\nОбновлено: {stamp}. Всего: {len(rows)}. "
+    rating = [f"# Полный рейтинг персональной библиотеки скилов Альгиза\n\nОбновлено: {stamp}. Всего: {len(rows)}. "
               "Методика — [METHODOLOGY.md](METHODOLOGY.md). Таблица с поиском и сортировкой: [data/rating.csv](data/rating.csv).\n\n"]
     rating.append(table(rows, tax))
     write(ROOT / "RATING.md", "".join(rating))
@@ -432,7 +442,7 @@ def render(tax, catalog, rows, by_skill, feedback):
             changed = True
     if changed or not hp.exists():
         write(hp, hist)
-    if changed or not jp.exists():
+    if changed or not jp.exists() or set(prev) != set(catalog):
         write(jp, json.dumps({"generated": stamp, "rows": rows}, ensure_ascii=False, indent=1) + "\n")
 
 

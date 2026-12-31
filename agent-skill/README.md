@@ -1,6 +1,6 @@
 # Скил-указатель для агентов
 
-Скил `business-skills-index` объясняет агенту, где искать бизнес-скилы и как оставить отзыв. Поставьте его один раз:
+Скил `business-skills-index` объясняет агенту, где искать скилы в персональной библиотеке Альгиза и как оставить отзыв. Поставьте его один раз:
 
 ```bash
 git clone https://github.com/AlgizPure/business-skills-index ~/business-skills-index   # или gh repo clone

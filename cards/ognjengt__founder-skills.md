@@ -1,8 +1,8 @@
 # ognjengt/founder-skills
 
-[GitHub](https://github.com/ognjengt/founder-skills) · Категория: [Проверка идей и стартап](../categories/validation.md)
+[GitHub](https://github.com/ognjengt/founder-skills) · Категория: [Маркетинг и контент](../categories/marketing.md)
 
-**Тир C · 54.9/100 · место 77 из 94** · статус: Наблюдаем · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир C · 54.9/100 · место 41 из 46** · статус: Наблюдаем · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

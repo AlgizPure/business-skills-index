@@ -1,8 +1,8 @@
 # getagentseal/founder-playbook
 
-[GitHub](https://github.com/getagentseal/founder-playbook) · Категория: [Стратегия и консалтинг](../categories/strategy.md)
+[GitHub](https://github.com/getagentseal/founder-playbook) · Категория: [Продажи, outbound, GTM](../categories/sales.md)
 
-**Тир A · 70.4/100 · место 30 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир A · 70.4/100 · место 12 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

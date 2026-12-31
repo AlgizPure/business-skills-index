@@ -1,8 +1,8 @@
 # anthropics/knowledge-work-plugins
 
-[GitHub](https://github.com/anthropics/knowledge-work-plugins) · Категория: [Операции и управление](../categories/operations.md) · [Продажи, outbound, GTM](../categories/sales.md) · [Финансы, учёт, налоги](../categories/finance.md) · [Маркетинг и контент](../categories/marketing.md) · [Право и комплаенс](../categories/legal.md)
+[GitHub](https://github.com/anthropics/knowledge-work-plugins) · Категория: [Обработка лидов и обслуживание клиентов](../categories/operations.md) · [Продажи, outbound, GTM](../categories/sales.md) · [Маркетинг и контент](../categories/marketing.md)
 
-**Тир S · 92.6/100 · место 1 из 94** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 92.6/100 · место 1 из 46** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

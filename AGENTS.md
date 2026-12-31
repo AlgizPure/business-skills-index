@@ -1,8 +1,18 @@
 # Правила для LLM-сессий
 
-Этот файл читают Codex CLI, Google Antigravity, Kimi Code, Qwen Code, Cursor и другие агенты. Claude Code получает эти правила через `CLAUDE.md`, а Gemini CLI через `GEMINI.md`. Правила одни для всех.
+Этот файл читают агенты Альгиза: Claude Code, Codex CLI, Google Antigravity и Kimi Code. Claude Code получает эти правила через `CLAUDE.md`, а Gemini CLI и Antigravity — через `GEMINI.md`. Правила одни для всех агентов, работающих с этой библиотекой.
 
-Репозиторий — это индекс бизнес-скилов для агентов: анализ бизнеса, ведение бизнеса, рост и заработок. Здесь хранятся ссылки, рейтинг и опыт применения. Сами скилы здесь не лежат.
+Репозиторий — это персональная библиотека скилов для AI-агентов Альгиза. Здесь только то, что нужно ему и его проектам. Хранятся ссылки, рейтинг и опыт применения. Сами скилы здесь не лежат.
+
+## Область библиотеки
+
+- **HighLevel / GoHighLevel** — главный приоритет: Conversation AI, Voice AI и workflows по современным стандартам маркетинга и обслуживания клиентов для Heard & Booked.
+- **Маркетинг и лидогенерация для локального бизнеса США** — локальное SEO, Google Business Profile, отзывы, реклама, соцсети, контент, копирайтинг и CRO.
+- **Продажи и аутрич клиентам.**
+- **Бренд, дизайн и сайты** — в том числе для Deep & Bold.
+- **Автоматизация (n8n, MCP) и разработка** бизнес-автоматизаций и сайтов.
+
+Основные агенты: Claude Code, Codex, Antigravity, Kimi. Можно оставлять скилы, которые напрямую помогают этим направлениям, включая обслуживание клиентов. Не добавлять финансы, налоги, бухгалтерию, право, инвестиции и трейдинг, недвижимость, найм и HR, специализированный e-commerce, скилы для рынков вне США, академические скилы, инструменты для CRM, которыми Альгиз не пользуется (например, HubSpot), и прочее вне этой области.
 
 ## Что можно делать сессии
 
@@ -63,7 +73,7 @@ git add feedback && git commit -m "feedback: marketingskills/page-cro — partia
 | `sub_skill` | нет | имя конкретного скила внутри набора |
 | `agent` | да | `claude-code`, `claude-ai`, `cowork`, `codex`, `antigravity`, `gemini-cli`, `kimi`, `qwen-code`, `cursor`, `opencode`, `perplexity-computer`, `other` |
 | `model` | желательно | модель, например `gpt-5.5`, `claude-opus-4-7`, `kimi-k3` |
-| `project` | желательно | `heard-and-booked`, `deep-and-bold`, `clinics`, `consulting`, `owner-diary`, `legal-ai`, `general` |
+| `project` | желательно | `heard-and-booked`, `deep-and-bold`, `general` |
 | `session` | желательно | ссылка или id сессии, чтобы куратор мог проверить |
 | `date` | да | `YYYY-MM-DD` |
 | `task` | да | одна строка: что делали |
@@ -76,7 +86,7 @@ git add feedback && git commit -m "feedback: marketingskills/page-cro — partia
 
 ## Как предложить новый скил
 
-Создайте `inbox/proposals/ГГГГ-ММ-ДД--owner__repo.md` по шаблону `inbox/proposals/_template.md`. Куратор разберёт предложение при еженедельном обходе.
+Создайте `inbox/proposals/ГГГГ-ММ-ДД--owner__repo.md` по шаблону `inbox/proposals/_template.md`. Предлагайте только скилы, которые входят в область библиотеки, и объясняйте, для какой задачи Альгиза они нужны. Куратор разберёт предложение при еженедельном обходе.
 
 ## Git-дисциплина
 
@@ -88,7 +98,7 @@ git add feedback && git commit -m "feedback: marketingskills/page-cro — partia
 ## Роль куратора
 
 Куратор — сессия «Поиск скилов» в Perplexity Computer. Раз в неделю она:
-1. Разбирает `inbox/scan/` (автоскан GitHub), `inbox/proposals/` и `data/updates.md`.
+1. Разбирает `inbox/scan/` (автоскан GitHub), `inbox/proposals/` и `data/updates.md`, отбирая только скилы в пределах области персональной библиотеки и не возвращая удалённые как неподходящие.
 2. Собирает внешние отзывы: Reddit, Hacker News, блоги, issues.
 3. Читает новые отзывы в `feedback/`, обновляет `curator.score`, `status` и `curator.history` в `catalog/*.yaml` и объясняет каждое изменение.
 4. Отправляет владельцу один недельный отчёт.

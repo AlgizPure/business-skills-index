@@ -1,8 +1,8 @@
 # zapier/gtm-cheat-codes
 
-[GitHub](https://github.com/zapier/gtm-cheat-codes) · Категория: [Продажи, outbound, GTM](../categories/sales.md) · [Операции и управление](../categories/operations.md)
+[GitHub](https://github.com/zapier/gtm-cheat-codes) · Категория: [Продажи, outbound, GTM](../categories/sales.md) · [Обработка лидов и обслуживание клиентов](../categories/operations.md)
 
-**Тир B · 64.7/100 · место 50 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 64.7/100 · место 25 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

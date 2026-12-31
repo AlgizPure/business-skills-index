@@ -1,8 +1,8 @@
 # anthropics/skills
 
-[GitHub](https://github.com/anthropics/skills) · Категория: [Документы и коммуникации](../categories/documents.md) · [Сборники и каталоги](../categories/collections.md)
+[GitHub](https://github.com/anthropics/skills) · Категория: [Автоматизация (n8n, MCP) и разработка](../categories/automation.md) · [Дизайн, бренд и сайты](../categories/design.md)
 
-**Тир S · 86.0/100 · место 3 из 94** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир S · 86.0/100 · место 2 из 46** · статус: Кандидат · куратор 9/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

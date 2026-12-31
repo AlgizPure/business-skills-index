@@ -1,8 +1,8 @@
 # anthropics/launch-your-agent
 
-[GitHub](https://github.com/anthropics/launch-your-agent) · Категория: [Заработок и запуск продукта](../categories/monetization.md) · [Проверка идей и стартап](../categories/validation.md)
+[GitHub](https://github.com/anthropics/launch-your-agent) · Категория: [Автоматизация (n8n, MCP) и разработка](../categories/automation.md)
 
-**Тир B · 63.9/100 · место 54 из 94** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир B · 63.9/100 · место 27 из 46** · статус: Кандидат · куратор 7/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|

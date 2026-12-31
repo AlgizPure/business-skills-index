@@ -1,8 +1,8 @@
 # coleschaffer/dtc-copywriting-skills
 
-[GitHub](https://github.com/coleschaffer/dtc-copywriting-skills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [E-commerce и маркетплейсы](../categories/ecommerce.md) · [Платная реклама](../categories/ads.md)
+[GitHub](https://github.com/coleschaffer/dtc-copywriting-skills) · Категория: [Маркетинг и контент](../categories/marketing.md) · [Платная реклама](../categories/ads.md)
 
-**Тир C · 56.1/100 · место 74 из 94** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
+**Тир C · 56.1/100 · место 39 из 46** · статус: Кандидат · куратор 6/10 · практика —/10 · отзывов сессий: 0 (нет отзывов)
 
 | Параметр | Значение |
 |---|---|
